@@ -54,7 +54,7 @@ const words = [
   {
     "word": "aboard",
     "phonetic": "/??b??rd/",
-    "meaning": "adv. 在（飞机、火车、船）上；骑在（马）上；（喻）新入伙；（棒球）在垒上prep. 在 （船或飞机）上",
+    "meaning": "adv. 在（飞机、火车、船）上；骑在（马）上；（喻）新入伙；（棒球）在垒上prep.  在 （船或飞机）上",
     "phrase": "aboard practice",
     "example": "Review the word \"aboard\" in context.",
     "level": "CET-4",
@@ -80,7 +80,7 @@ const words = [
   {
     "word": "above",
     "phonetic": "/??b?v/",
-    "meaning": "adj.上面的,上述的,上文的;adv.在上面;prep.在...上方,过于,超出",
+    "meaning": "adj.上面的,上述的,上文的; adv.在上面;prep.在...上方,过于,超出",
     "phrase": "above practice",
     "example": "Review the word \"above\" in context.",
     "level": "CET-4",
@@ -158,7 +158,7 @@ const words = [
   {
     "word": "absorb",
     "phonetic": "/?b?z??b/",
-    "meaning": "vt. 吸收；吸引；承受；理解；使...全神贯注",
+    "meaning": "vt. 吸收；吸引；承受；理解；使…全神贯注",
     "phrase": "absorb practice",
     "example": "Review the word \"absorb\" in context.",
     "level": "CET-4",
@@ -236,7 +236,7 @@ const words = [
   {
     "word": "accelerate",
     "phonetic": "/?k?sel?re?t/",
-    "meaning": "vt. 使......加快；使......增速vi. 加速；促进；增加",
+    "meaning": "vt. 使……加快；使……增速vi. 加速；促进；增加",
     "phrase": "accelerate practice",
     "example": "Review the word \"accelerate\" in context.",
     "level": "CET-4",
@@ -262,7 +262,7 @@ const words = [
   {
     "word": "accent",
     "phonetic": "/??ks?nt/",
-    "meaning": "n. 口音；重音；强调；特点；重音符号vt. 强调；重读；带...口音讲话",
+    "meaning": "n. 口音；重音；强调；特点；重音符号vt. 强调；重读；带…口音讲话",
     "phrase": "accent practice",
     "example": "Review the word \"accent\" in context.",
     "level": "CET-4",
@@ -457,7 +457,7 @@ const words = [
   {
     "word": "account",
     "phonetic": "/??ka?nt/",
-    "meaning": "n. 账户；解释；账目，账单；理由；描述vi. 解释；导致；报账vt. 认为；把...视为",
+    "meaning": "n. 账户；解释；账目，账单；理由；描述vi. 解释；导致；报账vt. 认为；把…视为",
     "phrase": "account practice",
     "example": "Review the word \"account\" in context.",
     "level": "CET-4",
@@ -796,7 +796,7 @@ const words = [
   {
     "word": "add",
     "phonetic": "/?d/",
-    "meaning": "vi. 加；增加；加起来；做加法vt. 增加，添加；补充说；计算...总和n. 加法，加法运算",
+    "meaning": "vi. 加；增加；加起来；做加法vt. 增加，添加；补充说；计算…总和n. 加法，加法运算",
     "phrase": "add practice",
     "example": "Review the word \"add\" in context.",
     "level": "CET-4",
@@ -875,7 +875,7 @@ const words = [
   {
     "word": "adjust",
     "phonetic": "/??d??st/",
-    "meaning": "vt. 调整，使...适合；校准vi. 调整，校准；适应",
+    "meaning": "vt. 调整，使…适合；校准vi. 调整，校准；适应",
     "phrase": "adjust practice",
     "example": "Review the word \"adjust\" in context.",
     "level": "CET-4",
@@ -966,7 +966,7 @@ const words = [
   {
     "word": "advance",
     "phonetic": "/?d?v?ns/",
-    "meaning": "n. 发展；前进；增长；预付款vt. 提出；预付；使......前进；将......提前vi. 前进；进展；上涨adj. 预先的；先行的",
+    "meaning": "n. 发展；前进；增长；预付款vt. 提出；预付；使……前进；将……提前vi. 前进；进展；上涨adj. 预先的；先行的",
     "phrase": "advance practice",
     "example": "Review the word \"advance\" in context.",
     "level": "CET-4",
@@ -1070,7 +1070,7 @@ const words = [
   {
     "word": "advise",
     "phonetic": "/?d?va?z/",
-    "meaning": "vt. 建议；劝告，忠告；通知；警告vi. 建议；与...商量",
+    "meaning": "vt. 建议；劝告，忠告；通知；警告vi. 建议；与…商量",
     "phrase": "advise practice",
     "example": "Review the word \"advise\" in context.",
     "level": "CET-4",
@@ -1200,7 +1200,7 @@ const words = [
   {
     "word": "after",
     "phonetic": "/??ft?r/",
-    "meaning": "prep. 在......之后；在......身后；反复；跟随；追求；以......命名conj. 在......之后adv. 后来，以后adj. 后来的，以后的；后部的",
+    "meaning": "prep. 在……之后；在……身后；反复；跟随；追求；以……命名conj. 在……之后adv. 后来，以后adj. 后来的，以后的；后部的",
     "phrase": "after practice",
     "example": "Review the word \"after\" in context.",
     "level": "CET-4",
@@ -1291,7 +1291,7 @@ const words = [
   {
     "word": "agent",
     "phonetic": "/?e?d??nt/",
-    "meaning": "n. 代理人，代理商；药剂；特工；动因vt. 由...作中介；由...代理adj. 代理的n. (Agent)人名；(罗)阿真特",
+    "meaning": "n. 代理人，代理商；药剂；特工；动因vt. 由…作中介；由…代理adj. 代理的n. (Agent)人名；(罗)阿真特",
     "phrase": "agent practice",
     "example": "Review the word \"agent\" in context.",
     "level": "CET-4",
@@ -1421,7 +1421,7 @@ const words = [
   {
     "word": "aim",
     "phonetic": "/e?m/",
-    "meaning": "v. 目的在于；引导；把......对准；瞄准n. 目的；瞄准",
+    "meaning": "v. 目的在于；引导；把……对准；瞄准n. 目的；瞄准",
     "phrase": "aim practice",
     "example": "Review the word \"aim\" in context.",
     "level": "CET-4",
@@ -1577,7 +1577,7 @@ const words = [
   {
     "word": "alloy",
     "phonetic": "/??l??; ??l??/",
-    "meaning": "n. 合金v. 把......铸成合金；使......减低成色n. (Alloy) （美、法、英、巴、加）阿洛伊（人名）",
+    "meaning": "n. 合金v. 把……铸成合金；使……减低成色n. (Alloy) （美、法、英、巴、加）阿洛伊（人名）",
     "phrase": "alloy practice",
     "example": "Review the word \"alloy\" in context.",
     "level": "CET-4",
@@ -1603,7 +1603,7 @@ const words = [
   {
     "word": "alone",
     "phonetic": "/??lo?n/",
-    "meaning": "adj. 独自的；单独的；单干的；孤独的；仅仅的；唯一的adv. 独自地；单独地；单干地；只，仅仅；仅仅......就；唯一地；独力地",
+    "meaning": "adj. 独自的；单独的；单干的；孤独的；仅仅的；唯一的adv. 独自地；单独地；单干地；只，仅仅；仅仅……就；唯一地；独力地",
     "phrase": "alone practice",
     "example": "Review the word \"alone\" in context.",
     "level": "CET-4",
@@ -1707,7 +1707,7 @@ const words = [
   },
   {
     "word": "although",
-    "phonetic": "/??l?eo?/",
+    "phonetic": "/??l??o?/",
     "meaning": "conj. 尽管，虽然；但是，然而",
     "phrase": "although practice",
     "example": "Review the word \"although\" in context.",
@@ -1733,7 +1733,7 @@ const words = [
   },
   {
     "word": "altogether",
-    "phonetic": "/???lt??ɡee?r/",
+    "phonetic": "/???lt??ɡe??r/",
     "meaning": "adv. 完全地；总共；总而言之n. 整个；裸体",
     "phrase": "altogether practice",
     "example": "Review the word \"altogether\" in context.",
@@ -1786,7 +1786,7 @@ const words = [
   {
     "word": "ambition",
     "phonetic": "/?m?b??n/",
-    "meaning": "n. 野心，雄心；抱负，志向vt. 追求；有...野心",
+    "meaning": "n. 野心，雄心；抱负，志向vt. 追求；有…野心",
     "phrase": "ambition practice",
     "example": "Review the word \"ambition\" in context.",
     "level": "CET-4",
@@ -1838,7 +1838,7 @@ const words = [
   {
     "word": "among",
     "phonetic": "/??m??/",
-    "meaning": "prep. 在......中间，周围是；在......之中，......之一；与......在一起；在三者或以上（中选择）；以及；为......所特有；（群体内部）相互间",
+    "meaning": "prep. 在……中间，周围是；在……之中，……之一；与……在一起；在三者或以上（中选择）；以及；为……所特有；（群体内部）相互间",
     "phrase": "among practice",
     "example": "Review the word \"among\" in context.",
     "level": "CET-4",
@@ -1851,7 +1851,7 @@ const words = [
   {
     "word": "amongst",
     "phonetic": "/??m??st/",
-    "meaning": "prep. 在......当中（等于 among）",
+    "meaning": "prep. 在……当中（等于 among）",
     "phrase": "amongst practice",
     "example": "Review the word \"amongst\" in context.",
     "level": "CET-4",
@@ -2123,7 +2123,7 @@ const words = [
   },
   {
     "word": "another",
-    "phonetic": "/??n?e?r/",
+    "phonetic": "/??n???r/",
     "meaning": "det. 又一，另一；另外的，不同的；类似pron. 又一，另一；另外的，不同的；类似adj. 不同的；另一个（人）；类似的",
     "phrase": "another practice",
     "example": "Review the word \"another\" in context.",
@@ -2163,7 +2163,7 @@ const words = [
   {
     "word": "anticipate",
     "phonetic": "/?n?t?s?pe?t/",
-    "meaning": "v. 预料，预期；预见，预计（并做准备）； 期盼，期望； 先于......做，早于......行动；在期限内履行（义务），偿还（债务）；提前使用",
+    "meaning": "v. 预料，预期；预见，预计（并做准备）； 期盼，期望； 先于……做，早于……行动；在期限内履行（义务），偿还（债务）；提前使用",
     "phrase": "anticipate practice",
     "example": "Review the word \"anticipate\" in context.",
     "level": "CET-4",
@@ -2241,7 +2241,7 @@ const words = [
   {
     "word": "anyone",
     "phonetic": "/?eniw?n/",
-    "meaning": "pron. 任何人；某个人；任何......的人；重要人物；（没有）一个人（用于否定句）；任何一个人",
+    "meaning": "pron. 任何人；某个人；任何……的人；重要人物；（没有）一个人（用于否定句）；任何一个人",
     "phrase": "anyone practice",
     "example": "Review the word \"anyone\" in context.",
     "level": "CET-4",
@@ -2568,7 +2568,7 @@ const words = [
   {
     "word": "approve",
     "phonetic": "/??pru?v/",
-    "meaning": "vt. 批准；赞成；为...提供证据vi. 批准；赞成；满意",
+    "meaning": "vt. 批准；赞成；为…提供证据vi. 批准；赞成；满意",
     "phrase": "approve practice",
     "example": "Review the word \"approve\" in context.",
     "level": "CET-4",
@@ -2867,7 +2867,7 @@ const words = [
   {
     "word": "article",
     "phonetic": "/?ɑ?rt?kl/",
-    "meaning": "n. 文章；物品；条款；[语] 冠词vt. 订约将...收为学徒或见习生；使...受协议条款的约束vi. 签订协议；进行控告",
+    "meaning": "n. 文章；物品；条款；[语] 冠词vt. 订约将…收为学徒或见习生；使…受协议条款的约束vi. 签订协议；进行控告",
     "phrase": "article practice",
     "example": "Review the word \"article\" in context.",
     "level": "CET-4",
@@ -2984,7 +2984,7 @@ const words = [
   {
     "word": "aside",
     "phonetic": "/??sa?d/",
-    "meaning": "adv. 离开，撇开；在旁边n. 旁白；私语，悄悄话；离题的话prep. 在...旁边",
+    "meaning": "adv. 离开，撇开；在旁边n. 旁白；私语，悄悄话；离题的话prep. 在…旁边",
     "phrase": "aside practice",
     "example": "Review the word \"aside\" in context.",
     "level": "CET-4",
@@ -3062,7 +3062,7 @@ const words = [
   {
     "word": "assess",
     "phonetic": "/??ses/",
-    "meaning": "vt. 评定；估价；对...征税",
+    "meaning": "vt. 评定；估价；对…征税",
     "phrase": "assess practice",
     "example": "Review the word \"assess\" in context.",
     "level": "CET-4",
@@ -3439,7 +3439,7 @@ const words = [
   {
     "word": "attribute",
     "phonetic": "/??tr?bju?t/",
-    "meaning": "n. 属性；特质vt. 归属；把......归于",
+    "meaning": "n. 属性；特质vt. 归属；把……归于",
     "phrase": "attribute practice",
     "example": "Review the word \"attribute\" in context.",
     "level": "CET-4 / English II",
@@ -3740,7 +3740,7 @@ const words = [
   {
     "word": "aware",
     "phonetic": "/??wer/",
-    "meaning": "adj. 意识到的；知道的；有...方面知识的；懂世故的n. (Aware)人名；(阿拉伯、索)阿瓦雷",
+    "meaning": "adj. 意识到的；知道的；有…方面知识的；懂世故的n. (Aware)人名；(阿拉伯、索)阿瓦雷",
     "phrase": "aware practice",
     "example": "Review the word \"aware\" in context.",
     "level": "CET-4",
@@ -3831,7 +3831,7 @@ const words = [
   {
     "word": "baby",
     "phonetic": "/?be?bi/",
-    "meaning": "n. 婴儿，婴孩；孩子气的人vt. 纵容，娇纵；把......当婴儿般对待adj. 婴儿的；幼小的n. (Baby)人名；(法、葡)巴比；(英)巴比，芭比(女名)；(俄)巴贝",
+    "meaning": "n. 婴儿，婴孩；孩子气的人vt. 纵容，娇纵；把……当婴儿般对待adj. 婴儿的；幼小的n. (Baby)人名；(法、葡)巴比；(英)巴比，芭比(女名)；(俄)巴贝",
     "phrase": "baby practice",
     "example": "Review the word \"baby\" in context.",
     "level": "CET-4",
@@ -3857,7 +3857,7 @@ const words = [
   {
     "word": "background",
     "phonetic": "/?b?kɡra?nd/",
-    "meaning": "n. 背景；隐蔽的位置vt. 作...的背景adj. 背景的；发布背景材料的",
+    "meaning": "n. 背景；隐蔽的位置vt. 作…的背景adj. 背景的；发布背景材料的",
     "phrase": "background practice",
     "example": "Review the word \"background\" in context.",
     "level": "CET-4",
@@ -3935,7 +3935,7 @@ const words = [
   {
     "word": "bag",
     "phonetic": "/b?ɡ/",
-    "meaning": "n. 包；袋；猎获物；（俚）一瓶啤酒vt. 猎获；把...装入袋中；放弃；得分；占据，私吞；使膨大；毁掉vi. 松垂；变形",
+    "meaning": "n. 包；袋；猎获物；（俚）一瓶啤酒vt. 猎获；把…装入袋中；放弃；得分；占据，私吞；使膨大；毁掉vi. 松垂；变形",
     "phrase": "bag practice",
     "example": "Review the word \"bag\" in context.",
     "level": "CET-4",
@@ -4026,7 +4026,7 @@ const words = [
   {
     "word": "band",
     "phonetic": "/b?nd/",
-    "meaning": "n. 带，环；[物] 波段；（演奏流行音乐的）乐队；人群vi. 用带绑扎；给......镶边",
+    "meaning": "n. 带，环；[物] 波段；（演奏流行音乐的）乐队；人群vi. 用带绑扎；给……镶边",
     "phrase": "band practice",
     "example": "Review the word \"band\" in context.",
     "level": "CET-4",
@@ -4052,7 +4052,7 @@ const words = [
   {
     "word": "bank",
     "phonetic": "/b??k/",
-    "meaning": "n. 银行；岸；浅滩；储库vt. 将...存入银行；倾斜转弯vi. 堆积；倾斜转弯n. (Bank)人名；(英、德、俄)班克；(法、匈)邦克",
+    "meaning": "n. 银行；岸；浅滩；储库vt. 将…存入银行；倾斜转弯vi. 堆积；倾斜转弯n. (Bank)人名；(英、德、俄)班克；(法、匈)邦克",
     "phrase": "bank practice",
     "example": "Review the word \"bank\" in context.",
     "level": "CET-4",
@@ -4078,7 +4078,7 @@ const words = [
   {
     "word": "bar",
     "phonetic": "/bɑ?r/",
-    "meaning": "n. 条，棒；酒吧；障碍；法庭vt. 禁止；阻拦prep. 除......外n. (Bar)人名；(阿拉伯、德、法、俄、罗、捷、波、葡、以)巴尔",
+    "meaning": "n. 条，棒；酒吧；障碍；法庭vt. 禁止；阻拦prep. 除……外n. (Bar)人名；(阿拉伯、德、法、俄、罗、捷、波、葡、以)巴尔",
     "phrase": "bar practice",
     "example": "Review the word \"bar\" in context.",
     "level": "CET-4",
@@ -4143,7 +4143,7 @@ const words = [
   {
     "word": "barn",
     "phonetic": "/bɑ?rn/",
-    "meaning": "n. 谷仓；畜棚；车库；靶（核反应截面单位）vt. 把......贮存入仓",
+    "meaning": "n. 谷仓；畜棚；车库；靶（核反应截面单位）vt. 把……贮存入仓",
     "phrase": "barn practice",
     "example": "Review the word \"barn\" in context.",
     "level": "CET-4",
@@ -4156,7 +4156,7 @@ const words = [
   {
     "word": "barrel",
     "phonetic": "/?b?r?l/",
-    "meaning": "n. 桶； 一桶（的量）；枪管，炮管；（马等四足动物的）躯干v. 快速移动；把......装入桶内n. (Barrel) （法、意）巴雷尔（人名）",
+    "meaning": "n. 桶； 一桶（的量）；枪管，炮管；（马等四足动物的）躯干v. 快速移动；把……装入桶内n. (Barrel) （法、意）巴雷尔（人名）",
     "phrase": "barrel practice",
     "example": "Review the word \"barrel\" in context.",
     "level": "CET-4",
@@ -4169,7 +4169,7 @@ const words = [
   {
     "word": "barrier",
     "phonetic": "/?b?ri?r/",
-    "meaning": "n. 障碍物，屏障；界线vt. 把......关入栅栏n. （Barrier）（法）巴里耶（人名）",
+    "meaning": "n. 障碍物，屏障；界线vt. 把……关入栅栏n. （Barrier）（法）巴里耶（人名）",
     "phrase": "barrier practice",
     "example": "Review the word \"barrier\" in context.",
     "level": "CET-4",
@@ -4273,7 +4273,7 @@ const words = [
   {
     "word": "bat",
     "phonetic": "/b?t/",
-    "meaning": "n. 蝙蝠；球棒；球拍；批处理文件的扩展名vt. 用球棒击球；击球率达...vi. 轮到击球；用球棒击球n. (Bat)人名；(蒙、英)巴特",
+    "meaning": "n. 蝙蝠；球棒；球拍；批处理文件的扩展名vt. 用球棒击球；击球率达…vi. 轮到击球；用球棒击球n. (Bat)人名；(蒙、英)巴特",
     "phrase": "bat practice",
     "example": "Review the word \"bat\" in context.",
     "level": "CET-4",
@@ -4298,7 +4298,7 @@ const words = [
   },
   {
     "word": "bathe",
-    "phonetic": "/be?e/",
+    "phonetic": "/be??/",
     "meaning": "vt. 沐浴；用水洗vi. 洗澡；沐浴n. 洗澡；游泳n. (Bathe)人名；(德)巴特；(英)巴思",
     "phrase": "bathe practice",
     "example": "Review the word \"bathe\" in context.",
@@ -4338,7 +4338,7 @@ const words = [
   {
     "word": "battle",
     "phonetic": "/?b?tl/",
-    "meaning": "n. 战役；斗争vi. 斗争；作战vt. 与...作战n. (Battle)人名；(英)巴特尔；(法)巴特勒；(西)巴特莱",
+    "meaning": "n. 战役；斗争vi. 斗争；作战vt. 与…作战n. (Battle)人名；(英)巴特尔；(法)巴特勒；(西)巴特莱",
     "phrase": "battle practice",
     "example": "Review the word \"battle\" in context.",
     "level": "CET-4",
@@ -4351,7 +4351,7 @@ const words = [
   {
     "word": "bay",
     "phonetic": "/be?/",
-    "meaning": "n. 海湾；狗吠声vt. 向...吠叫vi. 吠叫；大声叫嚷n. (Bay)人名；(越)七；(英、老)贝；(德、意、罗、捷、土、丹)巴伊；(匈)鲍伊；(瑞典)巴伊",
+    "meaning": "n. 海湾；狗吠声vt. 向…吠叫vi. 吠叫；大声叫嚷n. (Bay)人名；(越)七；(英、老)贝；(德、意、罗、捷、土、丹)巴伊；(匈)鲍伊；(瑞典)巴伊",
     "phrase": "bay practice",
     "example": "Review the word \"bay\" in context.",
     "level": "CET-4",
@@ -4377,7 +4377,7 @@ const words = [
   {
     "word": "beach",
     "phonetic": "/bi?t?/",
-    "meaning": "n. 海滩；湖滨vt. 将...拖上岸vi. 搁浅；定居n. (Beach)人名；(英)比奇",
+    "meaning": "n. 海滩；湖滨vt. 将…拖上岸vi. 搁浅；定居n. (Beach)人名；(英)比奇",
     "phrase": "beach practice",
     "example": "Review the word \"beach\" in context.",
     "level": "CET-4",
@@ -4390,7 +4390,7 @@ const words = [
   {
     "word": "beam",
     "phonetic": "/bi?m/",
-    "meaning": "n. 横梁；光线；电波；船宽；[计量] 秤杆vt. 发送；以梁支撑；用...照射；流露vi. 照射；堆满笑容n. (Beam)人名；(阿拉伯)贝亚姆；(英)比姆",
+    "meaning": "n. 横梁；光线；电波；船宽；[计量] 秤杆vt. 发送；以梁支撑；用…照射；流露vi. 照射；堆满笑容n. (Beam)人名；(阿拉伯)贝亚姆；(英)比姆",
     "phrase": "beam practice",
     "example": "Review the word \"beam\" in context.",
     "level": "CET-4",
@@ -4403,7 +4403,7 @@ const words = [
   {
     "word": "bean",
     "phonetic": "/bi?n/",
-    "meaning": "n. 豆；嘴峰；毫无价值的东西vt. 击...的头部n. (Bean)人名；(英)比恩",
+    "meaning": "n. 豆；嘴峰；毫无价值的东西vt. 击…的头部n. (Bean)人名；(英)比恩",
     "phrase": "bean practice",
     "example": "Review the word \"bean\" in context.",
     "level": "CET-4",
@@ -4663,7 +4663,7 @@ const words = [
   {
     "word": "behave",
     "phonetic": "/b??he?v/",
-    "meaning": "vi. 表现；（机器等）运转；举止端正；（事物）起某种作用vt. 使守规矩；使表现得...",
+    "meaning": "vi. 表现；（机器等）运转；举止端正；（事物）起某种作用vt. 使守规矩；使表现得…",
     "phrase": "behave practice",
     "example": "Review the word \"behave\" in context.",
     "level": "CET-4",
@@ -4806,7 +4806,7 @@ const words = [
   {
     "word": "bench",
     "phonetic": "/bent?/",
-    "meaning": "n. 长凳；工作台；替补队员vt. 给...以席位；为...设置条凳n. (Bench)人名；(英)本奇；(德)本希；(丹)本克",
+    "meaning": "n. 长凳；工作台；替补队员vt. 给…以席位；为…设置条凳n. (Bench)人名；(英)本奇；(德)本希；(丹)本克",
     "phrase": "bench practice",
     "example": "Review the word \"bench\" in context.",
     "level": "CET-4",
@@ -4832,7 +4832,7 @@ const words = [
   {
     "word": "beneath",
     "phonetic": "/b??ni?θ/",
-    "meaning": "prep. 在......之下；（对某人来说）不够好，不相称；低于，次于n. 在下方，在底下",
+    "meaning": "prep. 在……之下；（对某人来说）不够好，不相称；低于，次于n. 在下方，在底下",
     "phrase": "beneath practice",
     "example": "Review the word \"beneath\" in context.",
     "level": "CET-4",
@@ -4858,7 +4858,7 @@ const words = [
   {
     "word": "benefit",
     "phonetic": "/?ben?f?t/",
-    "meaning": "n. 利益，好处；救济金vt. 有益于，对...有益vi. 受益，得益",
+    "meaning": "n. 利益，好处；救济金vt. 有益于，对…有益vi. 受益，得益",
     "phrase": "benefit practice",
     "example": "Review the word \"benefit\" in context.",
     "level": "CET-4",
@@ -4884,7 +4884,7 @@ const words = [
   {
     "word": "beside",
     "phonetic": "/b??sa?d/",
-    "meaning": "prep. 在旁边；与......相比；紧靠；除......以外（还）；除......以外（不再）adv. 在附近；况且，此外",
+    "meaning": "prep. 在旁边；与……相比；紧靠；除……以外（还）；除……以外（不再）adv. 在附近；况且，此外",
     "phrase": "beside practice",
     "example": "Review the word \"beside\" in context.",
     "level": "CET-4",
@@ -4897,7 +4897,7 @@ const words = [
   {
     "word": "besides",
     "phonetic": "/b??sa?dz/",
-    "meaning": "prep. 除......之外（还）adv. 况且，再说；此外，以及",
+    "meaning": "prep. 除……之外（还）adv. 况且，再说；此外，以及",
     "phrase": "besides practice",
     "example": "Review the word \"besides\" in context.",
     "level": "CET-4",
@@ -4936,7 +4936,7 @@ const words = [
   {
     "word": "betray",
     "phonetic": "/b??tre?/",
-    "meaning": "vt. 背叛；出卖；泄露（秘密）；露出...迹象",
+    "meaning": "vt. 背叛；出卖；泄露（秘密）；露出…迹象",
     "phrase": "betray practice",
     "example": "Review the word \"betray\" in context.",
     "level": "CET-4",
@@ -4962,7 +4962,7 @@ const words = [
   {
     "word": "between",
     "phonetic": "/b??twi?n/",
-    "meaning": "prep. （空间、时间、数量等）在......之间；往返于；（表关系）两......之间；合用；一起adv. （时间或空间）介于......之间；在期间",
+    "meaning": "prep. （空间、时间、数量等）在……之间；往返于；（表关系）两……之间；合用；一起adv. （时间或空间）介于……之间；在期间",
     "phrase": "between practice",
     "example": "Review the word \"between\" in context.",
     "level": "CET-4",
@@ -4975,7 +4975,7 @@ const words = [
   {
     "word": "beyond",
     "phonetic": "/b??jɑ?nd/",
-    "meaning": "prep. 在（或向）......较远的一边；超过，越过；晚于，迟于adv. 在另一边；在（或向）更远处n. 远处的事物；来世，再生",
+    "meaning": "prep. 在（或向）……较远的一边；超过，越过；晚于，迟于adv. 在另一边；在（或向）更远处n. 远处的事物；来世，再生",
     "phrase": "beyond practice",
     "example": "Review the word \"beyond\" in context.",
     "level": "CET-4",
@@ -5092,7 +5092,7 @@ const words = [
   {
     "word": "bird",
     "phonetic": "/b??rd/",
-    "meaning": "n. 鸟；家伙；羽毛球vt. 向...喝倒彩；起哄vi. 猎鸟；观察研究野鸟n. (Bird)人名；(英、西)伯德",
+    "meaning": "n. 鸟；家伙；羽毛球vt. 向…喝倒彩；起哄vi. 猎鸟；观察研究野鸟n. (Bird)人名；(英、西)伯德",
     "phrase": "bird practice",
     "example": "Review the word \"bird\" in context.",
     "level": "CET-4",
@@ -5365,7 +5365,7 @@ const words = [
   {
     "word": "blood",
     "phonetic": "/bl?d/",
-    "meaning": "n. 血，血液；血统vt. 从...抽血；使先取得经验n. (Blood)人名；(英、西)布拉德",
+    "meaning": "n. 血，血液；血统vt. 从…抽血；使先取得经验n. (Blood)人名；(英、西)布拉德",
     "phrase": "blood practice",
     "example": "Review the word \"blood\" in context.",
     "level": "CET-4",
@@ -5443,7 +5443,7 @@ const words = [
   {
     "word": "boast",
     "phonetic": "/bo?st/",
-    "meaning": "vt. 夸口说，自吹自擂说；以有...而自豪n. 自夸；值得夸耀的事物，引以为荣的事物vi. 自吹自擂n. (Boast)人名；(英)博斯特",
+    "meaning": "vt. 夸口说，自吹自擂说；以有…而自豪n. 自夸；值得夸耀的事物，引以为荣的事物vi. 自吹自擂n. (Boast)人名；(英)博斯特",
     "phrase": "boast practice",
     "example": "Review the word \"boast\" in context.",
     "level": "CET-4",
@@ -5534,7 +5534,7 @@ const words = [
   {
     "word": "bond",
     "phonetic": "/bɑ?nd/",
-    "meaning": "n. 债券；结合；约定；粘合剂；纽带vi. 结合，团结在一起vt. 使结合；以...作保n. (Bond)人名；(英、德、西、刚(金)、瑞典)邦德",
+    "meaning": "n. 债券；结合；约定；粘合剂；纽带vi. 结合，团结在一起vt. 使结合；以…作保n. (Bond)人名；(英、德、西、刚(金)、瑞典)邦德",
     "phrase": "bond practice",
     "example": "Review the word \"bond\" in context.",
     "level": "CET-4",
@@ -5547,7 +5547,7 @@ const words = [
   {
     "word": "bone",
     "phonetic": "/bo?n/",
-    "meaning": "n. 骨；骨骼vt. 剔去......的骨；施骨肥于vi. 苦学；专心致志n. （Bone）（英）博恩；（法、西、罗、塞）博内；（老）奔（人名）",
+    "meaning": "n. 骨；骨骼vt. 剔去……的骨；施骨肥于vi. 苦学；专心致志n. （Bone）（英）博恩；（法、西、罗、塞）博内；（老）奔（人名）",
     "phrase": "bone practice",
     "example": "Review the word \"bone\" in context.",
     "level": "CET-4",
@@ -5599,7 +5599,7 @@ const words = [
   {
     "word": "border",
     "phonetic": "/?b??rd?r/",
-    "meaning": "n. 边境；边界；国界vt. 接近；与...接壤；在...上镶边vi. 接界；近似n. (Border)人名；(英)博德",
+    "meaning": "n. 边境；边界；国界vt. 接近；与…接壤；在…上镶边vi. 接界；近似n. (Border)人名；(英)博德",
     "phrase": "border practice",
     "example": "Review the word \"border\" in context.",
     "level": "CET-4",
@@ -5651,7 +5651,7 @@ const words = [
   {
     "word": "bosom",
     "phonetic": "/?b?z?m/",
-    "meaning": "n. 胸；胸怀；中间；胸襟；内心；乳房；内部vt. 怀抱；把...藏在心中adj. 知心的；亲密的n. (Bosom)人名；(西)博索姆",
+    "meaning": "n. 胸；胸怀；中间；胸襟；内心；乳房；内部vt. 怀抱；把…藏在心中adj. 知心的；亲密的n. (Bosom)人名；(西)博索姆",
     "phrase": "bosom practice",
     "example": "Review the word \"bosom\" in context.",
     "level": "CET-4",
@@ -5664,7 +5664,7 @@ const words = [
   {
     "word": "boss",
     "phonetic": "/b??s/",
-    "meaning": "n. 老板；首领；工头vt. 指挥，调遣；当...的领导vi. 当首领，发号施令n. (Boss)人名；(英、法、德、西、瑞典)博斯",
+    "meaning": "n. 老板；首领；工头vt. 指挥，调遣；当…的领导vi. 当首领，发号施令n. (Boss)人名；(英、法、德、西、瑞典)博斯",
     "phrase": "boss practice",
     "example": "Review the word \"boss\" in context.",
     "level": "CET-4",
@@ -5677,7 +5677,7 @@ const words = [
   {
     "word": "both",
     "phonetic": "/bo?θ/",
-    "meaning": "det. 双方，两者pron. 双方，两者adv. 双方都，两者都；不仅......而且......conj. 既......且......；并；两者皆n. (Both) 博特（人名）",
+    "meaning": "det. 双方，两者pron. 双方，两者adv. 双方都，两者都；不仅……而且……conj. 既……且……；并；两者皆n. (Both) 博特（人名）",
     "phrase": "both practice",
     "example": "Review the word \"both\" in context.",
     "level": "CET-4",
@@ -5689,8 +5689,8 @@ const words = [
   },
   {
     "word": "bother",
-    "phonetic": "/?bɑ?e?r/",
-    "meaning": "vt. 烦扰，打扰；使......不安；使......恼怒vi. 操心，麻烦；烦恼n. 麻烦；烦恼",
+    "phonetic": "/?bɑ???r/",
+    "meaning": "vt. 烦扰，打扰；使……不安；使……恼怒vi. 操心，麻烦；烦恼n. 麻烦；烦恼",
     "phrase": "bother practice",
     "example": "Review the word \"bother\" in context.",
     "level": "CET-4",
@@ -5703,7 +5703,7 @@ const words = [
   {
     "word": "bottle",
     "phonetic": "/?bɑ?tl/",
-    "meaning": "n. 瓶子；一瓶的容量vt. 控制；把...装入瓶中vi. （街头艺人演出后）收拢钱币",
+    "meaning": "n. 瓶子；一瓶的容量vt. 控制；把…装入瓶中vi. （街头艺人演出后）收拢钱币",
     "phrase": "bottle practice",
     "example": "Review the word \"bottle\" in context.",
     "level": "CET-4",
@@ -5833,7 +5833,7 @@ const words = [
   {
     "word": "brain",
     "phonetic": "/bre?n/",
-    "meaning": "n. 头脑，智力；脑袋vt. 猛击...的头部n. (Brain)人名；(英)布雷恩",
+    "meaning": "n. 头脑，智力；脑袋vt. 猛击…的头部n. (Brain)人名；(英)布雷恩",
     "phrase": "brain practice",
     "example": "Review the word \"brain\" in context.",
     "level": "CET-4",
@@ -5950,7 +5950,7 @@ const words = [
   {
     "word": "bread",
     "phonetic": "/bred/",
-    "meaning": "n. 面包；生计vt. 在...上洒面包屑",
+    "meaning": "n. 面包；生计vt. 在…上洒面包屑",
     "phrase": "bread practice",
     "example": "Review the word \"bread\" in context.",
     "level": "CET-4",
@@ -5989,7 +5989,7 @@ const words = [
   {
     "word": "breakfast",
     "phonetic": "/?brekf?st/",
-    "meaning": "n. 早餐；早饭vi. 吃早餐vt. 为...供应早餐",
+    "meaning": "n. 早餐；早饭vi. 吃早餐vt. 为…供应早餐",
     "phrase": "breakfast practice",
     "example": "Review the word \"breakfast\" in context.",
     "level": "CET-4",
@@ -6002,7 +6002,7 @@ const words = [
   {
     "word": "breast",
     "phonetic": "/brest/",
-    "meaning": "n. 乳房，胸部；胸怀；心情vt. 以胸对着；与...搏斗",
+    "meaning": "n. 乳房，胸部；胸怀；心情vt. 以胸对着；与…搏斗",
     "phrase": "breast practice",
     "example": "Review the word \"breast\" in context.",
     "level": "CET-4",
@@ -6027,7 +6027,7 @@ const words = [
   },
   {
     "word": "breathe",
-    "phonetic": "/bri?e/",
+    "phonetic": "/bri??/",
     "meaning": "vi. 呼吸；低语；松口气；（风）轻拂vt. 呼吸；使喘息；流露；低声说",
     "phrase": "breathe practice",
     "example": "Review the word \"breathe\" in context.",
@@ -6093,7 +6093,7 @@ const words = [
   {
     "word": "brief",
     "phonetic": "/bri?f/",
-    "meaning": "adj. 简短的，简洁的；短暂的，草率的n. 摘要，简报；概要，诉书vt. 简报，摘要；作...的提要n. （Brief）（英）布里夫（人名）",
+    "meaning": "adj. 简短的，简洁的；短暂的，草率的n. 摘要，简报；概要，诉书vt. 简报，摘要；作…的提要n. （Brief）（英）布里夫（人名）",
     "phrase": "brief practice",
     "example": "Review the word \"brief\" in context.",
     "level": "CET-4",
@@ -6145,7 +6145,7 @@ const words = [
   {
     "word": "brim",
     "phonetic": "/br?m/",
-    "meaning": "n. 边；边缘；帽檐vi. 满溢；溢出vt. 使......满溢n. （Brim）（英）布里姆（人名）",
+    "meaning": "n. 边；边缘；帽檐vi. 满溢；溢出vt. 使……满溢n. （Brim）（英）布里姆（人名）",
     "phrase": "brim practice",
     "example": "Review the word \"brim\" in context.",
     "level": "CET-4",
@@ -6171,7 +6171,7 @@ const words = [
   {
     "word": "brisk",
     "phonetic": "/br?sk/",
-    "meaning": "adj. 敏锐的，活泼的，轻快的；凛冽的vi. 活跃起来；变得轻快vt. 使......活泼；使......轻快；使......兴旺n. (Brisk)人名；(法、芬)布里斯克",
+    "meaning": "adj. 敏锐的，活泼的，轻快的；凛冽的vi. 活跃起来；变得轻快vt. 使……活泼；使……轻快；使……兴旺n. (Brisk)人名；(法、芬)布里斯克",
     "phrase": "brisk practice",
     "example": "Review the word \"brisk\" in context.",
     "level": "CET-4",
@@ -6326,7 +6326,7 @@ const words = [
   },
   {
     "word": "brother",
-    "phonetic": "/?br?e?r/",
+    "phonetic": "/?br???r/",
     "meaning": "n. 兄弟；同事；战友int. 我的老兄！n. (Brother)人名；(英)布拉泽",
     "phrase": "brother practice",
     "example": "Review the word \"brother\" in context.",
@@ -6587,7 +6587,7 @@ const words = [
   {
     "word": "burn",
     "phonetic": "/b??rn/",
-    "meaning": "vt. 燃烧；烧毁，灼伤；激起......的愤怒vi. 燃烧；烧毁；发热n. 灼伤，烧伤；烙印n. （Burn）（英）伯恩（人名）",
+    "meaning": "vt. 燃烧；烧毁，灼伤；激起……的愤怒vi. 燃烧；烧毁；发热n. 灼伤，烧伤；烙印n. （Burn）（英）伯恩（人名）",
     "phrase": "burn practice",
     "example": "Review the word \"burn\" in context.",
     "level": "CET-4",
@@ -6639,7 +6639,7 @@ const words = [
   {
     "word": "bush",
     "phonetic": "/b??/",
-    "meaning": "n. 灌木；矮树丛vt. 以灌木装饰；使...精疲力竭vi. 丛生；浓密地生长adj. 如灌木般长得低矮的；粗野的",
+    "meaning": "n. 灌木；矮树丛vt. 以灌木装饰；使…精疲力竭vi. 丛生；浓密地生长adj. 如灌木般长得低矮的；粗野的",
     "phrase": "bush practice",
     "example": "Review the word \"bush\" in context.",
     "level": "CET-4",
@@ -6678,7 +6678,7 @@ const words = [
   {
     "word": "but",
     "phonetic": "/b?t/",
-    "meaning": "conj. 但是；而是；然而adv. 仅仅，只prep. 除...以外n. (But)人名；(俄、罗)布特；(越)笔",
+    "meaning": "conj. 但是；而是；然而adv. 仅仅，只prep. 除…以外n. (But)人名；(俄、罗)布特；(越)笔",
     "phrase": "but practice",
     "example": "Review the word \"but\" in context.",
     "level": "CET-4",
@@ -6730,7 +6730,7 @@ const words = [
   {
     "word": "button",
     "phonetic": "/?b?tn/",
-    "meaning": "n. 按钮；纽扣vt. 扣住；扣紧；在...上装纽扣vi. 扣住；装有纽扣；扣上纽扣n. (Button)人名；(英)巴顿",
+    "meaning": "n. 按钮；纽扣vt. 扣住；扣紧；在…上装纽扣vi. 扣住；装有纽扣；扣上纽扣n. (Button)人名；(英)巴顿",
     "phrase": "button practice",
     "example": "Review the word \"button\" in context.",
     "level": "CET-4",
@@ -6756,7 +6756,7 @@ const words = [
   {
     "word": "by",
     "phonetic": "/ba?/",
-    "meaning": "prep. 由，被；通过；相差......；到......之前；在......旁边adv. 经过；（时间）过去；在旁边；短暂访问n. （体育比赛）轮空晋级adj. 旁边的，侧面的",
+    "meaning": "prep. 由，被；通过；相差……；到……之前；在……旁边adv. 经过；（时间）过去；在旁边；短暂访问n. （体育比赛）轮空晋级adj. 旁边的，侧面的",
     "phrase": "by practice",
     "example": "Review the word \"by\" in context.",
     "level": "CET-4",
@@ -6782,7 +6782,7 @@ const words = [
   {
     "word": "cabin",
     "phonetic": "/?k?b?n/",
-    "meaning": "n. 小屋；客舱；船舱vt. 把...关在小屋里vi. 住在小屋里n. (Cabin)人名；(法)卡班",
+    "meaning": "n. 小屋；客舱；船舱vt. 把…关在小屋里vi. 住在小屋里n. (Cabin)人名；(法)卡班",
     "phrase": "cabin practice",
     "example": "Review the word \"cabin\" in context.",
     "level": "CET-4",
@@ -6847,7 +6847,7 @@ const words = [
   {
     "word": "cage",
     "phonetic": "/ke?d?/",
-    "meaning": "n. 笼，兽笼；牢房，监狱vt. 把...关进笼子；把...囚禁起来n. (Cage)人名；(法)卡热；(英)凯奇",
+    "meaning": "n. 笼，兽笼；牢房，监狱vt. 把…关进笼子；把…囚禁起来n. (Cage)人名；(法)卡热；(英)凯奇",
     "phrase": "cage practice",
     "example": "Review the word \"cage\" in context.",
     "level": "CET-4",
@@ -6912,7 +6912,7 @@ const words = [
   {
     "word": "calendar",
     "phonetic": "/?k?l?nd?r/",
-    "meaning": "n. 日历；[天] 历法；日程表vt. 将...列入表中；将...排入日程表",
+    "meaning": "n. 日历；[天] 历法；日程表vt. 将…列入表中；将…排入日程表",
     "phrase": "calendar practice",
     "example": "Review the word \"calendar\" in context.",
     "level": "CET-4",
@@ -7055,7 +7055,7 @@ const words = [
   {
     "word": "canal",
     "phonetic": "/k??n?l/",
-    "meaning": "n. 运河；[地理] 水道；[建] 管道；灌溉水渠vt. 在...开凿运河n. (Canal)人名；(英、法、西、意、葡)卡纳尔；(土)贾纳尔",
+    "meaning": "n. 运河；[地理] 水道；[建] 管道；灌溉水渠vt. 在…开凿运河n. (Canal)人名；(英、法、西、意、葡)卡纳尔；(土)贾纳尔",
     "phrase": "canal practice",
     "example": "Review the word \"canal\" in context.",
     "level": "CET-4",
@@ -7120,7 +7120,7 @@ const words = [
   {
     "word": "candy",
     "phonetic": "/?k?ndi/",
-    "meaning": "n. 糖果，巧克力；冰糖；（糖果包装的）毒品；中看不中用的东西v. 把......制成蜜饯；用糖煮；使结晶",
+    "meaning": "n. 糖果，巧克力；冰糖；（糖果包装的）毒品；中看不中用的东西v. 把……制成蜜饯；用糖煮；使结晶",
     "phrase": "candy practice",
     "example": "Review the word \"candy\" in context.",
     "level": "CET-4",
@@ -7198,7 +7198,7 @@ const words = [
   {
     "word": "cap",
     "phonetic": "/k?p/",
-    "meaning": "n. 盖；帽子vi. 脱帽致意vt. 覆盖；胜过；给......戴帽；加盖于n. (Cap) （法、德、罗）卡普（人名）；（塞、捷）察普（人名）",
+    "meaning": "n. 盖；帽子vi. 脱帽致意vt. 覆盖；胜过；给……戴帽；加盖于n. (Cap) （法、德、罗）卡普（人名）；（塞、捷）察普（人名）",
     "phrase": "cap practice",
     "example": "Review the word \"cap\" in context.",
     "level": "CET-4",
@@ -7211,7 +7211,7 @@ const words = [
   {
     "word": "capable",
     "phonetic": "/?ke?p?bl/",
-    "meaning": "adj. 有能力的；有才干的；容许......的；可以做（某事）的；综合性的；有资格的",
+    "meaning": "adj. 有能力的；有才干的；容许……的；可以做（某事）的；综合性的；有资格的",
     "phrase": "capable practice",
     "example": "Review the word \"capable\" in context.",
     "level": "CET-4",
@@ -7498,7 +7498,7 @@ const words = [
   {
     "word": "case",
     "phonetic": "/ke?s/",
-    "meaning": "n. 情况；实例；箱vt. 包围；把...装于容器中n. (Case)人名；(英)凯斯；(西)卡塞；(法)卡斯",
+    "meaning": "n. 情况；实例；箱vt. 包围；把…装于容器中n. (Case)人名；(英)凯斯；(西)卡塞；(法)卡斯",
     "phrase": "case practice",
     "example": "Review the word \"case\" in context.",
     "level": "CET-4",
@@ -7511,7 +7511,7 @@ const words = [
   {
     "word": "cash",
     "phonetic": "/k??/",
-    "meaning": "n. 现款，现金vt. 将...兑现；支付现款n. (Cash)人名；(英)卡什",
+    "meaning": "n. 现款，现金vt. 将…兑现；支付现款n. (Cash)人名；(英)卡什",
     "phrase": "cash practice",
     "example": "Review the word \"cash\" in context.",
     "level": "CET-4",
@@ -7550,7 +7550,7 @@ const words = [
   {
     "word": "castle",
     "phonetic": "/?k?sl/",
-    "meaning": "n. 城堡；象棋中的车vt. 置...于城堡中；筑城堡防御n. (Castle)人名；(英)卡斯尔",
+    "meaning": "n. 城堡；象棋中的车vt. 置…于城堡中；筑城堡防御n. (Castle)人名；(英)卡斯尔",
     "phrase": "castle practice",
     "example": "Review the word \"castle\" in context.",
     "level": "CET-4",
@@ -7589,7 +7589,7 @@ const words = [
   {
     "word": "catalog",
     "phonetic": "/?k?t?l??ɡ/",
-    "meaning": "n. [图情][计] 目录；登记vt. 登记；为...编目录vi. 编目录；按确定价格收入目录（等于catalogue）",
+    "meaning": "n. [图情][计] 目录；登记vt. 登记；为…编目录vi. 编目录；按确定价格收入目录（等于catalogue）",
     "phrase": "catalog practice",
     "example": "Review the word \"catalog\" in context.",
     "level": "CET-4",
@@ -7719,7 +7719,7 @@ const words = [
   {
     "word": "cellar",
     "phonetic": "/?sel?r/",
-    "meaning": "n. 地窖；酒窖；地下室vt. 把...藏入地窖n. (Cellar)人名；(捷)采拉尔",
+    "meaning": "n. 地窖；酒窖；地下室vt. 把…藏入地窖n. (Cellar)人名；(捷)采拉尔",
     "phrase": "cellar practice",
     "example": "Review the word \"cellar\" in context.",
     "level": "CET-4",
@@ -7914,7 +7914,7 @@ const words = [
   {
     "word": "chair",
     "phonetic": "/t?er/",
-    "meaning": "n. 椅子；讲座；（会议的）主席位；大学教授的职位vt. 担任（会议的）主席；使...入座；使就任要职n. (Chair)人名；(法)谢尔",
+    "meaning": "n. 椅子；讲座；（会议的）主席位；大学教授的职位vt. 担任（会议的）主席；使…入座；使就任要职n. (Chair)人名；(法)谢尔",
     "phrase": "chair practice",
     "example": "Review the word \"chair\" in context.",
     "level": "CET-4",
@@ -7966,7 +7966,7 @@ const words = [
   {
     "word": "chamber",
     "phonetic": "/?t?e?mb?r/",
-    "meaning": "n. （身体或器官内的）室，膛；房间；会所adj. 室内的；私人的，秘密的vt. 把...关在室内；装填（弹药等）n. (Chamber)人名；(英)钱伯",
+    "meaning": "n. （身体或器官内的）室，膛；房间；会所adj. 室内的；私人的，秘密的vt. 把…关在室内；装填（弹药等）n. (Chamber)人名；(英)钱伯",
     "phrase": "chamber practice",
     "example": "Review the word \"chamber\" in context.",
     "level": "CET-4",
@@ -7992,7 +7992,7 @@ const words = [
   {
     "word": "chance",
     "phonetic": "/t??ns/",
-    "meaning": "n. 机会，际遇；运气，侥幸；可能性vt. 偶然发生；冒......的险vi. 碰巧；偶然被发现adj. 意外的，偶然的，碰巧的n. (Chance)人名；(英)钱斯",
+    "meaning": "n. 机会，际遇；运气，侥幸；可能性vt. 偶然发生；冒……的险vi. 碰巧；偶然被发现adj. 意外的，偶然的，碰巧的n. (Chance)人名；(英)钱斯",
     "phrase": "chance practice",
     "example": "Review the word \"chance\" in context.",
     "level": "CET-4",
@@ -8031,7 +8031,7 @@ const words = [
   {
     "word": "chapter",
     "phonetic": "/?t??pt?r/",
-    "meaning": "n. 章，回；（俱乐部、协会等的）分会；人生或历史上的重要时期vt. 把...分成章节",
+    "meaning": "n. 章，回；（俱乐部、协会等的）分会；人生或历史上的重要时期vt. 把…分成章节",
     "phrase": "chapter practice",
     "example": "Review the word \"chapter\" in context.",
     "level": "CET-4",
@@ -8109,7 +8109,7 @@ const words = [
   {
     "word": "chart",
     "phonetic": "/t?ɑ?rt/",
-    "meaning": "n. 图表；海图；图纸；排行榜vt. 绘制......的图表；在海图上标出；详细计划；记录；记述；跟踪（进展或发展）n. （Chart）（泰）察（人名）",
+    "meaning": "n. 图表；海图；图纸；排行榜vt. 绘制……的图表；在海图上标出；详细计划；记录；记述；跟踪（进展或发展）n. （Chart）（泰）察（人名）",
     "phrase": "chart practice",
     "example": "Review the word \"chart\" in context.",
     "level": "CET-4",
@@ -8161,7 +8161,7 @@ const words = [
   {
     "word": "check",
     "phonetic": "/t?ek/",
-    "meaning": "vt. 检查，核对；制止，抑制；在...上打勾；托运vi. 核实，查核；中止；打勾；[象棋]将一军n. 美支票；制止，抑制；检验，核对n. （英）切克（人名）",
+    "meaning": "vt. 检查，核对；制止，抑制；在…上打勾；托运vi. 核实，查核；中止；打勾；[象棋]将一军n. 美支票；制止，抑制；检验，核对n. （英）切克（人名）",
     "phrase": "check practice",
     "example": "Review the word \"check\" in context.",
     "level": "CET-4",
@@ -8174,7 +8174,7 @@ const words = [
   {
     "word": "cheek",
     "phonetic": "/t?i?k/",
-    "meaning": "n. 面颊，脸颊；臀部vt. 无礼地向...讲话，对...大胆无礼n. (Cheek)人名；(英)奇克",
+    "meaning": "n. 面颊，脸颊；臀部vt. 无礼地向…讲话，对…大胆无礼n. (Cheek)人名；(英)奇克",
     "phrase": "cheek practice",
     "example": "Review the word \"cheek\" in context.",
     "level": "CET-4",
@@ -8551,7 +8551,7 @@ const words = [
   {
     "word": "church",
     "phonetic": "/t???rt?/",
-    "meaning": "n. 教堂；礼拜；教派adj. 教会的；礼拜的vt. 领...到教堂接受宗教仪式n. (Church)人名；(英)丘奇",
+    "meaning": "n. 教堂；礼拜；教派adj. 教会的；礼拜的vt. 领…到教堂接受宗教仪式n. (Church)人名；(英)丘奇",
     "phrase": "church practice",
     "example": "Review the word \"church\" in context.",
     "level": "CET-4",
@@ -8590,7 +8590,7 @@ const words = [
   {
     "word": "circle",
     "phonetic": "/?s??rkl/",
-    "meaning": "n. 循环，周期；圆；圈子；圆形物vi. 盘旋，旋转；环行vt. 画圆圈；环绕...移动",
+    "meaning": "n. 循环，周期；圆；圈子；圆形物vi. 盘旋，旋转；环行vt. 画圆圈；环绕…移动",
     "phrase": "circle practice",
     "example": "Review the word \"circle\" in context.",
     "level": "CET-4",
@@ -8603,7 +8603,7 @@ const words = [
   {
     "word": "circuit",
     "phonetic": "/?s??rk?t/",
-    "meaning": "n. [电子] 电路，回路；巡回；一圈；环道vi. 环行vt. 绕回...环行",
+    "meaning": "n. [电子] 电路，回路；巡回；一圈；环道vi. 环行vt. 绕回…环行",
     "phrase": "circuit practice",
     "example": "Review the word \"circuit\" in context.",
     "level": "CET-4",
@@ -9058,8 +9058,8 @@ const words = [
   },
   {
     "word": "clothe",
-    "phonetic": "/klo?e/",
-    "meaning": "vt. 给...穿衣；覆盖；赋予",
+    "phonetic": "/klo??/",
+    "meaning": "vt. 给…穿衣；覆盖；赋予",
     "phrase": "clothe practice",
     "example": "Review the word \"clothe\" in context.",
     "level": "CET-4",
@@ -9071,7 +9071,7 @@ const words = [
   },
   {
     "word": "clothes",
-    "phonetic": "/klo?ez,klo?z/",
+    "phonetic": "/klo??z,klo?z/",
     "meaning": "n. 衣服",
     "phrase": "clothes practice",
     "example": "Review the word \"clothes\" in context.",
@@ -9084,8 +9084,8 @@ const words = [
   },
   {
     "word": "clothing",
-    "phonetic": "/?klo?e??/",
-    "meaning": "n. （总称）[服装] 服装；帆装v. 覆盖（clothe的ing形式）；给...穿衣",
+    "phonetic": "/?klo????/",
+    "meaning": "n. （总称）[服装] 服装；帆装v. 覆盖（clothe的ing形式）；给…穿衣",
     "phrase": "clothing practice",
     "example": "Review the word \"clothing\" in context.",
     "level": "CET-4",
@@ -9137,7 +9137,7 @@ const words = [
   {
     "word": "clue",
     "phonetic": "/klu?/",
-    "meaning": "n. 线索；（故事等的）情节vt. 为...提供线索；为...提供情况",
+    "meaning": "n. 线索；（故事等的）情节vt. 为…提供线索；为…提供情况",
     "phrase": "clue practice",
     "example": "Review the word \"clue\" in context.",
     "level": "CET-4",
@@ -9163,7 +9163,7 @@ const words = [
   {
     "word": "coach",
     "phonetic": "/ko?t?/",
-    "meaning": "n. 教练；旅客车厢；长途公车；四轮大马车vt. 训练；指导vi. 作指导；接受辅导；坐马车旅行n. 蔻驰（皮革品牌）",
+    "meaning": "n. 教练；旅客车厢；长途公车；四轮大马车vt. 训练；指导vi. 作指导；接受辅导；坐马车旅行n. ?蔻驰（皮革品牌）",
     "phrase": "coach practice",
     "example": "Review the word \"coach\" in context.",
     "level": "CET-4",
@@ -9176,7 +9176,7 @@ const words = [
   {
     "word": "coal",
     "phonetic": "/ko?l/",
-    "meaning": "n. 煤；（尤指燃烧着的）煤块；木炭v. 供煤；采煤，提炼煤；把......烧成炭；加煤",
+    "meaning": "n. 煤；（尤指燃烧着的）煤块；木炭v. 供煤；采煤，提炼煤；把……烧成炭；加煤",
     "phrase": "coal practice",
     "example": "Review the word \"coal\" in context.",
     "level": "CET-4",
@@ -9215,7 +9215,7 @@ const words = [
   {
     "word": "coat",
     "phonetic": "/ko?t/",
-    "meaning": "n. 外套vt. 覆盖...的表面n. (Coat)人名；(法)科阿",
+    "meaning": "n. 外套vt. 覆盖…的表面n. (Coat)人名；(法)科阿",
     "phrase": "coat practice",
     "example": "Review the word \"coat\" in context.",
     "level": "CET-4",
@@ -9319,7 +9319,7 @@ const words = [
   {
     "word": "collar",
     "phonetic": "/?kɑ?l?r/",
-    "meaning": "n. 衣领；颈圈vt. 抓住；给...上领子；给...套上颈圈n. (Collar)人名；(法)科拉尔；(西)科利亚尔；(英)科勒",
+    "meaning": "n. 衣领；颈圈vt. 抓住；给…上领子；给…套上颈圈n. (Collar)人名；(法)科拉尔；(西)科利亚尔；(英)科勒",
     "phrase": "collar practice",
     "example": "Review the word \"collar\" in context.",
     "level": "CET-4",
@@ -9501,7 +9501,7 @@ const words = [
   {
     "word": "come",
     "phonetic": "/k?m/",
-    "meaning": "vi. 来；开始；出现；发生；变成；到达vt. 做；假装；将满（...岁）int. 嗨！n. (Come)人名；(英)科姆；(阿尔巴)乔梅",
+    "meaning": "vi. 来；开始；出现；发生；变成；到达vt. 做；假装；将满（…岁）int. 嗨！n. (Come)人名；(英)科姆；(阿尔巴)乔梅",
     "phrase": "come practice",
     "example": "Review the word \"come\" in context.",
     "level": "CET-4",
@@ -9618,7 +9618,7 @@ const words = [
   {
     "word": "commit",
     "phonetic": "/k??m?t/",
-    "meaning": "vt. 犯罪；把...交托给；指派...作战；使...承担义务；（公开地）表示意见vi. 忠于（某个人、机构等）；承诺",
+    "meaning": "vt. 犯罪；把...交托给；指派…作战；使…承担义务；（公开地）表示意见vi. 忠于（某个人、机构等）；承诺",
     "phrase": "commit practice",
     "example": "Review the word \"commit\" in context.",
     "level": "CET-4",
@@ -9774,7 +9774,7 @@ const words = [
   {
     "word": "compare",
     "phonetic": "/k?m?per/",
-    "meaning": "v. 比较，对比；与......类似，将......比作；相比，匹敌；构成（形容词或副词）的比较级和最高级n. 比较",
+    "meaning": "v. 比较，对比；与……类似，将……比作；相比，匹敌；构成（形容词或副词）的比较级和最高级n. 比较",
     "phrase": "compare practice",
     "example": "Review the word \"compare\" in context.",
     "level": "CET-4",
@@ -9982,7 +9982,7 @@ const words = [
   {
     "word": "compose",
     "phonetic": "/k?m?po?z/",
-    "meaning": "vt. 构成；写作；使平静；排...的版vi. 组成；作曲；排字",
+    "meaning": "vt. 构成；写作；使平静；排…的版vi. 组成；作曲；排字",
     "phrase": "compose practice",
     "example": "Review the word \"compose\" in context.",
     "level": "CET-4",
@@ -10060,7 +10060,7 @@ const words = [
   {
     "word": "comprise",
     "phonetic": "/k?m?pra?z/",
-    "meaning": "vt. 包含；由...组成",
+    "meaning": "vt. 包含；由…组成",
     "phrase": "comprise practice",
     "example": "Review the word \"comprise\" in context.",
     "level": "CET-4",
@@ -10190,7 +10190,7 @@ const words = [
   {
     "word": "concerning",
     "phonetic": "/k?n?s??rn??/",
-    "meaning": "prep. 关于；就...而言v. 涉及；使关心（concern的ing形式）；忧虑",
+    "meaning": "prep. 关于；就…而言v. 涉及；使关心（concern的ing形式）；忧虑",
     "phrase": "concerning practice",
     "example": "Review the word \"concerning\" in context.",
     "level": "CET-4",
@@ -10282,7 +10282,7 @@ const words = [
   {
     "word": "condition",
     "phonetic": "/k?n?d??n/",
-    "meaning": "n. 条件；情况；环境；身份vt. 决定；使适应；使健康；以...为条件",
+    "meaning": "n. 条件；情况；环境；身份vt. 决定；使适应；使健康；以…为条件",
     "phrase": "condition practice",
     "example": "Review the word \"condition\" in context.",
     "level": "CET-4",
@@ -10699,7 +10699,7 @@ const words = [
   {
     "word": "consist",
     "phonetic": "/k?n?s?st/",
-    "meaning": "vi. 由...组成；在于；符合",
+    "meaning": "vi. 由…组成；在于；符合",
     "phrase": "consist practice",
     "example": "Review the word \"consist\" in context.",
     "level": "CET-4",
@@ -10778,7 +10778,7 @@ const words = [
   {
     "word": "consult",
     "phonetic": "/k?n?s?lt/",
-    "meaning": "vt. 查阅；商量；向...请教vi. 请教；商议；当顾问",
+    "meaning": "vt. 查阅；商量；向…请教vi. 请教；商议；当顾问",
     "phrase": "consult practice",
     "example": "Review the word \"consult\" in context.",
     "level": "CET-4",
@@ -10791,7 +10791,7 @@ const words = [
   {
     "word": "consume",
     "phonetic": "/k?n?su?m/",
-    "meaning": "vt. 消耗，消费；使...着迷；挥霍vi. 耗尽，毁灭；耗尽生命",
+    "meaning": "vt. 消耗，消费；使…着迷；挥霍vi. 耗尽，毁灭；耗尽生命",
     "phrase": "consume practice",
     "example": "Review the word \"consume\" in context.",
     "level": "CET-4",
@@ -10934,7 +10934,7 @@ const words = [
   {
     "word": "continue",
     "phonetic": "/k?n?t?nju?/",
-    "meaning": "vi. 继续，延续；仍旧，连续vt. 继续说...；使...继续；使...延长",
+    "meaning": "vi. 继续，延续；仍旧，连续vt. 继续说…；使…继续；使…延长",
     "phrase": "continue practice",
     "example": "Review the word \"continue\" in context.",
     "level": "CET-4",
@@ -11013,7 +11013,7 @@ const words = [
   {
     "word": "contribute",
     "phonetic": "/k?n?tr?bju?t/",
-    "meaning": "vt. 贡献，出力；投稿；捐献vi. 有助于，促成，是......的原因之一；发表意见，提议",
+    "meaning": "vt. 贡献，出力；投稿；捐献vi. 有助于，促成，是……的原因之一；发表意见，提议",
     "phrase": "contribute practice",
     "example": "Review the word \"contribute\" in context.",
     "level": "CET-4 / English II",
@@ -11132,7 +11132,7 @@ const words = [
   {
     "word": "convert",
     "phonetic": "/k?n?v??rt/",
-    "meaning": "vt. 使转变；转换...；使...改变信仰vi. 转变，变换；皈依；改变信仰n. 皈依者；改变宗教信仰者n. (Convert)人名；(法)孔韦尔",
+    "meaning": "vt. 使转变；转换…；使…改变信仰vi. 转变，变换；皈依；改变信仰n. 皈依者；改变宗教信仰者n. (Convert)人名；(法)孔韦尔",
     "phrase": "convert practice",
     "example": "Review the word \"convert\" in context.",
     "level": "CET-4",
@@ -11184,7 +11184,7 @@ const words = [
   {
     "word": "cool",
     "phonetic": "/ku?l/",
-    "meaning": "adj. 凉爽的；冷静的；出色的vt. 使...冷却；使...平静下来vi. 变凉；平息n. 凉爽；凉爽的空气adv. 冷静地n. (Cool)人名；(法)科尔；(英)库尔",
+    "meaning": "adj. 凉爽的；冷静的；出色的vt. 使…冷却；使…平静下来vi. 变凉；平息n. 凉爽；凉爽的空气adv. 冷静地n. (Cool)人名；(法)科尔；(英)库尔",
     "phrase": "cool practice",
     "example": "Review the word \"cool\" in context.",
     "level": "CET-4",
@@ -11210,7 +11210,7 @@ const words = [
   {
     "word": "coordinate",
     "phonetic": "/ko????rd?ne?t/",
-    "meaning": "v. 调节，配合；使动作协调；（衣服、家具等）搭配；与......形成共价键adj. 同等的，并列的；配位的；坐标的n. 坐标；配套服装；同等的人或物",
+    "meaning": "v. 调节，配合；使动作协调；（衣服、家具等）搭配；与……形成共价键adj. 同等的，并列的；配位的；坐标的n. 坐标；配套服装；同等的人或物",
     "phrase": "coordinate practice",
     "example": "Review the word \"coordinate\" in context.",
     "level": "CET-4 / English II",
@@ -11316,7 +11316,7 @@ const words = [
   {
     "word": "corner",
     "phonetic": "/?k??rn?r/",
-    "meaning": "n. 角落，拐角处；地区，偏僻处；困境，窘境vi. 囤积；相交成角vt. 垄断；迫至一隅；使陷入绝境；把...难住n. (Corner)人名；(法)科尔内；(英)科纳",
+    "meaning": "n. 角落，拐角处；地区，偏僻处；困境，窘境vi. 囤积；相交成角vt. 垄断；迫至一隅；使陷入绝境；把…难住n. (Corner)人名；(法)科尔内；(英)科纳",
     "phrase": "corner practice",
     "example": "Review the word \"corner\" in context.",
     "level": "CET-4",
@@ -11615,7 +11615,7 @@ const words = [
   {
     "word": "court",
     "phonetic": "/k??rt/",
-    "meaning": "n. 法院；球场；朝廷；奉承vt. 招致（失败、危险等）；向...献殷勤；设法获得vi. 求爱n. (Court)人名；(英)考特；(法)库尔",
+    "meaning": "n. 法院；球场；朝廷；奉承vt. 招致（失败、危险等）；向…献殷勤；设法获得vi. 求爱n. (Court)人名；(英)考特；(法)库尔",
     "phrase": "court practice",
     "example": "Review the word \"court\" in context.",
     "level": "CET-4",
@@ -11810,7 +11810,7 @@ const words = [
   {
     "word": "credit",
     "phonetic": "/?kred?t/",
-    "meaning": "n. 信用，信誉；[金融] 贷款；学分；信任；声望vt. 相信，信任；把...归给，归功于；赞颂",
+    "meaning": "n. 信用，信誉；[金融] 贷款；学分；信任；声望vt. 相信，信任；把…归给，归功于；赞颂",
     "phrase": "credit practice",
     "example": "Review the word \"credit\" in context.",
     "level": "CET-4",
@@ -11862,7 +11862,7 @@ const words = [
   {
     "word": "crime",
     "phonetic": "/kra?m/",
-    "meaning": "n. 罪行，犯罪；罪恶；犯罪活动vt. 控告......违反纪律",
+    "meaning": "n. 罪行，犯罪；罪恶；犯罪活动vt. 控告……违反纪律",
     "phrase": "crime practice",
     "example": "Review the word \"crime\" in context.",
     "level": "CET-4",
@@ -11888,7 +11888,7 @@ const words = [
   {
     "word": "cripple",
     "phonetic": "/?kr?pl/",
-    "meaning": "v. （使）跛；（使）残废；削弱；严重毁坏（机器）；给......造成严重问题n. 古，冒犯跛子，残废人",
+    "meaning": "v. （使）跛；（使）残废；削弱；严重毁坏（机器）；给……造成严重问题n. 古，冒犯跛子，残废人",
     "phrase": "cripple practice",
     "example": "Review the word \"cripple\" in context.",
     "level": "CET-4",
@@ -12018,7 +12018,7 @@ const words = [
   {
     "word": "crown",
     "phonetic": "/kra?n/",
-    "meaning": "n. 王冠；花冠；王权；顶点vt. 加冕；居...之顶；表彰；使圆满完成n. (Crown)人名；(英)克朗",
+    "meaning": "n. 王冠；花冠；王权；顶点vt. 加冕；居…之顶；表彰；使圆满完成n. (Crown)人名；(英)克朗",
     "phrase": "crown practice",
     "example": "Review the word \"crown\" in context.",
     "level": "CET-4",
@@ -12070,7 +12070,7 @@ const words = [
   {
     "word": "crust",
     "phonetic": "/kr?st/",
-    "meaning": "n. 地壳；外壳；面包皮；坚硬外皮vi. 结硬皮；结成外壳vt. 盖以硬皮；在...上结硬皮",
+    "meaning": "n. 地壳；外壳；面包皮；坚硬外皮vi. 结硬皮；结成外壳vt. 盖以硬皮；在…上结硬皮",
     "phrase": "crust practice",
     "example": "Review the word \"crust\" in context.",
     "level": "CET-4",
@@ -12109,7 +12109,7 @@ const words = [
   {
     "word": "cube",
     "phonetic": "/kju?b/",
-    "meaning": "n. 立方；立方体；骰子vt. 使成立方形；使自乘二次；量...的体积n. (Cube)人名；(瑞典、德)库贝",
+    "meaning": "n. 立方；立方体；骰子vt. 使成立方形；使自乘二次；量…的体积n. (Cube)人名；(瑞典、德)库贝",
     "phrase": "cube practice",
     "example": "Review the word \"cube\" in context.",
     "level": "CET-4",
@@ -12187,7 +12187,7 @@ const words = [
   {
     "word": "cup",
     "phonetic": "/k?p/",
-    "meaning": "n. 杯子；奖杯；酒杯vt. 使成杯状；为...拔火罐",
+    "meaning": "n. 杯子；奖杯；酒杯vt. 使成杯状；为…拔火罐",
     "phrase": "cup practice",
     "example": "Review the word \"cup\" in context.",
     "level": "CET-4",
@@ -12252,7 +12252,7 @@ const words = [
   {
     "word": "curl",
     "phonetic": "/k??rl/",
-    "meaning": "vt. 使...卷曲；使卷起来vi. 卷曲；盘绕n. 卷曲；卷发；螺旋状物n. (Curl)人名；(英)柯尔",
+    "meaning": "vt. 使…卷曲；使卷起来vi. 卷曲；盘绕n. 卷曲；卷发；螺旋状物n. (Curl)人名；(英)柯尔",
     "phrase": "curl practice",
     "example": "Review the word \"curl\" in context.",
     "level": "CET-4",
@@ -12317,7 +12317,7 @@ const words = [
   {
     "word": "cushion",
     "phonetic": "/?k??n/",
-    "meaning": "n. 垫子；起缓解作用之物；（猪等的）臀肉；银行储蓄vt. 给...安上垫子；把...安置在垫子上；缓和...的冲击",
+    "meaning": "n. 垫子；起缓解作用之物；（猪等的）臀肉；银行储蓄vt. 给…安上垫子；把…安置在垫子上；缓和…的冲击",
     "phrase": "cushion practice",
     "example": "Review the word \"cushion\" in context.",
     "level": "CET-4",
@@ -12564,7 +12564,7 @@ const words = [
   {
     "word": "date",
     "phonetic": "/de?t/",
-    "meaning": "n. 日期；约会；年代；枣椰子vi. 过时；注明日期；始于（某一历史时期）vt. 确定...年代；和...约会n. (Date)人名；(日)伊达 (姓)；(英)戴特",
+    "meaning": "n. 日期；约会；年代；枣椰子vi. 过时；注明日期；始于（某一历史时期）vt. 确定…年代；和…约会n. (Date)人名；(日)伊达 (姓)；(英)戴特",
     "phrase": "date practice",
     "example": "Review the word \"date\" in context.",
     "level": "CET-4",
@@ -13150,7 +13150,7 @@ const words = [
   {
     "word": "deliver",
     "phonetic": "/d??l?v?r/",
-    "meaning": "vt. 交付；发表；递送；释放；给予（打击）；给...接生vi. 实现；传送；履行；投递n. 投球",
+    "meaning": "vt. 交付；发表；递送；释放；给予（打击）；给…接生vi. 实现；传送；履行；投递n. 投球",
     "phrase": "deliver practice",
     "example": "Review the word \"deliver\" in context.",
     "level": "CET-4",
@@ -13255,7 +13255,7 @@ const words = [
   {
     "word": "deny",
     "phonetic": "/d??na?/",
-    "meaning": "vt. 否定，否认；拒绝给予；拒绝...的要求vi. 否认；拒绝",
+    "meaning": "vt. 否定，否认；拒绝给予；拒绝…的要求vi. 否认；拒绝",
     "phrase": "deny practice",
     "example": "Review the word \"deny\" in context.",
     "level": "CET-4",
@@ -13320,7 +13320,7 @@ const words = [
   {
     "word": "dependent",
     "phonetic": "/d??pend?nt/",
-    "meaning": "adj. 依靠的；从属的；取决于...的n. 依赖他人者；受赡养者",
+    "meaning": "adj. 依靠的；从属的；取决于…的n. 依赖他人者；受赡养者",
     "phrase": "dependent practice",
     "example": "Review the word \"dependent\" in context.",
     "level": "CET-4",
@@ -13386,7 +13386,7 @@ const words = [
   {
     "word": "descend",
     "phonetic": "/d??send/",
-    "meaning": "vi. 下降；下去；下来；遗传；屈尊vt. 下去；沿...向下",
+    "meaning": "vi. 下降；下去；下来；遗传；屈尊vt. 下去；沿…向下",
     "phrase": "descend practice",
     "example": "Review the word \"descend\" in context.",
     "level": "CET-4",
@@ -13477,7 +13477,7 @@ const words = [
   {
     "word": "desire",
     "phonetic": "/d??za??r/",
-    "meaning": "n. 欲望；要求，心愿；性欲vt. 想要；要求；希望得到......vi. 渴望n. （Desire）（刚（布）、英）德西雷（人名）",
+    "meaning": "n. 欲望；要求，心愿；性欲vt. 想要；要求；希望得到……vi. 渴望n. （Desire）（刚（布）、英）德西雷（人名）",
     "phrase": "desire practice",
     "example": "Review the word \"desire\" in context.",
     "level": "CET-4",
@@ -13725,7 +13725,7 @@ const words = [
   {
     "word": "devote",
     "phonetic": "/d??vo?t/",
-    "meaning": "v. 致力于，奉献于；把......用于，作......专用；降祸于，诅咒",
+    "meaning": "v. 致力于，奉献于；把……用于，作……专用；降祸于，诅咒",
     "phrase": "devote practice",
     "example": "Review the word \"devote\" in context.",
     "level": "CET-4",
@@ -13764,7 +13764,7 @@ const words = [
   {
     "word": "dial",
     "phonetic": "/?da??l/",
-    "meaning": "n. 转盘；刻度盘；钟面vi. 拨号vt. 给...拨号打电话n. (Dial)人名；(英)戴尔",
+    "meaning": "n. 转盘；刻度盘；钟面vi. 拨号vt. 给…拨号打电话n. (Dial)人名；(英)戴尔",
     "phrase": "dial practice",
     "example": "Review the word \"dial\" in context.",
     "level": "CET-4",
@@ -13881,7 +13881,7 @@ const words = [
   {
     "word": "die",
     "phonetic": "/da?/",
-    "meaning": "vi. 死亡；凋零；熄灭vt. 死，死于......n. 冲模，钢模；骰子n. (Die) （法、美、德）迭（人名）",
+    "meaning": "vi. 死亡；凋零；熄灭vt. 死，死于……n. 冲模，钢模；骰子n. (Die) （法、美、德）迭（人名）",
     "phrase": "die practice",
     "example": "Review the word \"die\" in context.",
     "level": "CET-4",
@@ -13894,7 +13894,7 @@ const words = [
   {
     "word": "differ",
     "phonetic": "/?d?f?r/",
-    "meaning": "vt. 使...相异；使...不同vi. 相异；意见分歧n. (Differ)人名；(法)迪费",
+    "meaning": "vt. 使…相异；使…不同vi. 相异；意见分歧n. (Differ)人名；(法)迪费",
     "phrase": "differ practice",
     "example": "Review the word \"differ\" in context.",
     "level": "CET-4",
@@ -14090,7 +14090,7 @@ const words = [
   {
     "word": "directly",
     "phonetic": "/d??rektli/",
-    "meaning": "adv. 直接地；立即；马上；正好地；坦率地conj. 一...就",
+    "meaning": "adv. 直接地；立即；马上；正好地；坦率地conj. 一…就",
     "phrase": "directly practice",
     "example": "Review the word \"directly\" in context.",
     "level": "CET-4",
@@ -14181,7 +14181,7 @@ const words = [
   {
     "word": "disappear",
     "phonetic": "/?d?s??p?r/",
-    "meaning": "vi. 消失；失踪；不复存在vt. 使...不存在；使...消失",
+    "meaning": "vi. 消失；失踪；不复存在vt. 使…不存在；使…消失",
     "phrase": "disappear practice",
     "example": "Review the word \"disappear\" in context.",
     "level": "CET-4",
@@ -14337,7 +14337,7 @@ const words = [
   {
     "word": "disease",
     "phonetic": "/d??zi?z/",
-    "meaning": "n. 病，[医] 疾病；弊病vt. 传染；使...有病",
+    "meaning": "n. 病，[医] 疾病；弊病vt. 传染；使…有病",
     "phrase": "disease practice",
     "example": "Review the word \"disease\" in context.",
     "level": "CET-4",
@@ -14506,7 +14506,7 @@ const words = [
   {
     "word": "dispute",
     "phonetic": "/d?'spju?t/",
-    "meaning": "n. 辩论；争吵；意见不同v. 辩论；对......进行质疑；争夺；抵抗（进攻）",
+    "meaning": "n. 辩论；争吵；意见不同v. 辩论；对……进行质疑；争夺；抵抗（进攻）",
     "phrase": "dispute practice",
     "example": "Review the word \"dispute\" in context.",
     "level": "CET-4",
@@ -14545,7 +14545,7 @@ const words = [
   {
     "word": "distance",
     "phonetic": "/?d?st?ns/",
-    "meaning": "n. 距离；远方；疏远；间隔vt. 疏远；把...远远甩在后面",
+    "meaning": "n. 距离；远方；疏远；间隔vt. 疏远；把…远远甩在后面",
     "phrase": "distance practice",
     "example": "Review the word \"distance\" in context.",
     "level": "CET-4",
@@ -14623,7 +14623,7 @@ const words = [
   {
     "word": "distribute",
     "phonetic": "/d??str?bju?t/",
-    "meaning": "vt. 分配；散布；分开；把...分类",
+    "meaning": "vt. 分配；散布；分开；把…分类",
     "phrase": "distribute practice",
     "example": "Review the word \"distribute\" in context.",
     "level": "CET-4",
@@ -14897,7 +14897,7 @@ const words = [
   {
     "word": "dose",
     "phonetic": "/do?s/",
-    "meaning": "n. 剂量；一剂，一服vi. 服药vt. 给药；给...服药n. (Dose)人名；(德)多泽；(意、西、葡、塞)多塞；(英)多斯",
+    "meaning": "n. 剂量；一剂，一服vi. 服药vt. 给药；给…服药n. (Dose)人名；(德)多泽；(意、西、葡、塞)多塞；(英)多斯",
     "phrase": "dose practice",
     "example": "Review the word \"dose\" in context.",
     "level": "CET-4",
@@ -15157,7 +15157,7 @@ const words = [
   {
     "word": "dread",
     "phonetic": "/dred/",
-    "meaning": "v. 惧怕，担心；敬畏n. 恐惧，可怕的人（或物）；（鸟群的）惊飞，惊起；将头发编成\"骇人\"发型的人adj. 可怕的；令人敬畏的",
+    "meaning": "v. 惧怕，担心；敬畏n. 恐惧，可怕的人（或物）；（鸟群的）惊飞，惊起；将头发编成“骇人”发型的人adj. 可怕的；令人敬畏的",
     "phrase": "dread practice",
     "example": "Review the word \"dread\" in context.",
     "level": "CET-4",
@@ -15196,7 +15196,7 @@ const words = [
   {
     "word": "drift",
     "phonetic": "/dr?ft/",
-    "meaning": "n. 漂流，漂移；趋势；漂流物vi. 漂流，漂移；漂泊vt. 使...漂流；使...受风吹积",
+    "meaning": "n. 漂流，漂移；趋势；漂流物vi. 漂流，漂移；漂泊vt. 使…漂流；使…受风吹积",
     "phrase": "drift practice",
     "example": "Review the word \"drift\" in context.",
     "level": "CET-4",
@@ -15300,7 +15300,7 @@ const words = [
   {
     "word": "drown",
     "phonetic": "/dra?n/",
-    "meaning": "vt. 淹没；把...淹死vi. 淹死；溺死n. (Drown)人名；(英)德朗",
+    "meaning": "vt. 淹没；把…淹死vi. 淹死；溺死n. (Drown)人名；(英)德朗",
     "phrase": "drown practice",
     "example": "Review the word \"drown\" in context.",
     "level": "CET-4",
@@ -15352,7 +15352,7 @@ const words = [
   {
     "word": "dry",
     "phonetic": "/dra?/",
-    "meaning": "adj. 干的；口渴的；枯燥无味的；禁酒的vt. 把...弄干vi. 变干n. 干涸n. (Dry)人名；(法)德里",
+    "meaning": "adj. 干的；口渴的；枯燥无味的；禁酒的vt. 把…弄干vi. 变干n. 干涸n. (Dry)人名；(法)德里",
     "phrase": "dry practice",
     "example": "Review the word \"dry\" in context.",
     "level": "CET-4",
@@ -15365,7 +15365,7 @@ const words = [
   {
     "word": "duck",
     "phonetic": "/d?k/",
-    "meaning": "n. 鸭子；鸭肉；（英）宝贝儿；零分vi. 闪避；没入水中vt. 躲避；猛按...入水n. (Duck)人名；(德、葡、匈)杜克",
+    "meaning": "n. 鸭子；鸭肉；（英）宝贝儿；零分vi. 闪避；没入水中vt. 躲避；猛按…入水n. (Duck)人名；(德、葡、匈)杜克",
     "phrase": "duck practice",
     "example": "Review the word \"duck\" in context.",
     "level": "CET-4",
@@ -15456,7 +15456,7 @@ const words = [
   {
     "word": "during",
     "phonetic": "/?d?r??/",
-    "meaning": "prep. 在......的期间；在......期间的某个时候n. (During) （美、瑞、英）迪兰（人名）",
+    "meaning": "prep. 在…...的期间；在......期间的某个时候n. (During) （美、瑞、英）迪兰（人名）",
     "phrase": "during practice",
     "example": "Review the word \"during\" in context.",
     "level": "CET-4",
@@ -15521,7 +15521,7 @@ const words = [
   {
     "word": "dye",
     "phonetic": "/da?/",
-    "meaning": "n. 染料；染色v. 染；把......染上颜色；被染色n. (Dye) （美、法）戴伊（人名）",
+    "meaning": "n. 染料；染色v. 染；把……染上颜色；被染色n. (Dye) （美、法）戴伊（人名）",
     "phrase": "dye practice",
     "example": "Review the word \"dye\" in context.",
     "level": "CET-4",
@@ -15808,7 +15808,7 @@ const words = [
   {
     "word": "edge",
     "phonetic": "/ed?/",
-    "meaning": "n. 边缘；优势；刀刃；锋利vt. 使锐利；将...开刃；给...加上边vi. 缓缓移动；侧着移动n. (Edge)人名；(英)埃奇",
+    "meaning": "n. 边缘；优势；刀刃；锋利vt. 使锐利；将…开刃；给…加上边vi. 缓缓移动；侧着移动n. (Edge)人名；(英)埃奇",
     "phrase": "edge practice",
     "example": "Review the word \"edge\" in context.",
     "level": "CET-4",
@@ -16003,7 +16003,7 @@ const words = [
   },
   {
     "word": "either",
-    "phonetic": "/?i?e?r,?a?e?r/",
+    "phonetic": "/?i???r,?a???r/",
     "meaning": "adj.任一的,(两方中的)每一方的 pron.任一,随便任一个 conj.或者,也",
     "phrase": "either practice",
     "example": "Review the word \"either\" in context.",
@@ -16659,7 +16659,7 @@ const words = [
   {
     "word": "engage",
     "phonetic": "/?n?ɡe?d?/",
-    "meaning": "vt. 吸引，占用；使参加；雇佣；使订婚；预定；攻击，与......开战；使啮合vi. 从事；参与；答应，保证",
+    "meaning": "vt. 吸引，占用；使参加；雇佣；使订婚；预定；攻击，与……开战；使啮合vi. 从事；参与；答应，保证",
     "phrase": "engage practice",
     "example": "Review the word \"engage\" in context.",
     "level": "CET-4",
@@ -16724,7 +16724,7 @@ const words = [
   {
     "word": "english",
     "phonetic": "/???ɡl??/",
-    "meaning": "adj. 英格兰人的；英格兰的；英文的n. 英语；英格兰人；（台球中的）侧旋v. 把......译成英语n. （美、加、英、澳）英格利希（人名）",
+    "meaning": "adj. 英格兰人的；英格兰的；英文的n. 英语；英格兰人；（台球中的）侧旋v. 把……译成英语n. （美、加、英、澳）英格利希（人名）",
     "phrase": "english practice",
     "example": "Review the word \"english\" in context.",
     "level": "CET-4",
@@ -16868,7 +16868,7 @@ const words = [
   {
     "word": "entitle",
     "phonetic": "/?n?ta?tl/",
-    "meaning": "v. 给（某人）权利（或资格）；给......题名；称呼",
+    "meaning": "v. 给（某人）权利（或资格）；给……题名；称呼",
     "phrase": "entitle practice",
     "example": "Review the word \"entitle\" in context.",
     "level": "CET-4",
@@ -17089,7 +17089,7 @@ const words = [
   {
     "word": "essay",
     "phonetic": "/?ese?/",
-    "meaning": "n. 散文；试图；随笔vt. 尝试；对...做试验",
+    "meaning": "n. 散文；试图；随笔vt. 尝试；对…做试验",
     "phrase": "essay practice",
     "example": "Review the word \"essay\" in context.",
     "level": "CET-4",
@@ -17181,7 +17181,7 @@ const words = [
   {
     "word": "evaluate",
     "phonetic": "/??v?ljue?t/",
-    "meaning": "vt. 评价；估价；求...的值vi. 评价；估价",
+    "meaning": "vt. 评价；估价；求…的值vi. 评价；估价",
     "phrase": "evaluate practice",
     "example": "Review the word \"evaluate\" in context.",
     "level": "CET-4 / English II",
@@ -17195,7 +17195,7 @@ const words = [
   {
     "word": "evaporate",
     "phonetic": "/??v?p?re?t/",
-    "meaning": "vt. 使......蒸发；使......脱水；使......消失vi. 蒸发，挥发；消失，失踪",
+    "meaning": "vt. 使……蒸发；使……脱水；使……消失vi. 蒸发，挥发；消失，失踪",
     "phrase": "evaporate practice",
     "example": "Review the word \"evaporate\" in context.",
     "level": "CET-4",
@@ -17286,7 +17286,7 @@ const words = [
   {
     "word": "every",
     "phonetic": "/?evri/",
-    "meaning": "adj. 每一的，每个的；每隔......的；（用于强调）所有可能的，完全可能的n. (Every) （美、荷、瑞典）埃夫里（人名）",
+    "meaning": "adj. 每一的，每个的；每隔……的；（用于强调）所有可能的，完全可能的n. (Every) （美、荷、瑞典）埃夫里（人名）",
     "phrase": "every practice",
     "example": "Review the word \"every\" in context.",
     "level": "CET-4",
@@ -17509,7 +17509,7 @@ const words = [
   {
     "word": "example",
     "phonetic": "/?ɡ?z?mpl/",
-    "meaning": "n. 例子；榜样vt. 作为...的例子；为...做出榜样vi. 举例",
+    "meaning": "n. 例子；榜样vt. 作为…的例子；为…做出榜样vi. 举例",
     "phrase": "example practice",
     "example": "Review the word \"example\" in context.",
     "level": "CET-4",
@@ -17561,7 +17561,7 @@ const words = [
   {
     "word": "except",
     "phonetic": "/?k?sept/",
-    "meaning": "prep. 除......之外conj. 只是；除非；除......之外；要不是由于v. 不计，把......除外；反对",
+    "meaning": "prep. 除……之外conj. 只是；除非；除……之外；要不是由于v. 不计，把……除外；反对",
     "phrase": "except practice",
     "example": "Review the word \"except\" in context.",
     "level": "CET-4",
@@ -17626,7 +17626,7 @@ const words = [
   {
     "word": "excite",
     "phonetic": "/?k?sa?t/",
-    "meaning": "v. 使兴奋；刺激，使紧张不安；激起，引发；激发，激励；激发（性欲）；使......活动",
+    "meaning": "v. 使兴奋；刺激，使紧张不安；激起，引发；激发，激励；激发（性欲）；使……活动",
     "phrase": "excite practice",
     "example": "Review the word \"excite\" in context.",
     "level": "CET-4",
@@ -17704,7 +17704,7 @@ const words = [
   {
     "word": "excuse",
     "phonetic": "/?k?skju?s/",
-    "meaning": "n. 借口；理由；拙劣样品；假条v. 原谅；为......申辩；准许......离开；给......免去；作为借口；请求宽恕",
+    "meaning": "n. 借口；理由；拙劣样品；假条v. 原谅；为……申辩；准许……离开；给……免去；作为借口；请求宽恕",
     "phrase": "excuse practice",
     "example": "Review the word \"excuse\" in context.",
     "level": "CET-4",
@@ -17900,7 +17900,7 @@ const words = [
   {
     "word": "expense",
     "phonetic": "/?k?spens/",
-    "meaning": "n. 损失，代价；消费；开支vt. 向...收取费用vi. 被花掉",
+    "meaning": "n. 损失，代价；消费；开支vt. 向…收取费用vi. 被花掉",
     "phrase": "expense practice",
     "example": "Review the word \"expense\" in context.",
     "level": "CET-4",
@@ -18134,7 +18134,7 @@ const words = [
   {
     "word": "extend",
     "phonetic": "/?k?stend/",
-    "meaning": "vt. 延伸；扩大；推广；伸出；给予；使竭尽全力；对...估价vi. 延伸；扩大；伸展；使疏开",
+    "meaning": "vt. 延伸；扩大；推广；伸出；给予；使竭尽全力；对…估价vi. 延伸；扩大；伸展；使疏开",
     "phrase": "extend practice",
     "example": "Review the word \"extend\" in context.",
     "level": "CET-4",
@@ -18316,7 +18316,7 @@ const words = [
   {
     "word": "factor",
     "phonetic": "/?f?kt?r/",
-    "meaning": "n. 因素；要素；[物] 因数；代理人vi. 做代理商vt. 把...作为因素计入；代理经营；把...分解成n. (Factor)人名；(英)法克特",
+    "meaning": "n. 因素；要素；[物] 因数；代理人vi. 做代理商vt. 把…作为因素计入；代理经营；把…分解成n. (Factor)人名；(英)法克特",
     "phrase": "factor practice",
     "example": "Review the word \"factor\" in context.",
     "level": "CET-4 / English II",
@@ -18654,7 +18654,7 @@ const words = [
   },
   {
     "word": "farther",
-    "phonetic": "/?fɑ?re?r/",
+    "phonetic": "/?fɑ?r??r/",
     "meaning": "adv. 更远地；此外；更进一步地adj. 进一步的；更远的（far的比较级）",
     "phrase": "farther practice",
     "example": "Review the word \"farther\" in context.",
@@ -18668,7 +18668,7 @@ const words = [
   {
     "word": "fashion",
     "phonetic": "/?f??n/",
-    "meaning": "n. 时尚；时装；样式；方式；时髦人物vt. 使用；改变；做成...的形状",
+    "meaning": "n. 时尚；时装；样式；方式；时髦人物vt. 使用；改变；做成…的形状",
     "phrase": "fashion practice",
     "example": "Review the word \"fashion\" in context.",
     "level": "CET-4",
@@ -18745,8 +18745,8 @@ const words = [
   },
   {
     "word": "father",
-    "phonetic": "/?fɑ?e?r/",
-    "meaning": "n. 父亲，爸爸；神父；祖先；前辈vt. 发明，创立；当...的父亲",
+    "phonetic": "/?fɑ???r/",
+    "meaning": "n. 父亲，爸爸；神父；祖先；前辈vt. 发明，创立；当…的父亲",
     "phrase": "father practice",
     "example": "Review the word \"father\" in context.",
     "level": "CET-4",
@@ -18837,7 +18837,7 @@ const words = [
   {
     "word": "fear",
     "phonetic": "/f?r/",
-    "meaning": "n. 害怕；恐惧；敬畏；担心vt. 害怕；敬畏；为...担心vi. 害怕；敬畏；为...担心",
+    "meaning": "n. 害怕；恐惧；敬畏；担心vt. 害怕；敬畏；为…担心vi. 害怕；敬畏；为…担心",
     "phrase": "fear practice",
     "example": "Review the word \"fear\" in context.",
     "level": "CET-4",
@@ -18888,7 +18888,7 @@ const words = [
   },
   {
     "word": "feather",
-    "phonetic": "/?fee?r/",
+    "phonetic": "/?fe??r/",
     "meaning": "n. 羽毛vt. 用羽毛装饰vi. 长羽毛n. (Feather)人名；(英)费瑟",
     "phrase": "feather practice",
     "example": "Review the word \"feather\" in context.",
@@ -18902,7 +18902,7 @@ const words = [
   {
     "word": "feature",
     "phonetic": "/?fi?t??r/",
-    "meaning": "n. 特色，特征；容貌；特写或专题节目vi. 起重要作用vt. 特写；以...为特色；由...主演",
+    "meaning": "n. 特色，特征；容貌；特写或专题节目vi. 起重要作用vt. 特写；以…为特色；由…主演",
     "phrase": "feature practice",
     "example": "Review the word \"feature\" in context.",
     "level": "CET-4 / English II",
@@ -18942,7 +18942,7 @@ const words = [
   {
     "word": "fee",
     "phonetic": "/fi?/",
-    "meaning": "n. 费用；酬金；小费vt. 付费给......n. (Fee)人名；(英、柬)菲",
+    "meaning": "n. 费用；酬金；小费vt. 付费给……n. (Fee)人名；(英、柬)菲",
     "phrase": "fee practice",
     "example": "Review the word \"fee\" in context.",
     "level": "CET-4",
@@ -19267,7 +19267,7 @@ const words = [
   {
     "word": "file",
     "phonetic": "/fa?l/",
-    "meaning": "n. 文件；档案；文件夹；锉刀vt. 提出；锉；琢磨；把...归档vi. 列队行进；用锉刀锉n. (File)人名；(匈、塞)菲莱",
+    "meaning": "n. 文件；档案；文件夹；锉刀vt. 提出；锉；琢磨；把…归档vi. 列队行进；用锉刀锉n. (File)人名；(匈、塞)菲莱",
     "phrase": "file practice",
     "example": "Review the word \"file\" in context.",
     "level": "CET-4",
@@ -19293,7 +19293,7 @@ const words = [
   {
     "word": "film",
     "phonetic": "/f?lm/",
-    "meaning": "n. 电影；薄膜；胶卷；轻烟vt. 在...上覆以薄膜；把...拍成电影vi. 摄制电影；生薄膜；变得朦胧",
+    "meaning": "n. 电影；薄膜；胶卷；轻烟vt. 在…上覆以薄膜；把…拍成电影vi. 摄制电影；生薄膜；变得朦胧",
     "phrase": "film practice",
     "example": "Review the word \"film\" in context.",
     "level": "CET-4",
@@ -19345,7 +19345,7 @@ const words = [
   {
     "word": "finance",
     "phonetic": "/?fa?n?ns/",
-    "meaning": "n. 财政，财政学；金融vt. 负担经费，供给...经费vi. 筹措资金n. (Finance)人名；(法)菲南斯",
+    "meaning": "n. 财政，财政学；金融vt. 负担经费，供给…经费vi. 筹措资金n. (Finance)人名；(法)菲南斯",
     "phrase": "finance practice",
     "example": "Review the word \"finance\" in context.",
     "level": "CET-4",
@@ -19631,7 +19631,7 @@ const words = [
   {
     "word": "flavour",
     "phonetic": "/?fle?v?r/",
-    "meaning": "n. 香味；滋味vt. 给......调味；给......增添风趣",
+    "meaning": "n. 香味；滋味vt. 给……调味；给……增添风趣",
     "phrase": "flavour practice",
     "example": "Review the word \"flavour\" in context.",
     "level": "CET-4",
@@ -19657,7 +19657,7 @@ const words = [
   {
     "word": "flesh",
     "phonetic": "/fle?/",
-    "meaning": "n. 肉；肉体vt. 喂肉给...；使发胖vi. 长胖n. (Flesh)人名；(英)弗莱什",
+    "meaning": "n. 肉；肉体vt. 喂肉给…；使发胖vi. 长胖n. (Flesh)人名；(英)弗莱什",
     "phrase": "flesh practice",
     "example": "Review the word \"flesh\" in context.",
     "level": "CET-4",
@@ -19749,7 +19749,7 @@ const words = [
   {
     "word": "flour",
     "phonetic": "/?fla??r/",
-    "meaning": "n. 面粉；粉状物质vt. 撒粉于；把...磨成粉n. (Flour)人名；(法)弗卢尔",
+    "meaning": "n. 面粉；粉状物质vt. 撒粉于；把…磨成粉n. (Flour)人名；(法)弗卢尔",
     "phrase": "flour practice",
     "example": "Review the word \"flour\" in context.",
     "level": "CET-4",
@@ -19996,7 +19996,7 @@ const words = [
   {
     "word": "foot",
     "phonetic": "/f?t/",
-    "meaning": "n. 脚；英尺；步调；末尾vi. 步行；跳舞；总计vt. 支付；给......换底n. (Foot)人名；(英)富特",
+    "meaning": "n. 脚；英尺；步调；末尾vi. 步行；跳舞；总计vt. 支付；给……换底n. (Foot)人名；(英)富特",
     "phrase": "foot practice",
     "example": "Review the word \"foot\" in context.",
     "level": "CET-4",
@@ -20269,7 +20269,7 @@ const words = [
   {
     "word": "forth",
     "phonetic": "/f??rθ/",
-    "meaning": "adv. 向前，向外；自...以后n. (Forth)人名；(德)福特；(英)福思",
+    "meaning": "adv. 向前，向外；自…以后n. (Forth)人名；(德)福特；(英)福思",
     "phrase": "forth practice",
     "example": "Review the word \"forth\" in context.",
     "level": "CET-4",
@@ -20725,7 +20725,7 @@ const words = [
   {
     "word": "frighten",
     "phonetic": "/?fra?tn/",
-    "meaning": "vt. 使惊吓；吓唬...vi. 害怕，惊恐",
+    "meaning": "vt. 使惊吓；吓唬…vi. 害怕，惊恐",
     "phrase": "frighten practice",
     "example": "Review the word \"frighten\" in context.",
     "level": "CET-4",
@@ -20790,7 +20790,7 @@ const words = [
   {
     "word": "frost",
     "phonetic": "/fr??st/",
-    "meaning": "n. 严寒天气，冰冻；霜；冷淡；（非正式）失败v. 结霜于；结霜；受冻，冻坏；在......上撒糖霜n. (Frost) （英、美、德）弗罗斯特（人名）",
+    "meaning": "n. 严寒天气，冰冻；霜；冷淡；（非正式）失败v. 结霜于；结霜；受冻，冻坏；在……上撒糖霜n. (Frost) （英、美、德）弗罗斯特（人名）",
     "phrase": "frost practice",
     "example": "Review the word \"frost\" in context.",
     "level": "CET-4",
@@ -20816,7 +20816,7 @@ const words = [
   {
     "word": "fruit",
     "phonetic": "/fru?t/",
-    "meaning": "n. 水果；产物vi. 结果实vt. 使......结果实n. (Fruit)人名；(法)弗吕；(英)弗鲁特",
+    "meaning": "n. 水果；产物vi. 结果实vt. 使……结果实n. (Fruit)人名；(法)弗吕；(英)弗鲁特",
     "phrase": "fruit practice",
     "example": "Review the word \"fruit\" in context.",
     "level": "CET-4",
@@ -20855,7 +20855,7 @@ const words = [
   {
     "word": "fuel",
     "phonetic": "/?fju??l/",
-    "meaning": "n. 燃料；刺激因素；（为身体提供能量的）食物vt. 给......提供燃料；刺激，煽动；推动vi. 得到燃料n. (Fuel) （美）傅爱乐（人名）",
+    "meaning": "n. 燃料；刺激因素；（为身体提供能量的）食物vt. 给……提供燃料；刺激，煽动；推动vi. 得到燃料n. (Fuel) （美）傅爱乐（人名）",
     "phrase": "fuel practice",
     "example": "Review the word \"fuel\" in context.",
     "level": "CET-4",
@@ -21037,7 +21037,7 @@ const words = [
   },
   {
     "word": "further",
-    "phonetic": "/?f??re?r/",
+    "phonetic": "/?f??r??r/",
     "meaning": "adv. 更远地；远非（如此）；进一步地；而且；处于更高阶段adj. 更多的，附加的；更远的；进一步的，深一层的v. 促进，增进，助长",
     "phrase": "further practice",
     "example": "Review the word \"further\" in context.",
@@ -21050,7 +21050,7 @@ const words = [
   },
   {
     "word": "furthermore",
-    "phonetic": "/?f??re?r?m??r/",
+    "phonetic": "/?f??r??r?m??r/",
     "meaning": "adv. 此外；而且",
     "phrase": "furthermore practice",
     "example": "Review the word \"furthermore\" in context.",
@@ -21090,7 +21090,7 @@ const words = [
   {
     "word": "gallery",
     "phonetic": "/?ɡ?l?ri/",
-    "meaning": "n. 画廊；走廊；旁听席；地道vt. 在...修建走廊；在...挖地道vi. 挖地道n. (Gallery)人名；(英)加勒里",
+    "meaning": "n. 画廊；走廊；旁听席；地道vt. 在…修建走廊；在…挖地道vi. 挖地道n. (Gallery)人名；(英)加勒里",
     "phrase": "gallery practice",
     "example": "Review the word \"gallery\" in context.",
     "level": "CET-4",
@@ -21155,7 +21155,7 @@ const words = [
   {
     "word": "garage",
     "phonetic": "/?ɡ?rɑ??/",
-    "meaning": "n. 车库；汽车修理厂；飞机库vt. 把......送入车库；把（汽车）开进车库n. （阿拉伯）贾拉杰（人名）",
+    "meaning": "n. 车库；汽车修理厂；飞机库vt. 把……送入车库；把（汽车）开进车库n. （阿拉伯）贾拉杰（人名）",
     "phrase": "garage practice",
     "example": "Review the word \"garage\" in context.",
     "level": "CET-4",
@@ -21259,7 +21259,7 @@ const words = [
   {
     "word": "gate",
     "phonetic": "/ɡe?t/",
-    "meaning": "n. 大门；出入口；门道vt. 给...装大门n. (Gate)人名；(英)盖特；(法、瑞典)加特",
+    "meaning": "n. 大门；出入口；门道vt. 给…装大门n. (Gate)人名；(英)盖特；(法、瑞典)加特",
     "phrase": "gate practice",
     "example": "Review the word \"gate\" in context.",
     "level": "CET-4",
@@ -21271,8 +21271,8 @@ const words = [
   },
   {
     "word": "gather",
-    "phonetic": "/?ɡ?e?r/",
-    "meaning": "vt. 收集；收割；使...聚集；使...皱起vi. 聚集；化脓；皱起n. 聚集；衣褶；收获量n. (Gather)人名；(德)加特",
+    "phonetic": "/?ɡ???r/",
+    "meaning": "vt. 收集；收割；使…聚集；使…皱起vi. 聚集；化脓；皱起n. 聚集；衣褶；收获量n. (Gather)人名；(德)加特",
     "phrase": "gather practice",
     "example": "Review the word \"gather\" in context.",
     "level": "CET-4",
@@ -21285,7 +21285,7 @@ const words = [
   {
     "word": "gauge",
     "phonetic": "/ɡe?d?/",
-    "meaning": "n. 计量器；标准尺寸；容量规格；针织物的细度vt. 测量；估计；给......定规格",
+    "meaning": "n. 计量器；标准尺寸；容量规格；针织物的细度vt. 测量；估计；给……定规格",
     "phrase": "gauge practice",
     "example": "Review the word \"gauge\" in context.",
     "level": "CET-4",
@@ -21559,7 +21559,7 @@ const words = [
   {
     "word": "ghost",
     "phonetic": "/ɡo?st/",
-    "meaning": "n. 鬼，幽灵vt. 作祟于；替...捉刀；为人代笔vi. 替人代笔",
+    "meaning": "n. 鬼，幽灵vt. 作祟于；替…捉刀；为人代笔vi. 替人代笔",
     "phrase": "ghost practice",
     "example": "Review the word \"ghost\" in context.",
     "level": "CET-4",
@@ -21585,7 +21585,7 @@ const words = [
   {
     "word": "gift",
     "phonetic": "/ɡ?ft/",
-    "meaning": "n. 礼物；天赋；赠品vt. 赋予；向...赠送n. (Gift)人名；(英)吉夫特",
+    "meaning": "n. 礼物；天赋；赠品vt. 赋予；向…赠送n. (Gift)人名；(英)吉夫特",
     "phrase": "gift practice",
     "example": "Review the word \"gift\" in context.",
     "level": "CET-4",
@@ -21715,7 +21715,7 @@ const words = [
   {
     "word": "globe",
     "phonetic": "/ɡlo?b/",
-    "meaning": "n. 地球；地球仪；球体vt. 使...成球形vi. 成球状",
+    "meaning": "n. 地球；地球仪；球体vt. 使…成球形vi. 成球状",
     "phrase": "globe practice",
     "example": "Review the word \"globe\" in context.",
     "level": "CET-4",
@@ -21767,7 +21767,7 @@ const words = [
   {
     "word": "glove",
     "phonetic": "/ɡl?v/",
-    "meaning": "n. 手套vt. 给...戴手套",
+    "meaning": "n. 手套vt. 给…戴手套",
     "phrase": "glove practice",
     "example": "Review the word \"glove\" in context.",
     "level": "CET-4",
@@ -21806,7 +21806,7 @@ const words = [
   {
     "word": "go",
     "phonetic": "/ɡo?/",
-    "meaning": "vi. 走；达到；运转；趋于n. 去；进行；尝试vt. 忍受；出产；以......打赌",
+    "meaning": "vi. 走；达到；运转；趋于n. 去；进行；尝试vt. 忍受；出产；以……打赌",
     "phrase": "go practice",
     "example": "Review the word \"go\" in context.",
     "level": "CET-4",
@@ -22053,7 +22053,7 @@ const words = [
   {
     "word": "grade",
     "phonetic": "/ɡre?d/",
-    "meaning": "n. 年级；等级；成绩；级别；阶段vt. 评分；把...分等级vi. 分等级；逐渐变化n. (Grade)人名；(英)格雷德；(法、德、西、葡、塞、瑞典)格拉德",
+    "meaning": "n. 年级；等级；成绩；级别；阶段vt. 评分；把…分等级vi. 分等级；逐渐变化n. (Grade)人名；(英)格雷德；(法、德、西、葡、塞、瑞典)格拉德",
     "phrase": "grade practice",
     "example": "Review the word \"grade\" in context.",
     "level": "CET-4",
@@ -22182,7 +22182,7 @@ const words = [
   },
   {
     "word": "grandfather",
-    "phonetic": "/?ɡr?nfɑ?e?r/",
+    "phonetic": "/?ɡr?nfɑ???r/",
     "meaning": "n. 祖父；始祖vt. 不受新规定限制",
     "phrase": "grandfather practice",
     "example": "Review the word \"grandfather\" in context.",
@@ -22195,8 +22195,8 @@ const words = [
   },
   {
     "word": "grandmother",
-    "phonetic": "/?ɡr?nm?e?r/",
-    "meaning": "n. 祖母；女祖先vt. 当...的祖母vi. 当祖母",
+    "phonetic": "/?ɡr?nm???r/",
+    "meaning": "n. 祖母；女祖先vt. 当…的祖母vi. 当祖母",
     "phrase": "grandmother practice",
     "example": "Review the word \"grandmother\" in context.",
     "level": "CET-4",
@@ -22274,7 +22274,7 @@ const words = [
   {
     "word": "grass",
     "phonetic": "/ɡr?s/",
-    "meaning": "n. 草；草地，草坪vt. 放牧；使......长满草；使......吃草vi. 长草n. (Grass)人名；(法、德、俄、瑞典、英)格拉斯",
+    "meaning": "n. 草；草地，草坪vt. 放牧；使……长满草；使……吃草vi. 长草n. (Grass)人名；(法、德、俄、瑞典、英)格拉斯",
     "phrase": "grass practice",
     "example": "Review the word \"grass\" in context.",
     "level": "CET-4",
@@ -22404,7 +22404,7 @@ const words = [
   {
     "word": "green",
     "phonetic": "/ɡri?n/",
-    "meaning": "adj. 绿色的；青春的n. 绿色；青春vt. 使...变绿色vi. 变绿色n. (Green)人名；(英、意)格林；(瑞典、芬)格伦",
+    "meaning": "adj. 绿色的；青春的n. 绿色；青春vt. 使…变绿色vi. 变绿色n. (Green)人名；(英、意)格林；(瑞典、芬)格伦",
     "phrase": "green practice",
     "example": "Review the word \"green\" in context.",
     "level": "CET-4",
@@ -22573,7 +22573,7 @@ const words = [
   {
     "word": "group",
     "phonetic": "/ɡru?p/",
-    "meaning": "n. 组；团体adj. 群的；团体的vi. 聚合vt. 把...聚集；把...分组",
+    "meaning": "n. 组；团体adj. 群的；团体的vi. 聚合vt. 把…聚集；把…分组",
     "phrase": "group practice",
     "example": "Review the word \"group\" in context.",
     "level": "CET-4",
@@ -22586,7 +22586,7 @@ const words = [
   {
     "word": "grow",
     "phonetic": "/ɡro?/",
-    "meaning": "vi. 发展；生长；渐渐变得...vt. 使生长；种植；扩展n. （Grow）（英）格罗（人名）",
+    "meaning": "vi. 发展；生长；渐渐变得…vt. 使生长；种植；扩展n. （Grow）（英）格罗（人名）",
     "phrase": "grow practice",
     "example": "Review the word \"grow\" in context.",
     "level": "CET-4",
@@ -22716,7 +22716,7 @@ const words = [
   {
     "word": "gum",
     "phonetic": "/ɡ?m/",
-    "meaning": "n. 口香糖；树胶；橡皮；牙龈；牙床vt. 用胶粘，涂以树胶；使......有粘性n. （Gum）古姆（人名）",
+    "meaning": "n. 口香糖；树胶；橡皮；牙龈；牙床vt. 用胶粘，涂以树胶；使……有粘性n. （Gum）古姆（人名）",
     "phrase": "gum practice",
     "example": "Review the word \"gum\" in context.",
     "level": "CET-4",
@@ -22729,7 +22729,7 @@ const words = [
   {
     "word": "gun",
     "phonetic": "/ɡ?n/",
-    "meaning": "n. 枪支；枪状物；持枪歹徒vi. 用枪射击；加大油门快速前进vt. 向...开枪；开大油门n. (Gun)人名；(瑞典)贡；(英)冈；(俄、意)古恩",
+    "meaning": "n. 枪支；枪状物；持枪歹徒vi. 用枪射击；加大油门快速前进vt. 向…开枪；开大油门n. (Gun)人名；(瑞典)贡；(英)冈；(俄、意)古恩",
     "phrase": "gun practice",
     "example": "Review the word \"gun\" in context.",
     "level": "CET-4",
@@ -23236,7 +23236,7 @@ const words = [
   {
     "word": "hat",
     "phonetic": "/h?t/",
-    "meaning": "n. 帽子vt. 给......戴上帽子vi. 供应帽子；制造帽子n. （Hat）（中）（广东话·威妥玛）核（人名）",
+    "meaning": "n. 帽子vt. 给……戴上帽子vi. 供应帽子；制造帽子n. （Hat）（中）（广东话·威妥玛）核（人名）",
     "phrase": "hat practice",
     "example": "Review the word \"hat\" in context.",
     "level": "CET-4",
@@ -23405,7 +23405,7 @@ const words = [
   {
     "word": "headline",
     "phonetic": "/?hedla?n/",
-    "meaning": "n. 大标题；内容提要；栏外标题；头版头条新闻vt. 给...加标题；使成为注意中心；大力宣传",
+    "meaning": "n. 大标题；内容提要；栏外标题；头版头条新闻vt. 给…加标题；使成为注意中心；大力宣传",
     "phrase": "headline practice",
     "example": "Review the word \"headline\" in context.",
     "level": "CET-4",
@@ -23522,7 +23522,7 @@ const words = [
   {
     "word": "heat",
     "phonetic": "/hi?t/",
-    "meaning": "n. 高温；压力；热度；热烈vt. 使激动；把...加热",
+    "meaning": "n. 高温；压力；热度；热烈vt. 使激动；把…加热",
     "phrase": "heat practice",
     "example": "Review the word \"heat\" in context.",
     "level": "CET-4",
@@ -24055,7 +24055,7 @@ const words = [
   {
     "word": "hit",
     "phonetic": "/h?t/",
-    "meaning": "vt. 打击；袭击；碰撞；偶然发现；伤...的感情vi. 打；打击；碰撞；偶然碰上n. 打；打击；（演出等）成功；讽刺",
+    "meaning": "vt. 打击；袭击；碰撞；偶然发现；伤…的感情vi. 打；打击；碰撞；偶然碰上n. 打；打击；（演出等）成功；讽刺",
     "phrase": "hit practice",
     "example": "Review the word \"hit\" in context.",
     "level": "CET-4",
@@ -24185,7 +24185,7 @@ const words = [
   {
     "word": "honey",
     "phonetic": "/?h?ni/",
-    "meaning": "n. 蜂蜜；宝贝；甜蜜adj. 甘美的；蜂蜜似的vt. 对...说甜言蜜语；加蜜使甜vi. 奉承；说甜言蜜语n. (Honey)人名；(英)霍尼",
+    "meaning": "n. 蜂蜜；宝贝；甜蜜adj. 甘美的；蜂蜜似的vt. 对…说甜言蜜语；加蜜使甜vi. 奉承；说甜言蜜语n. (Honey)人名；(英)霍尼",
     "phrase": "honey practice",
     "example": "Review the word \"honey\" in context.",
     "level": "CET-4",
@@ -24445,7 +24445,7 @@ const words = [
   {
     "word": "hour",
     "phonetic": "/?a??r/",
-    "meaning": "n. 小时；钟头；课时；...点钟n. (Hour)人名；(法)乌尔；(柬)胡",
+    "meaning": "n. 小时；钟头；课时；…点钟n. (Hour)人名；(法)乌尔；(柬)胡",
     "phrase": "hour practice",
     "example": "Review the word \"hour\" in context.",
     "level": "CET-4",
@@ -24458,7 +24458,7 @@ const words = [
   {
     "word": "house",
     "phonetic": "/ha?s/",
-    "meaning": "n. 住宅；家庭；机构；议会；某种用途的建筑物vt. 覆盖；给...房子住；把...储藏在房内vi. 住n. (House)人名；(英)豪斯",
+    "meaning": "n. 住宅；家庭；机构；议会；某种用途的建筑物vt. 覆盖；给…房子住；把…储藏在房内vi. 住n. (House)人名；(英)豪斯",
     "phrase": "house practice",
     "example": "Review the word \"house\" in context.",
     "level": "CET-4",
@@ -24614,7 +24614,7 @@ const words = [
   {
     "word": "hunger",
     "phonetic": "/?h??ɡ?r/",
-    "meaning": "n. 饿，饥饿；渴望vi. 渴望；挨饿vt. 使......挨饿n. （Hunger）（德、波）洪格尔；（英）亨格（人名）",
+    "meaning": "n. 饿，饥饿；渴望vi. 渴望；挨饿vt. 使……挨饿n. （Hunger）（德、波）洪格尔；（英）亨格（人名）",
     "phrase": "hunger practice",
     "example": "Review the word \"hunger\" in context.",
     "level": "CET-4",
@@ -24783,7 +24783,7 @@ const words = [
   {
     "word": "identify",
     "phonetic": "/a??dent?fa?/",
-    "meaning": "vt. 确定；鉴定；识别，辨认出；使参与；把......看成一样vi. 确定；认同；一致",
+    "meaning": "vt. 确定；鉴定；识别，辨认出；使参与；把……看成一样vi. 确定；认同；一致",
     "phrase": "identify practice",
     "example": "Review the word \"identify\" in context.",
     "level": "CET-4 / English II",
@@ -24928,7 +24928,7 @@ const words = [
   {
     "word": "image",
     "phonetic": "/??m?d?/",
-    "meaning": "n. 影像；想象；肖像；偶像vt. 想象；反映；象征；作...的像n. (Image)人名；(法)伊马热",
+    "meaning": "n. 影像；想象；肖像；偶像vt. 想象；反映；象征；作…的像n. (Image)人名；(法)伊马热",
     "phrase": "image practice",
     "example": "Review the word \"image\" in context.",
     "level": "CET-4",
@@ -25006,7 +25006,7 @@ const words = [
   {
     "word": "immediately",
     "phonetic": "/??mi?di?tli/",
-    "meaning": "adv. 立即，立刻；直接地conj. 一...就",
+    "meaning": "adv. 立即，立刻；直接地conj. 一…就",
     "phrase": "immediately practice",
     "example": "Review the word \"immediately\" in context.",
     "level": "CET-4",
@@ -25045,7 +25045,7 @@ const words = [
   {
     "word": "impact",
     "phonetic": "/??mp?kt/",
-    "meaning": "n. 影响；效果；碰撞；冲击力vt. 挤入，压紧；撞击；对...产生影响vi. 影响；撞击；冲突；压紧（on，upon，with）",
+    "meaning": "n. 影响；效果；碰撞；冲击力vt. 挤入，压紧；撞击；对…产生影响vi. 影响；撞击；冲突；压紧（on，upon，with）",
     "phrase": "impact practice",
     "example": "Review the word \"impact\" in context.",
     "level": "CET-4 / English II",
@@ -25099,7 +25099,7 @@ const words = [
   {
     "word": "import",
     "phonetic": "/??mp??rt/",
-    "meaning": "n. 进口，进口货；输入；意思，含义；重要性vt. 输入，进口；含...的意思vi. 输入，进口",
+    "meaning": "n. 进口，进口货；输入；意思，含义；重要性vt. 输入，进口；含…的意思vi. 输入，进口",
     "phrase": "import practice",
     "example": "Review the word \"import\" in context.",
     "level": "CET-4",
@@ -25138,7 +25138,7 @@ const words = [
   {
     "word": "impose",
     "phonetic": "/?m?po?z/",
-    "meaning": "vi. 利用；欺骗；施加影响vt. 强加；征税；以...欺骗",
+    "meaning": "vi. 利用；欺骗；施加影响vt. 强加；征税；以…欺骗",
     "phrase": "impose practice",
     "example": "Review the word \"impose\" in context.",
     "level": "CET-4",
@@ -25203,7 +25203,7 @@ const words = [
   {
     "word": "imprison",
     "phonetic": "/?m?pr?zn/",
-    "meaning": "vt. 监禁；关押；使...下狱",
+    "meaning": "vt. 监禁；关押；使…下狱",
     "phrase": "imprison practice",
     "example": "Review the word \"imprison\" in context.",
     "level": "CET-4",
@@ -25216,7 +25216,7 @@ const words = [
   {
     "word": "improve",
     "phonetic": "/?m?pru?v/",
-    "meaning": "vt. 改善，增进；提高......的价值vi. 增加；变得更好",
+    "meaning": "vt. 改善，增进；提高……的价值vi. 增加；变得更好",
     "phrase": "improve practice",
     "example": "Review the word \"improve\" in context.",
     "level": "CET-4",
@@ -25281,7 +25281,7 @@ const words = [
   {
     "word": "incline",
     "phonetic": "/?n?kla?n/",
-    "meaning": "v. 倾向于；（使）倾向于；赞同（某人或某事）；有......倾向；（使）倾斜；低头n. 斜坡；斜面",
+    "meaning": "v. 倾向于；（使）倾向于；赞同（某人或某事）；有……倾向；（使）倾斜；低头n. 斜坡；斜面",
     "phrase": "incline practice",
     "example": "Review the word \"incline\" in context.",
     "level": "CET-4",
@@ -25844,7 +25844,7 @@ const words = [
   {
     "word": "ink",
     "phonetic": "/??k/",
-    "meaning": "n. 墨水，油墨; （乌贼分泌的）墨液 vt. 给...上油墨（以供印刷、签订合同等）; 签名（在...上）; 涂油墨",
+    "meaning": "n. 墨水，油墨; （乌贼分泌的）墨液 vt. 给…上油墨（以供印刷、签订合同等）; 签名（在…上）; 涂油墨",
     "phrase": "ink practice",
     "example": "Review the word \"ink\" in context.",
     "level": "CET-4",
@@ -25896,7 +25896,7 @@ const words = [
   {
     "word": "input",
     "phonetic": "/??np?t/",
-    "meaning": "n. 投入；输入电路vt. [自][电子] 输入；将...输入电脑",
+    "meaning": "n. 投入；输入电路vt. [自][电子] 输入；将…输入电脑",
     "phrase": "input practice",
     "example": "Review the word \"input\" in context.",
     "level": "CET-4",
@@ -25948,7 +25948,7 @@ const words = [
   {
     "word": "insert",
     "phonetic": "/?n?s??rt/",
-    "meaning": "v. 插入；（在文章中）添加；嵌入；附着；把......射入轨道；登载n. （书报的）插页；插入物；（服装面料的）布饰；（电影等的）插入镜头",
+    "meaning": "v. 插入；（在文章中）添加；嵌入；附着；把……射入轨道；登载n. （书报的）插页；插入物；（服装面料的）布饰；（电影等的）插入镜头",
     "phrase": "insert practice",
     "example": "Review the word \"insert\" in context.",
     "level": "CET-4",
@@ -26079,7 +26079,7 @@ const words = [
   {
     "word": "instantly",
     "phonetic": "/??nst?ntli/",
-    "meaning": "adv. 立即地；马上地；即刻地conj. 一...就...",
+    "meaning": "adv. 立即地；马上地；即刻地conj. 一…就…",
     "phrase": "instantly practice",
     "example": "Review the word \"instantly\" in context.",
     "level": "CET-4",
@@ -26118,7 +26118,7 @@ const words = [
   {
     "word": "institute",
     "phonetic": "/??nst?tu?t/",
-    "meaning": "n. （尤指科学、教育的）机构，研究所，学会；机构建筑；（与法律相关的）注释，概要v. 实行，建立；授予......职位；提出（诉讼）",
+    "meaning": "n. （尤指科学、教育的）机构，研究所，学会；机构建筑；（与法律相关的）注释，概要v. 实行，建立；授予……职位；提出（诉讼）",
     "phrase": "institute practice",
     "example": "Review the word \"institute\" in context.",
     "level": "CET-4",
@@ -26170,7 +26170,7 @@ const words = [
   {
     "word": "instrument",
     "phonetic": "/??nstr?m?nt/",
-    "meaning": "n. 仪器；工具；乐器；手段；器械vt. 给......装测量仪器",
+    "meaning": "n. 仪器；工具；乐器；手段；器械vt. 给……装测量仪器",
     "phrase": "instrument practice",
     "example": "Review the word \"instrument\" in context.",
     "level": "CET-4",
@@ -26222,7 +26222,7 @@ const words = [
   {
     "word": "insure",
     "phonetic": "/?n???r/",
-    "meaning": "vt. 给......保险；北美确保，保证vi. 投保；北美确保",
+    "meaning": "vt. 给……保险；北美确保，保证vi. 投保；北美确保",
     "phrase": "insure practice",
     "example": "Review the word \"insure\" in context.",
     "level": "CET-4",
@@ -26365,7 +26365,7 @@ const words = [
   {
     "word": "interest",
     "phonetic": "/??ntr?st/",
-    "meaning": "n. 兴趣，爱好；利息；利益；趣味；同行vt. 使......感兴趣；引起......的关心；使......参与",
+    "meaning": "n. 兴趣，爱好；利息；利益；趣味；同行vt. 使……感兴趣；引起……的关心；使……参与",
     "phrase": "interest practice",
     "example": "Review the word \"interest\" in context.",
     "level": "CET-4",
@@ -26548,7 +26548,7 @@ const words = [
   {
     "word": "interview",
     "phonetic": "/??nt?rvju?/",
-    "meaning": "n. 接见，采访；面试，面谈vt. 采访；接见；对...进行面谈；对某人进行面试",
+    "meaning": "n. 接见，采访；面试，面谈vt. 采访；接见；对…进行面谈；对某人进行面试",
     "phrase": "interview practice",
     "example": "Review the word \"interview\" in context.",
     "level": "CET-4",
@@ -26574,7 +26574,7 @@ const words = [
   {
     "word": "into",
     "phonetic": "/??ntu?/",
-    "meaning": "prep. 到......里面；触及，碰撞；朝，向；转向；关于；转变成；造成（某种结果）；除；对......很有兴趣n. (Into) （美）因托（人名）",
+    "meaning": "prep. 到……里面；触及，碰撞；朝，向；转向；关于；转变成；造成（某种结果）；除；对……很有兴趣n. (Into) （美）因托（人名）",
     "phrase": "into practice",
     "example": "Review the word \"into\" in context.",
     "level": "CET-4",
@@ -26847,7 +26847,7 @@ const words = [
   {
     "word": "issue",
     "phonetic": "/???u?/",
-    "meaning": "n. 问题；流出；期号；发行物vt. 发行，发布；发给；放出，排出vi. 发行；流出；造成......结果；传下",
+    "meaning": "n. 问题；流出；期号；发行物vt. 发行，发布；发给；放出，排出vi. 发行；流出；造成……结果；传下",
     "phrase": "issue practice",
     "example": "Review the word \"issue\" in context.",
     "level": "CET-4",
@@ -26938,7 +26938,7 @@ const words = [
   {
     "word": "jacket",
     "phonetic": "/?d??k?t/",
-    "meaning": "n. 羽绒滑雪衫；西装短外套；短上衣，夹克；土豆皮；书籍的护封；文件套，公文夹vt. 给...穿夹克；给...装护套；给...包上护封；〈口〉打",
+    "meaning": "n. 羽绒滑雪衫；西装短外套；短上衣，夹克；土豆皮；书籍的护封；文件套，公文夹vt. 给…穿夹克；给…装护套；给…包上护封；〈口〉打",
     "phrase": "jacket practice",
     "example": "Review the word \"jacket\" in context.",
     "level": "CET-4",
@@ -27029,7 +27029,7 @@ const words = [
   {
     "word": "jaw",
     "phonetic": "/d???/",
-    "meaning": "n. 颌；下巴；狭窄入口；唠叨vi. 教训；唠叨vt. 教训；对...唠叨n. (Jaw)人名；(冈)乔",
+    "meaning": "n. 颌；下巴；狭窄入口；唠叨vi. 教训；唠叨vt. 教训；对…唠叨n. (Jaw)人名；(冈)乔",
     "phrase": "jaw practice",
     "example": "Review the word \"jaw\" in context.",
     "level": "CET-4",
@@ -27159,7 +27159,7 @@ const words = [
   {
     "word": "joke",
     "phonetic": "/d?o?k/",
-    "meaning": "n. 玩笑，笑话；笑柄vt. 开...的玩笑vi. 开玩笑n. (Joke)人名；(英)乔克；(塞)约凯",
+    "meaning": "n. 玩笑，笑话；笑柄vt. 开…的玩笑vi. 开玩笑n. (Joke)人名；(英)乔克；(塞)约凯",
     "phrase": "joke practice",
     "example": "Review the word \"joke\" in context.",
     "level": "CET-4",
@@ -27315,7 +27315,7 @@ const words = [
   {
     "word": "june",
     "phonetic": "/d?u?n/",
-    "meaning": "n. 六月；琼（人名，来源于拉丁语，含义是\"年轻气盛的六月\"）",
+    "meaning": "n. 六月；琼（人名，来源于拉丁语，含义是“年轻气盛的六月”）",
     "phrase": "june practice",
     "example": "Review the word \"june\" in context.",
     "level": "CET-4",
@@ -27393,7 +27393,7 @@ const words = [
   {
     "word": "justify",
     "phonetic": "/?d??st?fa?/",
-    "meaning": "vi. 证明合法；整理版面vt. 证明......是正当的；替......辩护",
+    "meaning": "vi. 证明合法；整理版面vt. 证明……是正当的；替……辩护",
     "phrase": "justify practice",
     "example": "Review the word \"justify\" in context.",
     "level": "CET-4",
@@ -27848,7 +27848,7 @@ const words = [
   {
     "word": "ladder",
     "phonetic": "/?l?d?r/",
-    "meaning": "n. 阶梯；途径；梯状物vi. 成名；发迹vt. 在......上装设梯子",
+    "meaning": "n. 阶梯；途径；梯状物vi. 成名；发迹vt. 在……上装设梯子",
     "phrase": "ladder practice",
     "example": "Review the word \"ladder\" in context.",
     "level": "CET-4",
@@ -27939,7 +27939,7 @@ const words = [
   {
     "word": "land",
     "phonetic": "/l?nd/",
-    "meaning": "n. 国土；陆地；地面vt. 使...登陆；使...陷于；将...卸下vi. 登陆；到达n. (Land)人名；(英、德、葡、瑞典)兰德",
+    "meaning": "n. 国土；陆地；地面vt. 使…登陆；使…陷于；将…卸下vi. 登陆；到达n. (Land)人名；(英、德、葡、瑞典)兰德",
     "phrase": "land practice",
     "example": "Review the word \"land\" in context.",
     "level": "CET-4",
@@ -28186,7 +28186,7 @@ const words = [
   {
     "word": "launch",
     "phonetic": "/l??nt?/",
-    "meaning": "v. 发射（导弹、火箭等）；发起，发动；使......下水；开始；起飞n. 发射；发行，投放市场；下水；汽艇",
+    "meaning": "v. 发射（导弹、火箭等）；发起，发动；使……下水；开始；起飞n. 发射；发行，投放市场；下水；汽艇",
     "phrase": "launch practice",
     "example": "Review the word \"launch\" in context.",
     "level": "CET-4",
@@ -28368,7 +28368,7 @@ const words = [
   {
     "word": "leaf",
     "phonetic": "/li?f/",
-    "meaning": "n. 叶子；（书籍等的）一张；扇页vi. 生叶；翻书页vt. 翻...的页，匆匆翻阅n. (Leaf)人名；(英)利夫",
+    "meaning": "n. 叶子；（书籍等的）一张；扇页vi. 生叶；翻书页vt. 翻…的页，匆匆翻阅n. (Leaf)人名；(英)利夫",
     "phrase": "leaf practice",
     "example": "Review the word \"leaf\" in context.",
     "level": "CET-4",
@@ -28381,7 +28381,7 @@ const words = [
   {
     "word": "league",
     "phonetic": "/li?ɡ/",
-    "meaning": "n. 联盟；社团；范畴vt. 使...结盟；与...联合vi. 团结；结盟n. (League)人名；(英)利格",
+    "meaning": "n. 联盟；社团；范畴vt. 使…结盟；与…联合vi. 团结；结盟n. (League)人名；(英)利格",
     "phrase": "league practice",
     "example": "Review the word \"league\" in context.",
     "level": "CET-4",
@@ -28484,7 +28484,7 @@ const words = [
   },
   {
     "word": "leather",
-    "phonetic": "/?lee?r/",
+    "phonetic": "/?le??r/",
     "meaning": "n. 皮革；皮革制品vt. 用皮革包盖；抽打adj. 皮的；皮革制的n. (Leather)人名；(英)莱瑟",
     "phrase": "leather practice",
     "example": "Review the word \"leather\" in context.",
@@ -28602,7 +28602,7 @@ const words = [
   {
     "word": "lend",
     "phonetic": "/lend/",
-    "meaning": "vt. 贷；增添，提供；把......借给vi. 贷款n. (Lend)人名；(德)伦德",
+    "meaning": "vt. 贷；增添，提供；把……借给vi. 贷款n. (Lend)人名；(德)伦德",
     "phrase": "lend practice",
     "example": "Review the word \"lend\" in context.",
     "level": "CET-4",
@@ -28628,7 +28628,7 @@ const words = [
   {
     "word": "lens",
     "phonetic": "/lenz/",
-    "meaning": "n. 透镜，镜头；眼睛中的水晶体；晶状体；隐形眼镜；汽车的灯玻璃vt. 给......摄影",
+    "meaning": "n. 透镜，镜头；眼睛中的水晶体；晶状体；隐形眼镜；汽车的灯玻璃vt. 给……摄影",
     "phrase": "lens practice",
     "example": "Review the word \"lens\" in context.",
     "level": "CET-4",
@@ -28654,7 +28654,7 @@ const words = [
   {
     "word": "lessen",
     "phonetic": "/?lesn/",
-    "meaning": "vt. 使...变小；使...减轻；使...变少vi. 减少；减轻；变小n. (Lessen)人名；(德、罗)莱森",
+    "meaning": "vt. 使…变小；使…减轻；使…变少vi. 减少；减轻；变小n. (Lessen)人名；(德、罗)莱森",
     "phrase": "lessen practice",
     "example": "Review the word \"lessen\" in context.",
     "level": "CET-4",
@@ -28732,7 +28732,7 @@ const words = [
   {
     "word": "lever",
     "phonetic": "/?lev?r/",
-    "meaning": "n. 杠杆；控制杆vt. 用杠杆撬动；把...作为杠杆vi. 用杠杆撬n. (Lever)人名；(法)勒韦；(英)利弗；(德)莱韦尔",
+    "meaning": "n. 杠杆；控制杆vt. 用杠杆撬动；把…作为杠杆vi. 用杠杆撬n. (Lever)人名；(法)勒韦；(英)利弗；(德)莱韦尔",
     "phrase": "lever practice",
     "example": "Review the word \"lever\" in context.",
     "level": "CET-4",
@@ -28745,7 +28745,7 @@ const words = [
   {
     "word": "liable",
     "phonetic": "/?la??bl/",
-    "meaning": "adj. 有责任的，有义务的；应受罚的；有...倾向的；易...的",
+    "meaning": "adj. 有责任的，有义务的；应受罚的；有…倾向的；易…的",
     "phrase": "liable practice",
     "example": "Review the word \"liable\" in context.",
     "level": "CET-4",
@@ -28875,7 +28875,7 @@ const words = [
   {
     "word": "lid",
     "phonetic": "/l?d/",
-    "meaning": "n. 盖子；眼睑；限制vt. 给...盖盖子n. (Lid)人名；(捷、挪)利德",
+    "meaning": "n. 盖子；眼睑；限制vt. 给…盖盖子n. (Lid)人名；(捷、挪)利德",
     "phrase": "lid practice",
     "example": "Review the word \"lid\" in context.",
     "level": "CET-4",
@@ -29044,7 +29044,7 @@ const words = [
   {
     "word": "limb",
     "phonetic": "/l?m/",
-    "meaning": "n. 肢，臂；分支；枝干vt. 切断...的手足；从...上截下树枝n. (Limb)人名；(朝)林；(英)利姆",
+    "meaning": "n. 肢，臂；分支；枝干vt. 切断…的手足；从…上截下树枝n. (Limb)人名；(朝)林；(英)利姆",
     "phrase": "limb practice",
     "example": "Review the word \"limb\" in context.",
     "level": "CET-4",
@@ -29109,7 +29109,7 @@ const words = [
   {
     "word": "line",
     "phonetic": "/la?n/",
-    "meaning": "n. 路线，航线；排；绳vt. 排成一行；划线于；以线条标示；使...起皱纹vi. 排队；站成一排n. (Line)人名；(英)莱恩；(俄)利涅",
+    "meaning": "n. 路线，航线；排；绳vt. 排成一行；划线于；以线条标示；使…起皱纹vi. 排队；站成一排n. (Line)人名；(英)莱恩；(俄)利涅",
     "phrase": "line practice",
     "example": "Review the word \"line\" in context.",
     "level": "CET-4",
@@ -29408,7 +29408,7 @@ const words = [
   {
     "word": "locate",
     "phonetic": "/?lo?ke?t/",
-    "meaning": "vt. 位于；查找...的地点vi. 定位；定居",
+    "meaning": "vt. 位于；查找…的地点vi. 定位；定居",
     "phrase": "locate practice",
     "example": "Review the word \"locate\" in context.",
     "level": "CET-4",
@@ -29473,7 +29473,7 @@ const words = [
   {
     "word": "loft",
     "phonetic": "/l?ft/",
-    "meaning": "n. 阁楼；顶楼；鸽房vt. 把...储放在阁楼内vi. 将球高击n. (Loft)人名；(丹)洛夫特",
+    "meaning": "n. 阁楼；顶楼；鸽房vt. 把…储放在阁楼内vi. 将球高击n. (Loft)人名；(丹)洛夫特",
     "phrase": "loft practice",
     "example": "Review the word \"loft\" in context.",
     "level": "CET-4",
@@ -29655,7 +29655,7 @@ const words = [
   {
     "word": "lot",
     "phonetic": "/lɑ?t/",
-    "meaning": "n. 所有；（一）群，（一）批；待售物品；场地；份额；许多；命运；阄adv. 很，非常pron. 大量，许多；所有vt. 分组，把......划分",
+    "meaning": "n. 所有；（一）群，（一）批；待售物品；场地；份额；许多；命运；阄adv. 很，非常pron. 大量，许多；所有vt. 分组，把……划分",
     "phrase": "lot practice",
     "example": "Review the word \"lot\" in context.",
     "level": "CET-4",
@@ -29785,7 +29785,7 @@ const words = [
   {
     "word": "loyalty",
     "phonetic": "/?l???lti/",
-    "meaning": "n. 忠诚；忠心；忠实；忠于...感情",
+    "meaning": "n. 忠诚；忠心；忠实；忠于…感情",
     "phrase": "loyalty practice",
     "example": "Review the word \"loyalty\" in context.",
     "level": "CET-4",
@@ -30019,7 +30019,7 @@ const words = [
   {
     "word": "mail",
     "phonetic": "/me?l/",
-    "meaning": "n. 邮件；邮政，邮递；盔甲vt. 邮寄；给...穿盔甲vi. 邮寄；寄出n. (Mail)人名；(法)马伊",
+    "meaning": "n. 邮件；邮政，邮递；盔甲vt. 邮寄；给…穿盔甲vi. 邮寄；寄出n. (Mail)人名；(法)马伊",
     "phrase": "mail practice",
     "example": "Review the word \"mail\" in context.",
     "level": "CET-4",
@@ -30397,7 +30397,7 @@ const words = [
   {
     "word": "married",
     "phonetic": "/?m?rid/",
-    "meaning": "adj. 已婚的，有配偶的；婚姻的，夫妇的；密切结合的n. 已婚者v. 结婚，与...结婚（marry的过去式）",
+    "meaning": "adj. 已婚的，有配偶的；婚姻的，夫妇的；密切结合的n. 已婚者v. 结婚，与…结婚（marry的过去式）",
     "phrase": "married practice",
     "example": "Review the word \"married\" in context.",
     "level": "CET-4",
@@ -30410,7 +30410,7 @@ const words = [
   {
     "word": "marry",
     "phonetic": "/?m?ri/",
-    "meaning": "vt. 嫁；娶；与......结婚vi. 结婚n. (Marry)人名；(阿拉伯)马雷；(法)马里",
+    "meaning": "vt. 嫁；娶；与……结婚vi. 结婚n. (Marry)人名；(阿拉伯)马雷；(法)马里",
     "phrase": "marry practice",
     "example": "Review the word \"marry\" in context.",
     "level": "CET-4",
@@ -30631,7 +30631,7 @@ const words = [
   {
     "word": "mature",
     "phonetic": "/m??t??r,m??t?r/",
-    "meaning": "adj. 成熟的；充分考虑的；到期的；成年人的vi. 成熟；到期vt. 使...成熟；使...长成；慎重作出",
+    "meaning": "adj. 成熟的；充分考虑的；到期的；成年人的vi. 成熟；到期vt. 使…成熟；使…长成；慎重作出",
     "phrase": "mature practice",
     "example": "Review the word \"mature\" in context.",
     "level": "CET-4",
@@ -30930,7 +30930,7 @@ const words = [
   {
     "word": "medicine",
     "phonetic": "/?med?sn/",
-    "meaning": "n. 药；医学；内科；巫术vt. 用药物治疗；给...用药",
+    "meaning": "n. 药；医学；内科；巫术vt. 用药物治疗；给…用药",
     "phrase": "medicine practice",
     "example": "Review the word \"medicine\" in context.",
     "level": "CET-4",
@@ -31385,7 +31385,7 @@ const words = [
   {
     "word": "midst",
     "phonetic": "/m?dst/",
-    "meaning": "n. 当中，中间prep. 在...中间（等于amidst）",
+    "meaning": "n. 当中，中间prep. 在…中间（等于amidst）",
     "phrase": "midst practice",
     "example": "Review the word \"midst\" in context.",
     "level": "CET-4",
@@ -31450,7 +31450,7 @@ const words = [
   {
     "word": "milk",
     "phonetic": "/m?lk/",
-    "meaning": "n. 牛奶；乳状物vt. 榨取；挤...的奶vi. 挤奶n. (Milk)人名；(英)米尔克",
+    "meaning": "n. 牛奶；乳状物vt. 榨取；挤…的奶vi. 挤奶n. (Milk)人名；(英)米尔克",
     "phrase": "milk practice",
     "example": "Review the word \"milk\" in context.",
     "level": "CET-4",
@@ -31515,7 +31515,7 @@ const words = [
   {
     "word": "mine",
     "phonetic": "/ma?n/",
-    "meaning": "n. 矿，矿藏；矿山，矿井；地雷，水雷vt. 开采，采掘；在...布雷vi. 开矿，采矿；埋设地雷pron. 我的n. (Mine)人名；(德、塞、土、毛里塔)米内",
+    "meaning": "n. 矿，矿藏；矿山，矿井；地雷，水雷vt. 开采，采掘；在…布雷vi. 开矿，采矿；埋设地雷pron. 我的n. (Mine)人名；(德、塞、土、毛里塔)米内",
     "phrase": "mine practice",
     "example": "Review the word \"mine\" in context.",
     "level": "CET-4",
@@ -31633,7 +31633,7 @@ const words = [
   {
     "word": "minute",
     "phonetic": "/?m?n?t/",
-    "meaning": "n. 分，分钟；片刻，一会儿；备忘录，笔记；会议记录vt. 将......记录下来adj. 微小的，详细的",
+    "meaning": "n. 分，分钟；片刻，一会儿；备忘录，笔记；会议记录vt. 将……记录下来adj. 微小的，详细的",
     "phrase": "minute practice",
     "example": "Review the word \"minute\" in context.",
     "level": "CET-4",
@@ -31737,7 +31737,7 @@ const words = [
   {
     "word": "mission",
     "phonetic": "/?m??n/",
-    "meaning": "n. 使命，任务；代表团；布道vt. 派遣；向......传教",
+    "meaning": "n. 使命，任务；代表团；布道vt. 派遣；向……传教",
     "phrase": "mission practice",
     "example": "Review the word \"mission\" in context.",
     "level": "CET-4",
@@ -32076,7 +32076,7 @@ const words = [
   {
     "word": "monument",
     "phonetic": "/?mɑ?njum?nt/",
-    "meaning": "n. 纪念碑；历史遗迹；不朽的作品vt. 为...树碑",
+    "meaning": "n. 纪念碑；历史遗迹；不朽的作品vt. 为…树碑",
     "phrase": "monument practice",
     "example": "Review the word \"monument\" in context.",
     "level": "CET-4",
@@ -32218,7 +32218,7 @@ const words = [
   },
   {
     "word": "mother",
-    "phonetic": "/?m?e?r/",
+    "phonetic": "/?m???r/",
     "meaning": "n. 母亲；大娘；女修道院院长vt. 生下；养育；像母亲般关怀或照管adj. 母亲的；出生地的",
     "phrase": "mother practice",
     "example": "Review the word \"mother\" in context.",
@@ -32232,7 +32232,7 @@ const words = [
   {
     "word": "motion",
     "phonetic": "/?mo??n/",
-    "meaning": "n. 动作；移动；手势；请求；意向；议案vi. 运动；打手势vt. 运动；向...打手势",
+    "meaning": "n. 动作；移动；手势；请求；意向；议案vi. 运动；打手势vt. 运动；向…打手势",
     "phrase": "motion practice",
     "example": "Review the word \"motion\" in context.",
     "level": "CET-4",
@@ -32245,7 +32245,7 @@ const words = [
   {
     "word": "motivate",
     "phonetic": "/?mo?t?ve?t/",
-    "meaning": "v. 刺激，使有动机，激发...的积极性；成为......的动机；给出理由；申请",
+    "meaning": "v. 刺激，使有动机，激发…的积极性；成为……的动机；给出理由；申请",
     "phrase": "motivate practice",
     "example": "Review the word \"motivate\" in context.",
     "level": "CET-4",
@@ -32440,7 +32440,7 @@ const words = [
   {
     "word": "muddy",
     "phonetic": "/?m?di/",
-    "meaning": "adj. 泥泞的；模糊的；混乱的vt. 使污浊；使沾上泥；把...弄糊涂vi. 变得泥泞；沾满烂泥",
+    "meaning": "adj. 泥泞的；模糊的；混乱的vt. 使污浊；使沾上泥；把…弄糊涂vi. 变得泥泞；沾满烂泥",
     "phrase": "muddy practice",
     "example": "Review the word \"muddy\" in context.",
     "level": "CET-4",
@@ -32609,7 +32609,7 @@ const words = [
   {
     "word": "mute",
     "phonetic": "/mju?t/",
-    "meaning": "adj. 哑的；沉默的；无声的vt. 减弱......的声音；使......柔和n. 哑巴；弱音器；闭锁音n. (Mute)人名；(塞)穆特",
+    "meaning": "adj. 哑的；沉默的；无声的vt. 减弱……的声音；使……柔和n. 哑巴；弱音器；闭锁音n. (Mute)人名；(塞)穆特",
     "phrase": "mute practice",
     "example": "Review the word \"mute\" in context.",
     "level": "CET-4",
@@ -32960,7 +32960,7 @@ const words = [
   {
     "word": "nearby",
     "phonetic": "/?n?r?ba?/",
-    "meaning": "adj. 附近的，邻近的adv. 在附近prep. 在...附近",
+    "meaning": "adj. 附近的，邻近的adv. 在附近prep. 在…附近",
     "phrase": "nearby practice",
     "example": "Review the word \"nearby\" in context.",
     "level": "CET-4",
@@ -33038,7 +33038,7 @@ const words = [
   {
     "word": "neck",
     "phonetic": "/nek/",
-    "meaning": "n. 脖子；衣领；海峡vi. 搂著脖子亲吻；变狭窄vt. 使变细；与...搂著脖子亲吻n. (Neck)人名；(德、意、英)内克",
+    "meaning": "n. 脖子；衣领；海峡vi. 搂著脖子亲吻；变狭窄vt. 使变细；与…搂著脖子亲吻n. (Neck)人名；(德、意、英)内克",
     "phrase": "neck practice",
     "example": "Review the word \"neck\" in context.",
     "level": "CET-4",
@@ -33167,8 +33167,8 @@ const words = [
   },
   {
     "word": "neither",
-    "phonetic": "/?ni?e?r,?na?e?r/",
-    "meaning": "conj. 也不；既不adv. 两个都不；既不......也不adj. 两者都不的pron. 两者都不",
+    "phonetic": "/?ni???r,?na???r/",
+    "meaning": "conj. 也不；既不adv. 两个都不；既不……也不adj. 两者都不的pron. 两者都不",
     "phrase": "neither practice",
     "example": "Review the word \"neither\" in context.",
     "level": "CET-4",
@@ -33284,7 +33284,7 @@ const words = [
   },
   {
     "word": "nevertheless",
-    "phonetic": "/?nev?re??les/",
+    "phonetic": "/?nev?r???les/",
     "meaning": "adv. 然而，不过；虽然如此",
     "phrase": "nevertheless practice",
     "example": "Review the word \"nevertheless\" in context.",
@@ -33350,7 +33350,7 @@ const words = [
   {
     "word": "next",
     "phonetic": "/nekst/",
-    "meaning": "adj. 紧接在后的；贴近的；其次的adv. 然后；下次；其次n. 下一个人或事件prep. 靠近；居于...之后det. 下次；紧接在后的；另一个",
+    "meaning": "adj. 紧接在后的；贴近的；其次的adv. 然后；下次；其次n. 下一个人或事件prep. 靠近；居于…之后det. 下次；紧接在后的；另一个",
     "phrase": "next practice",
     "example": "Review the word \"next\" in context.",
     "level": "CET-4",
@@ -33648,7 +33648,7 @@ const words = [
   },
   {
     "word": "northern",
-    "phonetic": "/?n??re?rn/",
+    "phonetic": "/?n??r??rn/",
     "meaning": "adj. 北部的；北方的n. 北部方言",
     "phrase": "northern practice",
     "example": "Review the word \"northern\" in context.",
@@ -33688,7 +33688,7 @@ const words = [
   {
     "word": "not",
     "phonetic": "/nɑ?t/",
-    "meaning": "adv. 表示否定，不n. \"非\"（计算机中逻辑运算的一种）",
+    "meaning": "adv. 表示否定，不n. “非”（计算机中逻辑运算的一种）",
     "phrase": "not practice",
     "example": "Review the word \"not\" in context.",
     "level": "CET-4",
@@ -33883,7 +33883,7 @@ const words = [
   {
     "word": "number",
     "phonetic": "/?n?mb?r/",
-    "meaning": "n. 数；（杂志等的）期；号码；数字；算术vi. 计入；总数达到vt. 编号；计入；数...的数目；使为数有限",
+    "meaning": "n. 数；（杂志等的）期；号码；数字；算术vi. 计入；总数达到vt. 编号；计入；数…的数目；使为数有限",
     "phrase": "number practice",
     "example": "Review the word \"number\" in context.",
     "level": "CET-4",
@@ -33987,7 +33987,7 @@ const words = [
   {
     "word": "obey",
     "phonetic": "/??be?/",
-    "meaning": "vt. 服从，听从；按照......行动vi. 服从，顺从；听话n. (Obey)人名；(英、法)奥贝",
+    "meaning": "vt. 服从，听从；按照……行动vi. 服从，顺从；听话n. (Obey)人名；(英、法)奥贝",
     "phrase": "obey practice",
     "example": "Review the word \"obey\" in context.",
     "level": "CET-4",
@@ -34000,7 +34000,7 @@ const words = [
   {
     "word": "object",
     "phonetic": "/?ɑ?bd?ekt,?ɑ?bd??kt/",
-    "meaning": "n. 目标；物体；客体；宾语vt. 提出...作为反对的理由vi. 反对；拒绝",
+    "meaning": "n. 目标；物体；客体；宾语vt. 提出…作为反对的理由vi. 反对；拒绝",
     "phrase": "object practice",
     "example": "Review the word \"object\" in context.",
     "level": "CET-4",
@@ -34302,7 +34302,7 @@ const words = [
   {
     "word": "of",
     "phonetic": "/?v,?v/",
-    "meaning": "prep. 属于；......的；......的一部分；住在（某地）；关于；由......组成的；因为；（表示人或事的时空位置）在，当",
+    "meaning": "prep. 属于；……的；……的一部分；住在（某地）；关于；由……组成的；因为；（表示人或事的时空位置）在，当",
     "phrase": "of practice",
     "example": "Review the word \"of\" in context.",
     "level": "CET-4",
@@ -34328,7 +34328,7 @@ const words = [
   {
     "word": "offend",
     "phonetic": "/??fend/",
-    "meaning": "vt. 冒犯；使...不愉快vi. 违反；进攻；引起不舒服",
+    "meaning": "vt. 冒犯；使…不愉快vi. 违反；进攻；引起不舒服",
     "phrase": "offend practice",
     "example": "Review the word \"offend\" in context.",
     "level": "CET-4",
@@ -34601,7 +34601,7 @@ const words = [
   {
     "word": "operate",
     "phonetic": "/?ɑ?p?re?t/",
-    "meaning": "vi. 运转；动手术；起作用vt. 操作；经营；引起；对...开刀；行动",
+    "meaning": "vi. 运转；动手术；起作用vt. 操作；经营；引起；对…开刀；行动",
     "phrase": "operate practice",
     "example": "Review the word \"operate\" in context.",
     "level": "CET-4",
@@ -34705,7 +34705,7 @@ const words = [
   {
     "word": "opposite",
     "phonetic": "/?ɑ?p?z?t/",
-    "meaning": "adj. 相反的；对面的；对立的n. 对立面；反义词prep. 在...的对面adv. 在对面",
+    "meaning": "adj. 相反的；对面的；对立的n. 对立面；反义词prep. 在…的对面adv. 在对面",
     "phrase": "opposite practice",
     "example": "Review the word \"opposite\" in context.",
     "level": "CET-4",
@@ -34718,7 +34718,7 @@ const words = [
   {
     "word": "oppress",
     "phonetic": "/??pres/",
-    "meaning": "vt. 压迫，压抑；使......烦恼；使......感到沉重",
+    "meaning": "vt. 压迫，压抑；使……烦恼；使……感到沉重",
     "phrase": "oppress practice",
     "example": "Review the word \"oppress\" in context.",
     "level": "CET-4",
@@ -34822,7 +34822,7 @@ const words = [
   {
     "word": "orbit",
     "phonetic": "/???rb?t/",
-    "meaning": "n. 轨道；眼眶；势力范围；生活常规vi. 盘旋；绕轨道运行vt. 绕...轨道而行",
+    "meaning": "n. 轨道；眼眶；势力范围；生活常规vi. 盘旋；绕轨道运行vt. 绕…轨道而行",
     "phrase": "orbit practice",
     "example": "Review the word \"orbit\" in context.",
     "level": "CET-4",
@@ -35029,7 +35029,7 @@ const words = [
   },
   {
     "word": "other",
-    "phonetic": "/??e?r/",
+    "phonetic": "/????r/",
     "meaning": "adj. 其他的，另外的pron. 另外一个",
     "phrase": "other practice",
     "example": "Review the word \"other\" in context.",
@@ -35042,7 +35042,7 @@ const words = [
   },
   {
     "word": "otherwise",
-    "phonetic": "/??e?rwa?z/",
+    "phonetic": "/????rwa?z/",
     "meaning": "adv. 否则；另外；在其他方面adj. 另外的；其他方面的；原本，本来conj. 其他；如果不；然后",
     "phrase": "otherwise practice",
     "example": "Review the word \"otherwise\" in context.",
@@ -35200,7 +35200,7 @@ const words = [
   {
     "word": "outline",
     "phonetic": "/?a?tla?n/",
-    "meaning": "n. 轮廓；大纲；概要；略图vt. 概述；略述；描画...轮廓",
+    "meaning": "n. 轮廓；大纲；概要；略图vt. 概述；略述；描画…轮廓",
     "phrase": "outline practice",
     "example": "Review the word \"outline\" in context.",
     "level": "CET-4",
@@ -35213,7 +35213,7 @@ const words = [
   {
     "word": "outlook",
     "phonetic": "/?a?tl?k/",
-    "meaning": "n. 展望；态度，观点；景色vt. 比......好看；用目光压倒vi. 朝外看",
+    "meaning": "n. 展望；态度，观点；景色vt. 比……好看；用目光压倒vi. 朝外看",
     "phrase": "outlook practice",
     "example": "Review the word \"outlook\" in context.",
     "level": "CET-4",
@@ -35461,7 +35461,7 @@ const words = [
   {
     "word": "owe",
     "phonetic": "/o?/",
-    "meaning": "vt. 欠；感激；应给予；应该把......归功于vi. 欠钱n. (Owe)人名；(瑞典、挪)奥弗",
+    "meaning": "vt. 欠；感激；应给予；应该把……归功于vi. 欠钱n. (Owe)人名；(瑞典、挪)奥弗",
     "phrase": "owe practice",
     "example": "Review the word \"owe\" in context.",
     "level": "CET-4",
@@ -35826,7 +35826,7 @@ const words = [
   {
     "word": "pill",
     "phonetic": "/p?l/",
-    "meaning": "n. 药丸；弹丸，子弹；口服避孕药vt. 把...制成丸剂；使服用药丸；抢劫，掠夺（古语）vi. 做成药丸；服药丸n. (Pill)人名；(英)皮尔",
+    "meaning": "n. 药丸；弹丸，子弹；口服避孕药vt. 把…制成丸剂；使服用药丸；抢劫，掠夺（古语）vi. 做成药丸；服药丸n. (Pill)人名；(英)皮尔",
     "phrase": "pill practice",
     "example": "Review the word \"pill\" in context.",
     "level": "CET-4",
@@ -35852,7 +35852,7 @@ const words = [
   {
     "word": "pillow",
     "phonetic": "/?p?lo?/",
-    "meaning": "n. 枕头vt. 垫；枕于...；使...靠在vi. 枕着头；靠在枕上n. (Pillow)人名；(英)皮洛",
+    "meaning": "n. 枕头vt. 垫；枕于…；使…靠在vi. 枕着头；靠在枕上n. (Pillow)人名；(英)皮洛",
     "phrase": "pillow practice",
     "example": "Review the word \"pillow\" in context.",
     "level": "CET-4",
@@ -35878,7 +35878,7 @@ const words = [
   {
     "word": "pin",
     "phonetic": "/p?n/",
-    "meaning": "n. 大头针，别针，针；栓；琐碎物；引脚vt. 钉住；压住；将......用针别住",
+    "meaning": "n. 大头针，别针，针；栓；琐碎物；引脚vt. 钉住；压住；将……用针别住",
     "phrase": "pin practice",
     "example": "Review the word \"pin\" in context.",
     "level": "CET-4",
@@ -35904,7 +35904,7 @@ const words = [
   {
     "word": "pine",
     "phonetic": "/pa?n/",
-    "meaning": "n. 松树；松木；凤梨，菠萝v. 渴望；痛苦；憔悴；为......悲哀；哀悼n. (Pine) 派因（人名）",
+    "meaning": "n. 松树；松木；凤梨，菠萝v. 渴望；痛苦；憔悴；为……悲哀；哀悼n. (Pine) 派因（人名）",
     "phrase": "pine practice",
     "example": "Review the word \"pine\" in context.",
     "level": "CET-4",
@@ -36021,7 +36021,7 @@ const words = [
   {
     "word": "pity",
     "phonetic": "/?p?ti/",
-    "meaning": "n. 怜悯，同情；遗憾vt. 对......表示怜悯；对......感到同情",
+    "meaning": "n. 怜悯，同情；遗憾vt. 对……表示怜悯；对……感到同情",
     "phrase": "pity practice",
     "example": "Review the word \"pity\" in context.",
     "level": "CET-4",
@@ -36151,7 +36151,7 @@ const words = [
   {
     "word": "plate",
     "phonetic": "/ple?t/",
-    "meaning": "n. 碟；金属板；金属牌；感光底片vt. 电镀；给...装甲n. (Plate)人名；(英、德、俄、西、意、瑞典)普拉特",
+    "meaning": "n. 碟；金属板；金属牌；感光底片vt. 电镀；给…装甲n. (Plate)人名；(英、德、俄、西、意、瑞典)普拉特",
     "phrase": "plate practice",
     "example": "Review the word \"plate\" in context.",
     "level": "CET-4",
@@ -36177,7 +36177,7 @@ const words = [
   {
     "word": "play",
     "phonetic": "/ple?/",
-    "meaning": "vt. 游戏；扮演；演奏；播放；同...比赛vi. 演奏；玩耍；上演；参加比赛n. 游戏；比赛；剧本n. (Play)人名；(法、瑞典)普莱",
+    "meaning": "vt. 游戏；扮演；演奏；播放；同…比赛vi. 演奏；玩耍；上演；参加比赛n. 游戏；比赛；剧本n. (Play)人名；(法、瑞典)普莱",
     "phrase": "play practice",
     "example": "Review the word \"play\" in context.",
     "level": "CET-4",
@@ -36372,7 +36372,7 @@ const words = [
   {
     "word": "pocket",
     "phonetic": "/?pɑ?k?t/",
-    "meaning": "n. 口袋；钱；容器vt. 隐藏；忍受；将...放入衣袋vi. 形成袋或囊adj. 小型的，袖珍的；金钱上的",
+    "meaning": "n. 口袋；钱；容器vt. 隐藏；忍受；将…放入衣袋vi. 形成袋或囊adj. 小型的，袖珍的；金钱上的",
     "phrase": "pocket practice",
     "example": "Review the word \"pocket\" in context.",
     "level": "CET-4",
@@ -36476,7 +36476,7 @@ const words = [
   {
     "word": "police",
     "phonetic": "/p??li?s/",
-    "meaning": "n. 警察，警方；治安vt. 监督；管辖；维持治安；为...配备警察adj. 警察的；有关警察的",
+    "meaning": "n. 警察，警方；治安vt. 监督；管辖；维持治安；为…配备警察adj. 警察的；有关警察的",
     "phrase": "police practice",
     "example": "Review the word \"police\" in context.",
     "level": "CET-4",
@@ -36762,7 +36762,7 @@ const words = [
   {
     "word": "portion",
     "phonetic": "/?p??r?n/",
-    "meaning": "n. 部分；一份；命运vt. 分配；给...嫁妆",
+    "meaning": "n. 部分；一份；命运vt. 分配；给…嫁妆",
     "phrase": "portion practice",
     "example": "Review the word \"portion\" in context.",
     "level": "CET-4",
@@ -36814,7 +36814,7 @@ const words = [
   {
     "word": "position",
     "phonetic": "/p??z??n/",
-    "meaning": "n. 位置；姿态；处境，地位；观点；职位，工作；站位v. 安置；把......放在适当位置",
+    "meaning": "n. 位置；姿态；处境，地位；观点；职位，工作；站位v. 安置；把……放在适当位置",
     "phrase": "position practice",
     "example": "Review the word \"position\" in context.",
     "level": "CET-4",
@@ -36944,7 +36944,7 @@ const words = [
   {
     "word": "postpone",
     "phonetic": "/po??spo?n/",
-    "meaning": "vt. 使......延期；把......放在次要地位；把......放在后面vi. 延缓，延迟；延缓发作",
+    "meaning": "vt. 使……延期；把……放在次要地位；把……放在后面vi. 延缓，延迟；延缓发作",
     "phrase": "postpone practice",
     "example": "Review the word \"postpone\" in context.",
     "level": "CET-4",
@@ -36957,7 +36957,7 @@ const words = [
   {
     "word": "pot",
     "phonetic": "/pɑ?t/",
-    "meaning": "n. 壶；盆；罐vt. 把...装罐；射击；节略vi. 随手射击n. (Pot)人名；(柬)布特；(捷)波特；(法)波",
+    "meaning": "n. 壶；盆；罐vt. 把…装罐；射击；节略vi. 随手射击n. (Pot)人名；(柬)布特；(捷)波特；(法)波",
     "phrase": "pot practice",
     "example": "Review the word \"pot\" in context.",
     "level": "CET-4",
@@ -37244,7 +37244,7 @@ const words = [
   {
     "word": "preface",
     "phonetic": "/?pref?s/",
-    "meaning": "n. 前言；引语vt. 为...加序言；以...开始vi. 作序",
+    "meaning": "n. 前言；引语vt. 为…加序言；以…开始vi. 作序",
     "phrase": "preface practice",
     "example": "Review the word \"preface\" in context.",
     "level": "CET-4",
@@ -37465,7 +37465,7 @@ const words = [
   {
     "word": "pressure",
     "phonetic": "/?pre??r/",
-    "meaning": "n. 压力；压迫，[物] 压强vt. 迫使；密封；使......增压",
+    "meaning": "n. 压力；压迫，[物] 压强vt. 迫使；密封；使……增压",
     "phrase": "pressure practice",
     "example": "Review the word \"pressure\" in context.",
     "level": "CET-4",
@@ -37530,7 +37530,7 @@ const words = [
   {
     "word": "previous",
     "phonetic": "/?pri?vi?s/",
-    "meaning": "adj. 以前的；早先的；过早的adv. 在先；在...以前",
+    "meaning": "adj. 以前的；早先的；过早的adv. 在先；在…以前",
     "phrase": "previous practice",
     "example": "Review the word \"previous\" in context.",
     "level": "CET-4 / English II",
@@ -37557,7 +37557,7 @@ const words = [
   {
     "word": "price",
     "phonetic": "/pra?s/",
-    "meaning": "n. 价格；价值；代价vt. 给......定价；问......的价格n. (Price)人名；(英)普赖斯；(法)普里斯；(葡、瑞典)普里塞",
+    "meaning": "n. 价格；价值；代价vt. 给……定价；问……的价格n. (Price)人名；(英)普赖斯；(法)普里斯；(葡、瑞典)普里塞",
     "phrase": "price practice",
     "example": "Review the word \"price\" in context.",
     "level": "CET-4",
@@ -37583,7 +37583,7 @@ const words = [
   {
     "word": "priest",
     "phonetic": "/pri?st/",
-    "meaning": "n. 牧师；神父；教士vt. 使成为神职人员；任命...为祭司n. (Priest)人名；(英、德)普里斯特",
+    "meaning": "n. 牧师；神父；教士vt. 使成为神职人员；任命…为祭司n. (Priest)人名；(英、德)普里斯特",
     "phrase": "priest practice",
     "example": "Review the word \"priest\" in context.",
     "level": "CET-4",
@@ -37702,7 +37702,7 @@ const words = [
   {
     "word": "print",
     "phonetic": "/pr?nt/",
-    "meaning": "n. 印刷业；印花布；印刷字体；印章；印记vt. 印刷；打印；刊载；用印刷体写；在...印花样vi. 印刷；出版；用印刷体写",
+    "meaning": "n. 印刷业；印花布；印刷字体；印章；印记vt. 印刷；打印；刊载；用印刷体写；在…印花样vi. 印刷；出版；用印刷体写",
     "phrase": "print practice",
     "example": "Review the word \"print\" in context.",
     "level": "CET-4",
@@ -37767,7 +37767,7 @@ const words = [
   {
     "word": "privilege",
     "phonetic": "/?pr?v?l?d?/",
-    "meaning": "n. 特权；优待vt. 给予...特权；特免",
+    "meaning": "n. 特权；优待vt. 给予…特权；特免",
     "phrase": "privilege practice",
     "example": "Review the word \"privilege\" in context.",
     "level": "CET-4",
@@ -37886,7 +37886,7 @@ const words = [
   {
     "word": "procession",
     "phonetic": "/pr??se?n/",
-    "meaning": "n. 队伍，行列；一列，一排；列队行进vi. 列队行进vt. 沿著......行进",
+    "meaning": "n. 队伍，行列；一列，一排；列队行进vi. 列队行进vt. 沿著……行进",
     "phrase": "procession practice",
     "example": "Review the word \"procession\" in context.",
     "level": "CET-4",
@@ -38016,7 +38016,7 @@ const words = [
   {
     "word": "program",
     "phonetic": "/?pro?ɡr?m/",
-    "meaning": "n. 程序；计划；大纲vt. 用程序指令；为...制订计划；为...安排节目vi. 编程序；安排节目；设计电脑程式",
+    "meaning": "n. 程序；计划；大纲vt. 用程序指令；为…制订计划；为…安排节目vi. 编程序；安排节目；设计电脑程式",
     "phrase": "program practice",
     "example": "Review the word \"program\" in context.",
     "level": "CET-4",
@@ -38094,7 +38094,7 @@ const words = [
   {
     "word": "promise",
     "phonetic": "/?prɑ?m?s/",
-    "meaning": "n. 许诺，允诺；希望vt. 允诺，许诺；给人以......的指望或希望vi. 许诺；有指望，有前途",
+    "meaning": "n. 许诺，允诺；希望vt. 允诺，许诺；给人以……的指望或希望vi. 许诺；有指望，有前途",
     "phrase": "promise practice",
     "example": "Review the word \"promise\" in context.",
     "level": "CET-4",
@@ -38186,7 +38186,7 @@ const words = [
   {
     "word": "proof",
     "phonetic": "/pru?f/",
-    "meaning": "n. 证明；证据；校样；考验；验证；试验adj. 防...的；不能透入的；证明用的；耐...的vt. 试验；校对；使不被穿透",
+    "meaning": "n. 证明；证据；校样；考验；验证；试验adj. 防…的；不能透入的；证明用的；耐…的vt. 试验；校对；使不被穿透",
     "phrase": "proof practice",
     "example": "Review the word \"proof\" in context.",
     "level": "CET-4",
@@ -38460,7 +38460,7 @@ const words = [
   {
     "word": "provision",
     "phonetic": "/pr??v??n/",
-    "meaning": "n. 规定；条款；准备；[经] 供应品vt. 供给...食物及必需品",
+    "meaning": "n. 规定；条款；准备；[经] 供应品vt. 供给…食物及必需品",
     "phrase": "provision practice",
     "example": "Review the word \"provision\" in context.",
     "level": "CET-4",
@@ -38799,7 +38799,7 @@ const words = [
   {
     "word": "push",
     "phonetic": "/p??/",
-    "meaning": "vt. 推动，增加；对...施加压力，逼迫；按；说服vi. 推进；增加；努力争取n. 推，决心；大规模攻势；矢志的追求",
+    "meaning": "vt. 推动，增加；对…施加压力，逼迫；按；说服vi. 推进；增加；努力争取n. 推，决心；大规模攻势；矢志的追求",
     "phrase": "push practice",
     "example": "Review the word \"push\" in context.",
     "level": "CET-4",
@@ -38825,7 +38825,7 @@ const words = [
   {
     "word": "puzzle",
     "phonetic": "/?p?zl/",
-    "meaning": "v. 迷惑，（使）困惑；（因迷惑）而苦思；使......为难n. 谜，智力游戏；拼版玩具；不解之谜；谜一样的人或事物",
+    "meaning": "v. 迷惑，（使）困惑；（因迷惑）而苦思；使……为难n. 谜，智力游戏；拼版玩具；不解之谜；谜一样的人或事物",
     "phrase": "puzzle practice",
     "example": "Review the word \"puzzle\" in context.",
     "level": "CET-4",
@@ -38838,7 +38838,7 @@ const words = [
   {
     "word": "qualify",
     "phonetic": "/?kwɑ?l?fa?/",
-    "meaning": "vt. 限定，修饰；使具有资格；证明...合格vi. 取得资格，有资格",
+    "meaning": "vt. 限定，修饰；使具有资格；证明…合格vi. 取得资格，有资格",
     "phrase": "qualify practice",
     "example": "Review the word \"qualify\" in context.",
     "level": "CET-4",
@@ -38903,7 +38903,7 @@ const words = [
   {
     "word": "quarter",
     "phonetic": "/?kw??rt?r/",
-    "meaning": "n. 四分之一；地区；季度；一刻钟；两角五分；节vi. 住宿；驻扎vt. 将...四等分；供某人住宿num. 四分之一",
+    "meaning": "n. 四分之一；地区；季度；一刻钟；两角五分；节vi. 住宿；驻扎vt. 将…四等分；供某人住宿num. 四分之一",
     "phrase": "quarter practice",
     "example": "Review the word \"quarter\" in context.",
     "level": "CET-4",
@@ -38929,7 +38929,7 @@ const words = [
   {
     "word": "queen",
     "phonetic": "/kwi?n/",
-    "meaning": "n. 女王，王后；（纸牌中的）皇后；（蜜蜂等的）蜂王vt. 使...成为女王或王后vi. 做女王n. (Queen)人名；(英)奎因",
+    "meaning": "n. 女王，王后；（纸牌中的）皇后；（蜜蜂等的）蜂王vt. 使…成为女王或王后vi. 做女王n. (Queen)人名；(英)奎因",
     "phrase": "queen practice",
     "example": "Review the word \"queen\" in context.",
     "level": "CET-4",
@@ -38968,7 +38968,7 @@ const words = [
   {
     "word": "queue",
     "phonetic": "/kju?/",
-    "meaning": "n. 队列；长队；辫子vi. 排队；排队等候vt. 将...梳成辫子；使...排队",
+    "meaning": "n. 队列；长队；辫子vi. 排队；排队等候vt. 将…梳成辫子；使…排队",
     "phrase": "queue practice",
     "example": "Review the word \"queue\" in context.",
     "level": "CET-4",
@@ -39046,7 +39046,7 @@ const words = [
   {
     "word": "quit",
     "phonetic": "/kw?t/",
-    "meaning": "vt. 离开；放弃；停止；使...解除vi. 离开；辞职；停止n. 离开；[计] 退出adj. 摆脱了...的；已经了结的n. (Quit)人名；(英)奎特",
+    "meaning": "vt. 离开；放弃；停止；使…解除vi. 离开；辞职；停止n. 离开；[计] 退出adj. 摆脱了…的；已经了结的n. (Quit)人名；(英)奎特",
     "phrase": "quit practice",
     "example": "Review the word \"quit\" in context.",
     "level": "CET-4",
@@ -39072,7 +39072,7 @@ const words = [
   {
     "word": "quiz",
     "phonetic": "/kw?z/",
-    "meaning": "n. 考查；恶作剧；课堂测验vt. 挖苦；张望；对...进行测验",
+    "meaning": "n. 考查；恶作剧；课堂测验vt. 挖苦；张望；对…进行测验",
     "phrase": "quiz practice",
     "example": "Review the word \"quiz\" in context.",
     "level": "CET-4",
@@ -39111,7 +39111,7 @@ const words = [
   {
     "word": "rabbit",
     "phonetic": "/?r?b?t/",
-    "meaning": "n. 兔子，野兔vt. 让...见鬼去吧vi. 猎兔",
+    "meaning": "n. 兔子，野兔vt. 让…见鬼去吧vi. 猎兔",
     "phrase": "rabbit practice",
     "example": "Review the word \"rabbit\" in context.",
     "level": "CET-4",
@@ -39345,7 +39345,7 @@ const words = [
   {
     "word": "railroad",
     "phonetic": "/?re?lro?d/",
-    "meaning": "n. 铁路；铁路公司v. 迫使......仓促行事； 强使......草率通过； 轻率判处； 在铁路工作；乘火车旅行",
+    "meaning": "n. 铁路；铁路公司v. 迫使……仓促行事； 强使……草率通过； 轻率判处； 在铁路工作；乘火车旅行",
     "phrase": "railroad practice",
     "example": "Review the word \"railroad\" in context.",
     "level": "CET-4",
@@ -39450,7 +39450,7 @@ const words = [
   {
     "word": "rank",
     "phonetic": "/r??k/",
-    "meaning": "n. 排；等级；军衔；队列adj. 讨厌的；恶臭的；繁茂的vt. 排列；把...分等vi. 列为；列队n. (Rank)人名；(英、德、芬、捷)兰克",
+    "meaning": "n. 排；等级；军衔；队列adj. 讨厌的；恶臭的；繁茂的vt. 排列；把…分等vi. 列为；列队n. (Rank)人名；(英、德、芬、捷)兰克",
     "phrase": "rank practice",
     "example": "Review the word \"rank\" in context.",
     "level": "CET-4",
@@ -39540,7 +39540,7 @@ const words = [
   },
   {
     "word": "rather",
-    "phonetic": "/?r?e?r/",
+    "phonetic": "/?r???r/",
     "meaning": "adv. 宁可，宁愿；相当；准确地说；或多或少地conj. 而不是int. 当然啦（回答问题时用）n. (Rather)人名；(英)拉瑟",
     "phrase": "rather practice",
     "example": "Review the word \"rather\" in context.",
@@ -39711,7 +39711,7 @@ const words = [
   {
     "word": "ready",
     "phonetic": "/?redi/",
-    "meaning": "adj. 准备好；现成的；迅速的；情愿的；快要...的n. 现款；预备好的状态adv. 迅速地；预先vt. 使准备好n. (Ready)人名；(英)雷迪",
+    "meaning": "adj. 准备好；现成的；迅速的；情愿的；快要…的n. 现款；预备好的状态adv. 迅速地；预先vt. 使准备好n. (Ready)人名；(英)雷迪",
     "phrase": "ready practice",
     "example": "Review the word \"ready\" in context.",
     "level": "CET-4",
@@ -40102,7 +40102,7 @@ const words = [
   {
     "word": "reduce",
     "phonetic": "/r??du?s/",
-    "meaning": "vt. 减少；降低；使处于；把...分解vi. 减少；缩小；归纳为",
+    "meaning": "vt. 减少；降低；使处于；把…分解vi. 减少；缩小；归纳为",
     "phrase": "reduce practice",
     "example": "Review the word \"reduce\" in context.",
     "level": "CET-4",
@@ -40154,7 +40154,7 @@ const words = [
   {
     "word": "refer",
     "phonetic": "/r??f??r/",
-    "meaning": "vi. 参考；涉及；提到；查阅vt. 涉及；委托；归诸于；使...求助于",
+    "meaning": "vi. 参考；涉及；提到；查阅vt. 涉及；委托；归诸于；使…求助于",
     "phrase": "refer practice",
     "example": "Review the word \"refer\" in context.",
     "level": "CET-4",
@@ -40180,7 +40180,7 @@ const words = [
   {
     "word": "refine",
     "phonetic": "/r??fa?n/",
-    "meaning": "vt. 精炼，提纯；改善；使...文雅",
+    "meaning": "vt. 精炼，提纯；改善；使…文雅",
     "phrase": "refine practice",
     "example": "Review the word \"refine\" in context.",
     "level": "CET-4",
@@ -40245,7 +40245,7 @@ const words = [
   {
     "word": "refresh",
     "phonetic": "/r??fre?/",
-    "meaning": "vt. 更新；使......恢复；使......清新；消除......的疲劳vi. 恢复精神；喝饮料，吃点心；补充给养",
+    "meaning": "vt. 更新；使……恢复；使……清新；消除……的疲劳vi. 恢复精神；喝饮料，吃点心；补充给养",
     "phrase": "refresh practice",
     "example": "Review the word \"refresh\" in context.",
     "level": "CET-4",
@@ -40284,7 +40284,7 @@ const words = [
   {
     "word": "refuge",
     "phonetic": "/?refju?d?/",
-    "meaning": "n. 避难；避难所；庇护vt. 给予...庇护；接纳...避难vi. 避难；逃避",
+    "meaning": "n. 避难；避难所；庇护vt. 给予…庇护；接纳…避难vi. 避难；逃避",
     "phrase": "refuge practice",
     "example": "Review the word \"refuge\" in context.",
     "level": "CET-4",
@@ -40336,7 +40336,7 @@ const words = [
   {
     "word": "regard",
     "phonetic": "/r??ɡɑ?rd/",
-    "meaning": "n. 注意；尊重；问候；凝视vt. 注重，考虑；看待；尊敬；把...看作；与...有关vi. 注意，注重；注视n. (Regard)人名；(西、意)雷加德；(法)勒加尔",
+    "meaning": "n. 注意；尊重；问候；凝视vt. 注重，考虑；看待；尊敬；把…看作；与…有关vi. 注意，注重；注视n. (Regard)人名；(西、意)雷加德；(法)勒加尔",
     "phrase": "regard practice",
     "example": "Review the word \"regard\" in context.",
     "level": "CET-4",
@@ -40349,7 +40349,7 @@ const words = [
   {
     "word": "regarding",
     "phonetic": "/r??ɡɑ?rd??/",
-    "meaning": "prep. 关于，至于；就......而论v. 看待；（以特定方式）注视；注意；听从；涉及（regard 的现在分词）",
+    "meaning": "prep. 关于，至于；就……而论v. 看待；（以特定方式）注视；注意；听从；涉及（regard 的现在分词）",
     "phrase": "regarding practice",
     "example": "Review the word \"regarding\" in context.",
     "level": "CET-4",
@@ -40401,7 +40401,7 @@ const words = [
   {
     "word": "regret",
     "phonetic": "/r??ɡret/",
-    "meaning": "vt. 后悔；对......感到遗憾；礼貌或正式地表示惋惜或抱歉；对（损失或缺乏）感到痛惜vi. 遗憾n. 遗憾，歉意",
+    "meaning": "vt. 后悔；对……感到遗憾；礼貌或正式地表示惋惜或抱歉；对（损失或缺乏）感到痛惜vi. 遗憾n. 遗憾，歉意",
     "phrase": "regret practice",
     "example": "Review the word \"regret\" in context.",
     "level": "CET-4",
@@ -40544,7 +40544,7 @@ const words = [
   {
     "word": "relate",
     "phonetic": "/r??le?t/",
-    "meaning": "vt. 叙述；使...有联系vi. 涉及；认同；符合；与...有某种联系",
+    "meaning": "vt. 叙述；使…有联系vi. 涉及；认同；符合；与…有某种联系",
     "phrase": "relate practice",
     "example": "Review the word \"relate\" in context.",
     "level": "CET-4",
@@ -40714,7 +40714,7 @@ const words = [
   {
     "word": "relieve",
     "phonetic": "/r??li?v/",
-    "meaning": "vt. 解除，减轻；使不单调乏味；换......的班；解围；使放心",
+    "meaning": "vt. 解除，减轻；使不单调乏味；换……的班；解围；使放心",
     "phrase": "relieve practice",
     "example": "Review the word \"relieve\" in context.",
     "level": "CET-4",
@@ -40844,7 +40844,7 @@ const words = [
   {
     "word": "remember",
     "phonetic": "/r??memb?r/",
-    "meaning": "vt. 记得；牢记；纪念；代...问好vi. 记得，记起",
+    "meaning": "vt. 记得；牢记；纪念；代…问好vi. 记得，记起",
     "phrase": "remember practice",
     "example": "Review the word \"remember\" in context.",
     "level": "CET-4",
@@ -40987,7 +40987,7 @@ const words = [
   {
     "word": "repent",
     "phonetic": "/r??pent/",
-    "meaning": "vi. 后悔；忏悔vt. 后悔；对...感到后悔adj. [植] 匍匐生根的；[动] 爬行的",
+    "meaning": "vi. 后悔；忏悔vt. 后悔；对…感到后悔adj. [植] 匍匐生根的；[动] 爬行的",
     "phrase": "repent practice",
     "example": "Review the word \"repent\" in context.",
     "level": "CET-4",
@@ -41013,7 +41013,7 @@ const words = [
   {
     "word": "replace",
     "phonetic": "/r??ple?s/",
-    "meaning": "vt. 取代，代替；替换，更换；归还，偿还；把...放回原处",
+    "meaning": "vt. 取代，代替；替换，更换；归还，偿还；把…放回原处",
     "phrase": "replace practice",
     "example": "Review the word \"replace\" in context.",
     "level": "CET-4",
@@ -41104,7 +41104,7 @@ const words = [
   {
     "word": "reproduce",
     "phonetic": "/?ri?pr??du?s/",
-    "meaning": "vt. 复制；再生；生殖；使...在脑海中重现vi. 复制；繁殖",
+    "meaning": "vt. 复制；再生；生殖；使…在脑海中重现vi. 复制；繁殖",
     "phrase": "reproduce practice",
     "example": "Review the word \"reproduce\" in context.",
     "level": "CET-4",
@@ -41196,7 +41196,7 @@ const words = [
   {
     "word": "rescue",
     "phonetic": "/?reskju?/",
-    "meaning": "v. 营救，援救；（非正式）防止......丢失n. 营救，解救，援救；营救行动",
+    "meaning": "v. 营救，援救；（非正式）防止……丢失n. 营救，解救，援救；营救行动",
     "phrase": "rescue practice",
     "example": "Review the word \"rescue\" in context.",
     "level": "CET-4",
@@ -41366,7 +41366,7 @@ const words = [
   {
     "word": "resolve",
     "phonetic": "/r??zɑ?lv/",
-    "meaning": "vt. 决定；溶解；使......分解；决心要做......；[主化]解析vi. 解决；决心；分解n. 坚决；决定要做的事",
+    "meaning": "vt. 决定；溶解；使……分解；决心要做……；[主化]解析vi. 解决；决心；分解n. 坚决；决定要做的事",
     "phrase": "resolve practice",
     "example": "Review the word \"resolve\" in context.",
     "level": "CET-4",
@@ -41458,7 +41458,7 @@ const words = [
   {
     "word": "respond",
     "phonetic": "/r??spɑ?nd/",
-    "meaning": "vi. 回答；作出反应；承担责任vt. 以...回答n. 应答；唱和",
+    "meaning": "vi. 回答；作出反应；承担责任vt. 以…回答n. 应答；唱和",
     "phrase": "respond practice",
     "example": "Review the word \"respond\" in context.",
     "level": "CET-4",
@@ -41720,7 +41720,7 @@ const words = [
   {
     "word": "revenge",
     "phonetic": "/r??vend?/",
-    "meaning": "n. 报复；复仇vt. 报复；替...报仇；洗雪vi. 报仇；雪耻",
+    "meaning": "n. 报复；复仇vt. 报复；替…报仇；洗雪vi. 报仇；雪耻",
     "phrase": "revenge practice",
     "example": "Review the word \"revenge\" in context.",
     "level": "CET-4",
@@ -41823,7 +41823,7 @@ const words = [
   },
   {
     "word": "rhythm",
-    "phonetic": "/?r?e?m/",
+    "phonetic": "/?r???m/",
     "meaning": "n. 节奏；韵律",
     "phrase": "rhythm practice",
     "example": "Review the word \"rhythm\" in context.",
@@ -41850,7 +41850,7 @@ const words = [
   {
     "word": "ribbon",
     "phonetic": "/?r?b?n/",
-    "meaning": "n. 带；缎带；（勋章等的）绶带；带状物；勋表vi. 形成带状vt. 把...撕成条带；用缎带装饰",
+    "meaning": "n. 带；缎带；（勋章等的）绶带；带状物；勋表vi. 形成带状vt. 把…撕成条带；用缎带装饰",
     "phrase": "ribbon practice",
     "example": "Review the word \"ribbon\" in context.",
     "level": "CET-4",
@@ -41863,7 +41863,7 @@ const words = [
   {
     "word": "rice",
     "phonetic": "/ra?s/",
-    "meaning": "n. 稻；米饭vt. 把...捣成米糊状n. (Rice)人名；(瑞典)里瑟；(塞)里采；(英)赖斯",
+    "meaning": "n. 稻；米饭vt. 把…捣成米糊状n. (Rice)人名；(瑞典)里瑟；(塞)里采；(英)赖斯",
     "phrase": "rice practice",
     "example": "Review the word \"rice\" in context.",
     "level": "CET-4",
@@ -42058,7 +42058,7 @@ const words = [
   {
     "word": "risk",
     "phonetic": "/r?sk/",
-    "meaning": "n. 风险；危险；冒险vt. 冒...的危险n. (Risk)人名；(英、阿拉伯)里斯克",
+    "meaning": "n. 风险；危险；冒险vt. 冒…的危险n. (Risk)人名；(英、阿拉伯)里斯克",
     "phrase": "risk practice",
     "example": "Review the word \"risk\" in context.",
     "level": "CET-4",
@@ -42071,7 +42071,7 @@ const words = [
   {
     "word": "rival",
     "phonetic": "/?ra?vl/",
-    "meaning": "n. 竞争对手；可与......匹敌的人；同行者v. 与...竞争；比得上某人；赶上（某人）；竞争adj. 竞争的n. (Rival) （俄）里瓦尔（人名）",
+    "meaning": "n. 竞争对手；可与……匹敌的人；同行者v. 与…竞争；比得上某人；赶上（某人）；竞争adj. 竞争的n. (Rival) （俄）里瓦尔（人名）",
     "phrase": "rival practice",
     "example": "Review the word \"rival\" in context.",
     "level": "CET-4",
@@ -42110,7 +42110,7 @@ const words = [
   {
     "word": "roar",
     "phonetic": "/r??r/",
-    "meaning": "n. 咆哮；吼；轰鸣vi. 咆哮；吼叫；喧闹vt. 咆哮；呼喊；使......轰鸣n. (Roar)人名；(挪)罗阿尔",
+    "meaning": "n. 咆哮；吼；轰鸣vi. 咆哮；吼叫；喧闹vt. 咆哮；呼喊；使……轰鸣n. (Roar)人名；(挪)罗阿尔",
     "phrase": "roar practice",
     "example": "Review the word \"roar\" in context.",
     "level": "CET-4",
@@ -42136,7 +42136,7 @@ const words = [
   {
     "word": "rob",
     "phonetic": "/rɑ?b/",
-    "meaning": "v. 抢劫，掠夺；（非正式）敲诈；（非正式）盗窃；使......丧失，非法剥夺；（英足）夺（对手）的球",
+    "meaning": "v. 抢劫，掠夺；（非正式）敲诈；（非正式）盗窃；使……丧失，非法剥夺；（英足）夺（对手）的球",
     "phrase": "rob practice",
     "example": "Review the word \"rob\" in context.",
     "level": "CET-4",
@@ -42292,7 +42292,7 @@ const words = [
   {
     "word": "romantic",
     "phonetic": "/ro??m?nt?k/",
-    "meaning": "adj. 浪漫的；多情的；空想的n. 浪漫的人vt. 使...浪漫化",
+    "meaning": "adj. 浪漫的；多情的；空想的n. 浪漫的人vt. 使…浪漫化",
     "phrase": "romantic practice",
     "example": "Review the word \"romantic\" in context.",
     "level": "CET-4",
@@ -42305,7 +42305,7 @@ const words = [
   {
     "word": "roof",
     "phonetic": "/ru?f/",
-    "meaning": "n. 屋顶；最高处，顶部；最高限度vt. 给...盖屋顶，覆盖n. (Roof)人名；(英)鲁夫",
+    "meaning": "n. 屋顶；最高处，顶部；最高限度vt. 给…盖屋顶，覆盖n. (Roof)人名；(英)鲁夫",
     "phrase": "roof practice",
     "example": "Review the word \"roof\" in context.",
     "level": "CET-4",
@@ -42513,7 +42513,7 @@ const words = [
   {
     "word": "row",
     "phonetic": "/ro?; ra?/",
-    "meaning": "n. 行，排；划船；街道；吵闹vt. 划船；使......成排vi. 划船；争吵n. (Row)人名；(英)罗",
+    "meaning": "n. 行，排；划船；街道；吵闹vt. 划船；使……成排vi. 划船；争吵n. (Row)人名；(英)罗",
     "phrase": "row practice",
     "example": "Review the word \"row\" in context.",
     "level": "CET-4",
@@ -42747,7 +42747,7 @@ const words = [
   {
     "word": "sack",
     "phonetic": "/s?k/",
-    "meaning": "n. 麻布袋；洗劫vt. 解雇；把......装入袋；劫掠n. (Sack)人名；(英、法、葡、瑞典)萨克；(德)扎克",
+    "meaning": "n. 麻布袋；洗劫vt. 解雇；把……装入袋；劫掠n. (Sack)人名；(英、法、葡、瑞典)萨克；(德)扎克",
     "phrase": "sack practice",
     "example": "Review the word \"sack\" in context.",
     "level": "CET-4",
@@ -42942,7 +42942,7 @@ const words = [
   {
     "word": "salary",
     "phonetic": "/?s?l?ri/",
-    "meaning": "n. 薪水，工资v. 给......薪金",
+    "meaning": "n. 薪水，工资v. 给……薪金",
     "phrase": "salary practice",
     "example": "Review the word \"salary\" in context.",
     "level": "CET-4",
@@ -43046,7 +43046,7 @@ const words = [
   {
     "word": "sandwich",
     "phonetic": "/?s?nw?t?/",
-    "meaning": "n. 三明治（状物）；夹心面包片；（奶油）夹心蛋糕；教学与实习交替培训课程v. 夹入（或挤进）......中间；粘合；把........做成三明治",
+    "meaning": "n. 三明治（状物）；夹心面包片；（奶油）夹心蛋糕；教学与实习交替培训课程v. 夹入（或挤进）……中间；粘合；把..……做成三明治",
     "phrase": "sandwich practice",
     "example": "Review the word \"sandwich\" in context.",
     "level": "CET-4",
@@ -43137,7 +43137,7 @@ const words = [
   {
     "word": "sauce",
     "phonetic": "/s??s/",
-    "meaning": "n. 酱油；沙司；调味汁vt. 使增加趣味；给...调味n. （Sauce）（西）绍塞；（法）索斯（人名）",
+    "meaning": "n. 酱油；沙司；调味汁vt. 使增加趣味；给…调味n. （Sauce）（西）绍塞；（法）索斯（人名）",
     "phrase": "sauce practice",
     "example": "Review the word \"sauce\" in context.",
     "level": "CET-4",
@@ -43280,7 +43280,7 @@ const words = [
   {
     "word": "scarcely",
     "phonetic": "/?skersli/",
-    "meaning": "adv. 几乎不，简直不；几乎没有；决不； 刚......就......；仅仅，刚刚；勉强，刚；根本不可能；不可能，不会",
+    "meaning": "adv. 几乎不，简直不；几乎没有；决不； 刚……就……；仅仅，刚刚；勉强，刚；根本不可能；不可能，不会",
     "phrase": "scarcely practice",
     "example": "Review the word \"scarcely\" in context.",
     "level": "CET-4",
@@ -43319,7 +43319,7 @@ const words = [
   {
     "word": "scatter",
     "phonetic": "/?sk?t?r/",
-    "meaning": "v. 撒播；散开；散布；驱散；散布于......上；散射（电磁辐射或粒子）；（棒球）有效投（球）n. 零星散布的东西；离差；散射",
+    "meaning": "v. 撒播；散开；散布；驱散；散布于……上；散射（电磁辐射或粒子）；（棒球）有效投（球）n. 零星散布的东西；离差；散射",
     "phrase": "scatter practice",
     "example": "Review the word \"scatter\" in context.",
     "level": "CET-4",
@@ -43358,7 +43358,7 @@ const words = [
   {
     "word": "scent",
     "phonetic": "/sent/",
-    "meaning": "n. 气味；嗅觉；痕迹；察觉能力vt. 闻到；发觉；使充满...的气味；循着遗臭追踪vi. 发出...的气味；有...的迹象；嗅着气味追赶n. (Scent)人名；(英)森特",
+    "meaning": "n. 气味；嗅觉；痕迹；察觉能力vt. 闻到；发觉；使充满…的气味；循着遗臭追踪vi. 发出…的气味；有…的迹象；嗅着气味追赶n. (Scent)人名；(英)森特",
     "phrase": "scent practice",
     "example": "Review the word \"scent\" in context.",
     "level": "CET-4",
@@ -43514,7 +43514,7 @@ const words = [
   {
     "word": "score",
     "phonetic": "/sk??r/",
-    "meaning": "n. 分数；二十；配乐；刻痕vt. 获得；评价；划线，刻划；把...记下vi. 得分；记分；刻痕n. (Score)人名；(英)斯科尔",
+    "meaning": "n. 分数；二十；配乐；刻痕vt. 获得；评价；划线，刻划；把…记下vi. 得分；记分；刻痕n. (Score)人名；(英)斯科尔",
     "phrase": "score practice",
     "example": "Review the word \"score\" in context.",
     "level": "CET-4",
@@ -43683,7 +43683,7 @@ const words = [
   {
     "word": "season",
     "phonetic": "/?si?zn/",
-    "meaning": "n. 时期；季节；赛季vt. 给...调味；使适应vi. 变得成熟；变干燥",
+    "meaning": "n. 时期；季节；赛季vt. 给…调味；使适应vi. 变得成熟；变干燥",
     "phrase": "season practice",
     "example": "Review the word \"season\" in context.",
     "level": "CET-4",
@@ -43696,7 +43696,7 @@ const words = [
   {
     "word": "seat",
     "phonetic": "/si?t/",
-    "meaning": "n. 座位；所在地；职位vt. 使...坐下；可容纳...的；使就职",
+    "meaning": "n. 座位；所在地；职位vt. 使…坐下；可容纳…的；使就职",
     "phrase": "seat practice",
     "example": "Review the word \"seat\" in context.",
     "level": "CET-4",
@@ -43774,7 +43774,7 @@ const words = [
   {
     "word": "section",
     "phonetic": "/?sek?n/",
-    "meaning": "n. 截面；部分；部门；地区；章节vi. 被切割成片；被分成部分vt. 把...分段；将...切片；对...进行划分",
+    "meaning": "n. 截面；部分；部门；地区；章节vi. 被切割成片；被分成部分vt. 把…分段；将…切片；对…进行划分",
     "phrase": "section practice",
     "example": "Review the word \"section\" in context.",
     "level": "CET-4",
@@ -43826,7 +43826,7 @@ const words = [
   {
     "word": "seed",
     "phonetic": "/si?d/",
-    "meaning": "n. 种子；根据；精液；萌芽；子孙；原由vt. 播种；结实；成熟；去...籽vi. 播种；（植物）结实n. (Seed)人名；(英)锡德",
+    "meaning": "n. 种子；根据；精液；萌芽；子孙；原由vt. 播种；结实；成熟；去…籽vi. 播种；（植物）结实n. (Seed)人名；(英)锡德",
     "phrase": "seed practice",
     "example": "Review the word \"seed\" in context.",
     "level": "CET-4",
@@ -44203,7 +44203,7 @@ const words = [
   {
     "word": "serve",
     "phonetic": "/s??rv/",
-    "meaning": "vt. 招待，供应；为...服务；对...有用；可作...用vi. 服役，服务；适合，足够；发球；招待，侍候n. 发球，轮到发球n. (Serve)人名；(法)塞尔夫",
+    "meaning": "vt. 招待，供应；为…服务；对…有用；可作…用vi. 服役，服务；适合，足够；发球；招待，侍候n. 发球，轮到发球n. (Serve)人名；(法)塞尔夫",
     "phrase": "serve practice",
     "example": "Review the word \"serve\" in context.",
     "level": "CET-4",
@@ -44242,7 +44242,7 @@ const words = [
   {
     "word": "set",
     "phonetic": "/set/",
-    "meaning": "vt. 放置，安置; 使处于某种状况; 设置; 摆放餐具;vi. 落山; 出发; 凝结;n. 一套，一副; 集合; 布景; 电视机;adj. 固定的; 位于...的; 顽固的; 安排好的;",
+    "meaning": "vt.  放置，安置; 使处于某种状况; 设置; 摆放餐具;vi.  落山; 出发; 凝结;n.  一套，一副; 集合; 布景; 电视机;adj.  固定的; 位于…的; 顽固的; 安排好的;",
     "phrase": "set practice",
     "example": "Review the word \"set\" in context.",
     "level": "CET-4",
@@ -44255,7 +44255,7 @@ const words = [
   {
     "word": "setting",
     "phonetic": "/?set??/",
-    "meaning": "n. 环境；安装；布置；[天] 沉落v. 放置；沉没；使...处于某位置（set的ing形式）",
+    "meaning": "n. 环境；安装；布置；[天] 沉落v. 放置；沉没；使…处于某位置（set的ing形式）",
     "phrase": "setting practice",
     "example": "Review the word \"setting\" in context.",
     "level": "CET-4",
@@ -44268,7 +44268,7 @@ const words = [
   {
     "word": "settle",
     "phonetic": "/?setl/",
-    "meaning": "vi. 解决；定居；沉淀；下陷vt. 解决；安排；使...定居n. 有背长椅n. (Settle)人名；(英)塞特尔",
+    "meaning": "vi. 解决；定居；沉淀；下陷vt. 解决；安排；使…定居n. 有背长椅n. (Settle)人名；(英)塞特尔",
     "phrase": "settle practice",
     "example": "Review the word \"settle\" in context.",
     "level": "CET-4",
@@ -44398,7 +44398,7 @@ const words = [
   {
     "word": "sex",
     "phonetic": "/seks/",
-    "meaning": "n. 性；性别；性行为；色情vt. 引起...的性欲；区别...的性别",
+    "meaning": "n. 性；性别；性行为；色情vt. 引起…的性欲；区别…的性别",
     "phrase": "sex practice",
     "example": "Review the word \"sex\" in context.",
     "level": "CET-4",
@@ -44814,7 +44814,7 @@ const words = [
   {
     "word": "shoe",
     "phonetic": "/?u?/",
-    "meaning": "n. 鞋；蹄铁；外胎vt. 给......穿上鞋；穿......鞋n. (Shoe)人名；(英)休",
+    "meaning": "n. 鞋；蹄铁；外胎vt. 给……穿上鞋；穿……鞋n. (Shoe)人名；(英)休",
     "phrase": "shoe practice",
     "example": "Review the word \"shoe\" in context.",
     "level": "CET-4",
@@ -44827,7 +44827,7 @@ const words = [
   {
     "word": "shoot",
     "phonetic": "/?u?t/",
-    "meaning": "vt. 射击，射中；拍摄；发芽；使爆炸；给...注射vi. 射击；发芽；拍电影n. 射击；摄影；狩猎；急流",
+    "meaning": "vt. 射击，射中；拍摄；发芽；使爆炸；给…注射vi. 射击；发芽；拍电影n. 射击；摄影；狩猎；急流",
     "phrase": "shoot practice",
     "example": "Review the word \"shoot\" in context.",
     "level": "CET-4",
@@ -45009,7 +45009,7 @@ const words = [
   {
     "word": "shower",
     "phonetic": "/??a??r/",
-    "meaning": "n. 淋浴；（倾泻般出现的）一阵，一大批；阵雨vt. 大量地给予；把......弄湿vi. 淋浴；下阵雨",
+    "meaning": "n. 淋浴；（倾泻般出现的）一阵，一大批；阵雨vt. 大量地给予；把……弄湿vi. 淋浴；下阵雨",
     "phrase": "shower practice",
     "example": "Review the word \"shower\" in context.",
     "level": "CET-4",
@@ -45388,7 +45388,7 @@ const words = [
   {
     "word": "since",
     "phonetic": "/s?ns/",
-    "meaning": "prep. 自......以后；（表示气愤）何曾conj. 自......以来；因为adv. 自......以后；此后；之前n. (Since) （法、美）新斯（人名）",
+    "meaning": "prep. 自……以后；（表示气愤）何曾conj. 自……以来；因为adv. 自……以后；此后；之前n. (Since) （法、美）新斯（人名）",
     "phrase": "since practice",
     "example": "Review the word \"since\" in context.",
     "level": "CET-4",
@@ -45518,7 +45518,7 @@ const words = [
   {
     "word": "site",
     "phonetic": "/sa?t/",
-    "meaning": "n. 地点；位置；场所vt. 设置；为...选址",
+    "meaning": "n. 地点；位置；场所vt. 设置；为…选址",
     "phrase": "site practice",
     "example": "Review the word \"site\" in context.",
     "level": "CET-4",
@@ -45713,7 +45713,7 @@ const words = [
   {
     "word": "skirt",
     "phonetic": "/sk??rt/",
-    "meaning": "n. 裙子vt. 绕过，回避；位于...边缘vi. 沿边走，绕开；环绕",
+    "meaning": "n. 裙子vt. 绕过，回避；位于…边缘vi. 沿边走，绕开；环绕",
     "phrase": "skirt practice",
     "example": "Review the word \"skirt\" in context.",
     "level": "CET-4",
@@ -45726,7 +45726,7 @@ const words = [
   {
     "word": "sky",
     "phonetic": "/ska?/",
-    "meaning": "n. 天空；顶点vt. 把...投向空中；把...挂得过高vi. 踢或击高空球；把桨叶翘得过高；飞涨n. (Sky)人名；(英)斯凯",
+    "meaning": "n. 天空；顶点vt. 把…投向空中；把…挂得过高vi. 踢或击高空球；把桨叶翘得过高；飞涨n. (Sky)人名；(英)斯凯",
     "phrase": "sky practice",
     "example": "Review the word \"sky\" in context.",
     "level": "CET-4",
@@ -45804,7 +45804,7 @@ const words = [
   {
     "word": "sleeve",
     "phonetic": "/sli?v/",
-    "meaning": "n. [机] 套筒，[机] 套管；袖子，[服装] 袖套vt. 给......装袖子；给......装套筒",
+    "meaning": "n. [机] 套筒，[机] 套管；袖子，[服装] 袖套vt. 给……装袖子；给……装套筒",
     "phrase": "sleeve practice",
     "example": "Review the word \"sleeve\" in context.",
     "level": "CET-4",
@@ -45830,7 +45830,7 @@ const words = [
   {
     "word": "slice",
     "phonetic": "/sla?s/",
-    "meaning": "n. 薄片；部分；菜刀，火铲vt. 切下；把...分成部分；将...切成薄片vi. 切开；割破",
+    "meaning": "n. 薄片；部分；菜刀，火铲vt. 切下；把…分成部分；将…切成薄片vi. 切开；割破",
     "phrase": "slice practice",
     "example": "Review the word \"slice\" in context.",
     "level": "CET-4",
@@ -46038,7 +46038,7 @@ const words = [
   {
     "word": "smell",
     "phonetic": "/smel/",
-    "meaning": "n. 气味，嗅觉；臭味v. 嗅，闻；有......气味；察觉到；发出......的气味n. (Smell) （美、俄、英、印、新）史默乐（人名）",
+    "meaning": "n. 气味，嗅觉；臭味v. 嗅，闻；有……气味；察觉到；发出……的气味n. (Smell) （美、俄、英、印、新）史默乐（人名）",
     "phrase": "smell practice",
     "example": "Review the word \"smell\" in context.",
     "level": "CET-4",
@@ -46089,7 +46089,7 @@ const words = [
   },
   {
     "word": "smooth",
-    "phonetic": "/smu?e/",
+    "phonetic": "/smu??/",
     "meaning": "adj. 顺利的；光滑的；平稳的vt. 使光滑；消除（障碍等）；使优雅；缓和n. 平滑部分；一块平地vi. 变平静；变平滑adv. 光滑地；平稳地；流畅地",
     "phrase": "smooth practice",
     "example": "Review the word \"smooth\" in context.",
@@ -46102,7 +46102,7 @@ const words = [
   },
   {
     "word": "smoothly",
-    "phonetic": "/?smu?eli/",
+    "phonetic": "/?smu??li/",
     "meaning": "adv. 平稳地，平滑地；顺利地，流畅地；平静地；均匀地",
     "phrase": "smoothly practice",
     "example": "Review the word \"smoothly\" in context.",
@@ -46181,7 +46181,7 @@ const words = [
   {
     "word": "soak",
     "phonetic": "/so?k/",
-    "meaning": "vt. 吸收，吸入；沉浸在（工作或学习中）；使......上下湿透vi. 浸泡；渗透n. 浸；湿透；大雨",
+    "meaning": "vt. 吸收，吸入；沉浸在（工作或学习中）；使……上下湿透vi. 浸泡；渗透n. 浸；湿透；大雨",
     "phrase": "soak practice",
     "example": "Review the word \"soak\" in context.",
     "level": "CET-4",
@@ -46194,7 +46194,7 @@ const words = [
   {
     "word": "soap",
     "phonetic": "/so?p/",
-    "meaning": "n. 肥皂vt. 将肥皂涂在......上；俚对......拍马屁vi. 用肥皂擦洗",
+    "meaning": "n. 肥皂vt. 将肥皂涂在……上；俚对……拍马屁vi. 用肥皂擦洗",
     "phrase": "soap practice",
     "example": "Review the word \"soap\" in context.",
     "level": "CET-4",
@@ -46298,7 +46298,7 @@ const words = [
   {
     "word": "sock",
     "phonetic": "/sɑ?k/",
-    "meaning": "n. 短袜；一击vt. 重击；给......穿袜adv. 正着地；不偏不倚地adj. 非常成功的n. (Sock)人名；(德)佐克",
+    "meaning": "n. 短袜；一击vt. 重击；给……穿袜adv. 正着地；不偏不倚地adj. 非常成功的n. (Sock)人名；(德)佐克",
     "phrase": "sock practice",
     "example": "Review the word \"sock\" in context.",
     "level": "CET-4",
@@ -46662,7 +46662,7 @@ const words = [
   {
     "word": "sorrow",
     "phonetic": "/?sɑ?ro?/",
-    "meaning": "n. 悲伤；懊悔；伤心事vi. 懊悔；遗憾；感到悲伤vt. 为...悲痛",
+    "meaning": "n. 悲伤；懊悔；伤心事vi. 懊悔；遗憾；感到悲伤vt. 为…悲痛",
     "phrase": "sorrow practice",
     "example": "Review the word \"sorrow\" in context.",
     "level": "CET-4",
@@ -46688,7 +46688,7 @@ const words = [
   {
     "word": "sort",
     "phonetic": "/s??rt/",
-    "meaning": "n. 种类；方式；品质；[计]（资料、数据的）分类，排序vi. 分类；协调；交往vt. 将...分类；将...排序；挑选出某物",
+    "meaning": "n. 种类；方式；品质；[计]（资料、数据的）分类，排序vi. 分类；协调；交往vt. 将…分类；将…排序；挑选出某物",
     "phrase": "sort practice",
     "example": "Review the word \"sort\" in context.",
     "level": "CET-4",
@@ -46791,7 +46791,7 @@ const words = [
   },
   {
     "word": "southern",
-    "phonetic": "/?s?e?rn/",
+    "phonetic": "/?s???rn/",
     "meaning": "adj. 南的；南方的n. 南方人n. (Southern)人名；(英)萨瑟恩",
     "phrase": "southern practice",
     "example": "Review the word \"southern\" in context.",
@@ -46883,7 +46883,7 @@ const words = [
   {
     "word": "spade",
     "phonetic": "/spe?d/",
-    "meaning": "n. 铁锹，铲子；（扑克牌中的） 黑桃v. 铲；把......弄实抹平n. （Spade）（英）斯佩德；（法）斯帕德（人名）",
+    "meaning": "n. 铁锹，铲子；（扑克牌中的） 黑桃v. 铲；把……弄实抹平n. （Spade）（英）斯佩德；（法）斯帕德（人名）",
     "phrase": "spade practice",
     "example": "Review the word \"spade\" in context.",
     "level": "CET-4",
@@ -47092,7 +47092,7 @@ const words = [
   {
     "word": "specify",
     "phonetic": "/?spes?fa?/",
-    "meaning": "vt. 指定；详细说明；列举；把...列入说明书",
+    "meaning": "vt. 指定；详细说明；列举；把…列入说明书",
     "phrase": "specify practice",
     "example": "Review the word \"specify\" in context.",
     "level": "CET-4",
@@ -47196,7 +47196,7 @@ const words = [
   {
     "word": "sphere",
     "phonetic": "/sf?r/",
-    "meaning": "n. 范围；球体vt. 包围；放入球内；使...成球形adj. 球体的",
+    "meaning": "n. 范围；球体vt. 包围；放入球内；使…成球形adj. 球体的",
     "phrase": "sphere practice",
     "example": "Review the word \"sphere\" in context.",
     "level": "CET-4",
@@ -47482,7 +47482,7 @@ const words = [
   {
     "word": "sprinkle",
     "phonetic": "/?spr??kl/",
-    "meaning": "v. 撒，洒；用......点缀，在......中穿插；下小雨；零星分布n. 撒，洒；少量，一点；稀疏小雨；（撒在糕饼上作装饰用的）彩糖，糖屑",
+    "meaning": "v. 撒，洒；用……点缀，在……中穿插；下小雨；零星分布n. 撒，洒；少量，一点；稀疏小雨；（撒在糕饼上作装饰用的）彩糖，糖屑",
     "phrase": "sprinkle practice",
     "example": "Review the word \"sprinkle\" in context.",
     "level": "CET-4",
@@ -47521,7 +47521,7 @@ const words = [
   {
     "word": "square",
     "phonetic": "/skwer/",
-    "meaning": "adj. 平方的；正方形的；直角的；正直的vt. 使成方形；与...一致vi. 一致；成方形n. 平方；广场；正方形adv. 成直角地",
+    "meaning": "adj. 平方的；正方形的；直角的；正直的vt. 使成方形；与…一致vi. 一致；成方形n. 平方；广场；正方形adv. 成直角地",
     "phrase": "square practice",
     "example": "Review the word \"square\" in context.",
     "level": "CET-4",
@@ -47651,7 +47651,7 @@ const words = [
   {
     "word": "stain",
     "phonetic": "/ste?n/",
-    "meaning": "vt. 玷污；败坏；给...着色vi. 污染；被玷污；被染污n. 污点；瑕疵；着色剂",
+    "meaning": "vt. 玷污；败坏；给…着色vi. 污染；被玷污；被染污n. 污点；瑕疵；着色剂",
     "phrase": "stain practice",
     "example": "Review the word \"stain\" in context.",
     "level": "CET-4",
@@ -47690,7 +47690,7 @@ const words = [
   {
     "word": "stake",
     "phonetic": "/ste?k/",
-    "meaning": "n. 桩，棍子；赌注；火刑；奖金vt. 资助，支持；系...于桩上；把...押下打赌vi. 打赌n. (Stake)人名；(瑞典)斯塔克",
+    "meaning": "n. 桩，棍子；赌注；火刑；奖金vt. 资助，支持；系…于桩上；把…押下打赌vi. 打赌n. (Stake)人名；(瑞典)斯塔克",
     "phrase": "stake practice",
     "example": "Review the word \"stake\" in context.",
     "level": "CET-4",
@@ -47716,7 +47716,7 @@ const words = [
   {
     "word": "stamp",
     "phonetic": "/st?mp/",
-    "meaning": "n. 邮票；印记；标志；跺脚vt. 铭记；标出；盖章于...；贴邮票于...；用脚踩踏vi. 跺脚；捣碎；毁掉n. (Stamp)人名；(德)施坦普；(英)斯坦普",
+    "meaning": "n. 邮票；印记；标志；跺脚vt. 铭记；标出；盖章于…；贴邮票于…；用脚踩踏vi. 跺脚；捣碎；毁掉n. (Stamp)人名；(德)施坦普；(英)斯坦普",
     "phrase": "stamp practice",
     "example": "Review the word \"stamp\" in context.",
     "level": "CET-4",
@@ -47768,7 +47768,7 @@ const words = [
   {
     "word": "star",
     "phonetic": "/stɑ?r/",
-    "meaning": "n. 星，恒星；明星；星形物vt. 用星号标于；由...主演，由...担任主角vi. 担任主角adj. 明星的，主角的；星形的n. (Star)人名；(瑞典)斯塔尔；(德)施塔尔",
+    "meaning": "n. 星，恒星；明星；星形物vt. 用星号标于；由…主演，由…担任主角vi. 担任主角adj. 明星的，主角的；星形的n. (Star)人名；(瑞典)斯塔尔；(德)施塔尔",
     "phrase": "star practice",
     "example": "Review the word \"star\" in context.",
     "level": "CET-4",
@@ -48028,7 +48028,7 @@ const words = [
   {
     "word": "steep",
     "phonetic": "/sti?p/",
-    "meaning": "adj. 陡峭的；不合理的；夸大的；急剧升降的vt. 泡；浸；使...充满vi. 泡；沉浸n. 峭壁；浸渍",
+    "meaning": "adj. 陡峭的；不合理的；夸大的；急剧升降的vt. 泡；浸；使…充满vi. 泡；沉浸n. 峭壁；浸渍",
     "phrase": "steep practice",
     "example": "Review the word \"steep\" in context.",
     "level": "CET-4",
@@ -48054,7 +48054,7 @@ const words = [
   {
     "word": "stem",
     "phonetic": "/stem/",
-    "meaning": "n. 干；茎；船首；血统vt. 阻止；除去...的茎；给...装柄vi. 阻止；起源于某事物；逆行abbr. 理工科的统称（science，technology，engineering，math）",
+    "meaning": "n. 干；茎；船首；血统vt. 阻止；除去…的茎；给…装柄vi. 阻止；起源于某事物；逆行abbr. 理工科的统称（science，technology，engineering，math）",
     "phrase": "stem practice",
     "example": "Review the word \"stem\" in context.",
     "level": "CET-4",
@@ -48197,7 +48197,7 @@ const words = [
   {
     "word": "sting",
     "phonetic": "/st??/",
-    "meaning": "n. 刺痛；讽刺，刺激；刺毛vt. 刺；驱使；使...苦恼；使...疼痛vi. 刺痛；被刺痛；感到剧痛n. (Sting)人名；(英)斯廷；(德)施廷",
+    "meaning": "n. 刺痛；讽刺，刺激；刺毛vt. 刺；驱使；使…苦恼；使…疼痛vi. 刺痛；被刺痛；感到剧痛n. (Sting)人名；(英)斯廷；(德)施廷",
     "phrase": "sting practice",
     "example": "Review the word \"sting\" in context.",
     "level": "CET-4",
@@ -48652,7 +48652,7 @@ const words = [
   {
     "word": "string",
     "phonetic": "/str??/",
-    "meaning": "n. 线，弦，细绳；一串，一行vt. 悬挂；系；扎；用线（或细绳等）串，把......连在一起",
+    "meaning": "n. 线，弦，细绳；一串，一行vt. 悬挂；系；扎；用线（或细绳等）串，把……连在一起",
     "phrase": "string practice",
     "example": "Review the word \"string\" in context.",
     "level": "CET-4",
@@ -48678,7 +48678,7 @@ const words = [
   {
     "word": "stripe",
     "phonetic": "/stra?p/",
-    "meaning": "n. 条纹，斑纹；种类vt. 加条纹于...",
+    "meaning": "n. 条纹，斑纹；种类vt. 加条纹于…",
     "phrase": "stripe practice",
     "example": "Review the word \"stripe\" in context.",
     "level": "CET-4",
@@ -48809,7 +48809,7 @@ const words = [
   {
     "word": "stumble",
     "phonetic": "/?st?mbl/",
-    "meaning": "vi. 踌躇，蹒跚；失足；犯错vt. 使...困惑；使...绊倒n. 绊倒；蹒跚而行",
+    "meaning": "vi. 踌躇，蹒跚；失足；犯错vt. 使…困惑；使…绊倒n. 绊倒；蹒跚而行",
     "phrase": "stumble practice",
     "example": "Review the word \"stumble\" in context.",
     "level": "CET-4",
@@ -48874,7 +48874,7 @@ const words = [
   {
     "word": "submerge",
     "phonetic": "/s?b?m??rd?/",
-    "meaning": "vt. 淹没；把...浸入；沉浸vi. 淹没；潜入水中；湮没",
+    "meaning": "vt. 淹没；把…浸入；沉浸vi. 淹没；潜入水中；湮没",
     "phrase": "submerge practice",
     "example": "Review the word \"submerge\" in context.",
     "level": "CET-4",
@@ -48992,7 +48992,7 @@ const words = [
   {
     "word": "succeed",
     "phonetic": "/s?k?si?d/",
-    "meaning": "vi. 成功；继承；继任；兴旺vt. 继承；接替；继......之后",
+    "meaning": "vi. 成功；继承；继任；兴旺vt. 继承；接替；继……之后",
     "phrase": "succeed practice",
     "example": "Review the word \"succeed\" in context.",
     "level": "CET-4",
@@ -49487,7 +49487,7 @@ const words = [
   {
     "word": "suppose",
     "phonetic": "/s??po?z/",
-    "meaning": "vt. 假设；认为；让（虚拟语气）；推想vi. 猜想；料想conj. 假使......结果会怎样",
+    "meaning": "vt. 假设；认为；让（虚拟语气）；推想vi. 猜想；料想conj. 假使……结果会怎样",
     "phrase": "suppose practice",
     "example": "Review the word \"suppose\" in context.",
     "level": "CET-4",
@@ -49578,7 +49578,7 @@ const words = [
   {
     "word": "surname",
     "phonetic": "/?s??rne?m/",
-    "meaning": "n. 姓，姓氏；绰号，别名vt. 给...起别名；给...姓氏",
+    "meaning": "n. 姓，姓氏；绰号，别名vt. 给…起别名；给…姓氏",
     "phrase": "surname practice",
     "example": "Review the word \"surname\" in context.",
     "level": "CET-4",
@@ -50062,7 +50062,7 @@ const words = [
   {
     "word": "tablet",
     "phonetic": "/?t?bl?t/",
-    "meaning": "n. 碑；药片；写字板；小块；平板电脑vt. 用碑牌纪念；将(备忘录等)写在板上；将...制成小片或小块",
+    "meaning": "n. 碑；药片；写字板；小块；平板电脑vt. 用碑牌纪念；将(备忘录等)写在板上；将…制成小片或小块",
     "phrase": "tablet practice",
     "example": "Review the word \"tablet\" in context.",
     "level": "CET-4",
@@ -50075,7 +50075,7 @@ const words = [
   {
     "word": "tag",
     "phonetic": "/t?ɡ/",
-    "meaning": "n. 标签；名称；结束语；附属物vt. 给......加上标签；尾随，紧随；连接；起浑名vi. 紧随n. （Tag） 塔（人名）",
+    "meaning": "n. 标签；名称；结束语；附属物vt. 给……加上标签；尾随，紧随；连接；起浑名vi. 紧随n. （Tag） 塔（人名）",
     "phrase": "tag practice",
     "example": "Review the word \"tag\" in context.",
     "level": "CET-4",
@@ -50205,7 +50205,7 @@ const words = [
   {
     "word": "tank",
     "phonetic": "/t??k/",
-    "meaning": "n. 坦克；水槽；池塘vt. 把...贮放在柜内；打败vi. 乘坦克行进n. (Tank)人名；(德、土、阿塞、土库、挪)汤克",
+    "meaning": "n. 坦克；水槽；池塘vt. 把…贮放在柜内；打败vi. 乘坦克行进n. (Tank)人名；(德、土、阿塞、土库、挪)汤克",
     "phrase": "tank practice",
     "example": "Review the word \"tank\" in context.",
     "level": "CET-4",
@@ -50231,7 +50231,7 @@ const words = [
   {
     "word": "tape",
     "phonetic": "/te?p/",
-    "meaning": "n. 胶带；磁带；带子；卷尺vt. 录音；用带子捆扎；用胶布把...封住vi. 用磁带录音n. (Tape)人名；(英)泰普",
+    "meaning": "n. 胶带；磁带；带子；卷尺vt. 录音；用带子捆扎；用胶布把…封住vi. 用磁带录音n. (Tape)人名；(英)泰普",
     "phrase": "tape practice",
     "example": "Review the word \"tape\" in context.",
     "level": "CET-4",
@@ -50270,7 +50270,7 @@ const words = [
   {
     "word": "taste",
     "phonetic": "/te?st/",
-    "meaning": "n. 味道；品味；审美vt. 尝；体验vi. 尝起来；有...的味道n. (Taste)人名；(法)塔斯特",
+    "meaning": "n. 味道；品味；审美vt. 尝；体验vi. 尝起来；有…的味道n. (Taste)人名；(法)塔斯特",
     "phrase": "taste practice",
     "example": "Review the word \"taste\" in context.",
     "level": "CET-4",
@@ -50283,7 +50283,7 @@ const words = [
   {
     "word": "tax",
     "phonetic": "/t?ks/",
-    "meaning": "n. 税金；重负v. 向......课税；使......负重担；缴纳车辆牌照税；批评；审定诉讼费n. (Tax) （美、荷、奥、印、俄、德）塔克斯（人名）",
+    "meaning": "n. 税金；重负v. 向……课税；使……负重担；缴纳车辆牌照税；批评；审定诉讼费n. (Tax) （美、荷、奥、印、俄、德）塔克斯（人名）",
     "phrase": "tax practice",
     "example": "Review the word \"tax\" in context.",
     "level": "CET-4",
@@ -50309,7 +50309,7 @@ const words = [
   {
     "word": "tea",
     "phonetic": "/ti?/",
-    "meaning": "n. 茶叶；茶树；茶点vt. 给...沏茶vi. 喝茶；进茶点n. (Tea)人名；(柬)迪",
+    "meaning": "n. 茶叶；茶树；茶点vt. 给…沏茶vi. 喝茶；进茶点n. (Tea)人名；(柬)迪",
     "phrase": "tea practice",
     "example": "Review the word \"tea\" in context.",
     "level": "CET-4",
@@ -50374,7 +50374,7 @@ const words = [
   {
     "word": "tear",
     "phonetic": "/?t??;?t??/",
-    "meaning": "v. 撕掉，扯下；撕破；拔掉；拉伤；（非正式）狂奔；饱经......摧残；流眼泪n. 眼泪；（撕破的）洞或裂缝， 撕扯n. (Tear) （美）蒂尔（人名）",
+    "meaning": "v. 撕掉，扯下；撕破；拔掉；拉伤；（非正式）狂奔；饱经……摧残；流眼泪n. 眼泪；（撕破的）洞或裂缝， 撕扯n. (Tear) （美）蒂尔（人名）",
     "phrase": "tear practice",
     "example": "Review the word \"tear\" in context.",
     "level": "CET-4",
@@ -50479,7 +50479,7 @@ const words = [
   {
     "word": "telegraph",
     "phonetic": "/?tel?ɡr?f/",
-    "meaning": "n. [通信] 电报机，电报vt. 电汇；流露出；打电报给...vi. 打电报",
+    "meaning": "n. [通信] 电报机，电报vt. 电汇；流露出；打电报给…vi. 打电报",
     "phrase": "telegraph practice",
     "example": "Review the word \"telegraph\" in context.",
     "level": "CET-4",
@@ -50492,7 +50492,7 @@ const words = [
   {
     "word": "telephone",
     "phonetic": "/?tel?fo?n/",
-    "meaning": "n. （美）电话；电话机；电话耳机vi. 打电话vt. 打电话给...",
+    "meaning": "n. （美）电话；电话机；电话耳机vi. 打电话vt. 打电话给…",
     "phrase": "telephone practice",
     "example": "Review the word \"telephone\" in context.",
     "level": "CET-4",
@@ -50597,7 +50597,7 @@ const words = [
   {
     "word": "tempt",
     "phonetic": "/tempt/",
-    "meaning": "vt. 诱惑；引起；冒...的风险；使感兴趣",
+    "meaning": "vt. 诱惑；引起；冒…的风险；使感兴趣",
     "phrase": "tempt practice",
     "example": "Review the word \"tempt\" in context.",
     "level": "CET-4",
@@ -50741,7 +50741,7 @@ const words = [
   {
     "word": "term",
     "phonetic": "/t??rm/",
-    "meaning": "n. 术语；学期；期限；条款；(代数式等的)项vt. 把...叫做n. (Term)人名；(泰)丁",
+    "meaning": "n. 术语；学期；期限；条款；(代数式等的)项vt. 把…叫做n. (Term)人名；(泰)丁",
     "phrase": "term practice",
     "example": "Review the word \"term\" in context.",
     "level": "CET-4",
@@ -50870,7 +50870,7 @@ const words = [
   },
   {
     "word": "than",
-    "phonetic": "/e?n,e?n/",
+    "phonetic": "/??n,??n/",
     "meaning": "conj.比 prep.与...相比较",
     "phrase": "than practice",
     "example": "Review the word \"than\" in context.",
@@ -50896,7 +50896,7 @@ const words = [
   },
   {
     "word": "that",
-    "phonetic": "/e?t/",
+    "phonetic": "/??t/",
     "meaning": "adj.那,那个 pron.那,那个 conj.引导从句",
     "phrase": "that practice",
     "example": "Review the word \"that\" in context.",
@@ -50909,7 +50909,7 @@ const words = [
   },
   {
     "word": "the",
-    "phonetic": "/e?; ei; ei?/",
+    "phonetic": "/??; ?i; ?i?/",
     "meaning": "art. 这；那adv. 更加（用于比较级，最高级前）",
     "phrase": "the practice",
     "example": "Review the word \"the\" in context.",
@@ -50935,7 +50935,7 @@ const words = [
   },
   {
     "word": "their",
-    "phonetic": "/eer/",
+    "phonetic": "/?er/",
     "meaning": "pron. 他们的，她们的；它们的n. (Their)人名；(英)蒂尔；(芬、瑞典)泰尔",
     "phrase": "their practice",
     "example": "Review the word \"their\" in context.",
@@ -50948,7 +50948,7 @@ const words = [
   },
   {
     "word": "theirs",
-    "phonetic": "/eerz/",
+    "phonetic": "/?erz/",
     "meaning": "pron. 他们的，她们的，它们的；他的，她的",
     "phrase": "theirs practice",
     "example": "Review the word \"theirs\" in context.",
@@ -50961,7 +50961,7 @@ const words = [
   },
   {
     "word": "them",
-    "phonetic": "/e?m; eem/",
+    "phonetic": "/??m; ?em/",
     "meaning": "pron. 他们；她们；它们n. （Them）（老）探（人名）",
     "phrase": "them practice",
     "example": "Review the word \"them\" in context.",
@@ -50974,7 +50974,7 @@ const words = [
   },
   {
     "word": "themselves",
-    "phonetic": "/e?m?selvz/",
+    "phonetic": "/??m?selvz/",
     "meaning": "pron. 他们自己；他们亲自",
     "phrase": "themselves practice",
     "example": "Review the word \"themselves\" in context.",
@@ -50987,7 +50987,7 @@ const words = [
   },
   {
     "word": "then",
-    "phonetic": "/een/",
+    "phonetic": "/?en/",
     "meaning": "adv. 当时；然后；那么；此外；而且；总之adj. 当时的n. 那时",
     "phrase": "then practice",
     "example": "Review the word \"then\" in context.",
@@ -51027,7 +51027,7 @@ const words = [
   },
   {
     "word": "there",
-    "phonetic": "/eer/",
+    "phonetic": "/?er/",
     "meaning": "adv. 在那里；在那边；在那点上int. 你瞧n. 那个地方",
     "phrase": "there practice",
     "example": "Review the word \"there\" in context.",
@@ -51040,7 +51040,7 @@ const words = [
   },
   {
     "word": "thereby",
-    "phonetic": "/?eer?ba?/",
+    "phonetic": "/??er?ba?/",
     "meaning": "adv. 从而，因此；在那附近；在那方面",
     "phrase": "thereby practice",
     "example": "Review the word \"thereby\" in context.",
@@ -51053,7 +51053,7 @@ const words = [
   },
   {
     "word": "therefore",
-    "phonetic": "/?eerf??r/",
+    "phonetic": "/??erf??r/",
     "meaning": "adv. 因此；所以",
     "phrase": "therefore practice",
     "example": "Review the word \"therefore\" in context.",
@@ -51079,7 +51079,7 @@ const words = [
   },
   {
     "word": "these",
-    "phonetic": "/ei?z/",
+    "phonetic": "/?i?z/",
     "meaning": "det. 这些（this 的复数）pron. 这些（this 的复数）adj. 这些的（this 的复数）",
     "phrase": "these practice",
     "example": "Review the word \"these\" in context.",
@@ -51092,7 +51092,7 @@ const words = [
   },
   {
     "word": "they",
-    "phonetic": "/ee?/",
+    "phonetic": "/?e?/",
     "meaning": "pron. 他们；它们；她们",
     "phrase": "they practice",
     "example": "Review the word \"they\" in context.",
@@ -51261,8 +51261,8 @@ const words = [
   },
   {
     "word": "this",
-    "phonetic": "/e?s/",
-    "meaning": "pron. 这，这个；这样；今，本；......的这个；有个adj. 这，这个（离说话人较近的）adv. 这样地，这么n. (This) （法、美、印、巴）蒂斯（人名）",
+    "phonetic": "/??s/",
+    "meaning": "pron. 这，这个；这样；今，本；……的这个；有个adj. 这，这个（离说话人较近的）adv. 这样地，这么n. (This) （法、美、印、巴）蒂斯（人名）",
     "phrase": "this practice",
     "example": "Review the word \"this\" in context.",
     "level": "CET-4",
@@ -51300,7 +51300,7 @@ const words = [
   },
   {
     "word": "those",
-    "phonetic": "/eo?z/",
+    "phonetic": "/?o?z/",
     "meaning": "det. 那些（that 的复数）pron. 那些（that 的复数）",
     "phrase": "those practice",
     "example": "Review the word \"those\" in context.",
@@ -51313,7 +51313,7 @@ const words = [
   },
   {
     "word": "though",
-    "phonetic": "/eo?/",
+    "phonetic": "/?o?/",
     "meaning": "conj. 虽然，尽管adv. 虽然；不过；然而",
     "phrase": "though practice",
     "example": "Review the word \"though\" in context.",
@@ -51418,7 +51418,7 @@ const words = [
   {
     "word": "thrill",
     "phonetic": "/θr?l/",
-    "meaning": "n. 激动；震颤；紧张vt. 使...颤动；使...紧张；使...感到兴奋或激动vi. 颤抖；感到兴奋；感到紧张",
+    "meaning": "n. 激动；震颤；紧张vt. 使…颤动；使…紧张；使…感到兴奋或激动vi. 颤抖；感到兴奋；感到紧张",
     "phrase": "thrill practice",
     "example": "Review the word \"thrill\" in context.",
     "level": "CET-4",
@@ -51573,7 +51573,7 @@ const words = [
   },
   {
     "word": "thus",
-    "phonetic": "/e?s/",
+    "phonetic": "/??s/",
     "meaning": "adv. 因此；从而；这样；如此",
     "phrase": "thus practice",
     "example": "Review the word \"thus\" in context.",
@@ -51600,7 +51600,7 @@ const words = [
   {
     "word": "ticket",
     "phonetic": "/?t?k?t/",
-    "meaning": "n. 票；入场券，标签；（美）候选人名单；证明书；交通罚款单vt. 加标签于；指派；对...开出交通违规罚单",
+    "meaning": "n. 票；入场券，标签；（美）候选人名单；证明书；交通罚款单vt. 加标签于；指派；对…开出交通违规罚单",
     "phrase": "ticket practice",
     "example": "Review the word \"ticket\" in context.",
     "level": "CET-4",
@@ -51704,7 +51704,7 @@ const words = [
   {
     "word": "time",
     "phonetic": "/ta?m/",
-    "meaning": "n. 时间；时代；次数；节拍；倍数vt. 计时；测定...的时间；安排...的速度adj. 定时的；定期的；分期的n. (Time)人名；(俄)季梅；(英)泰姆；(罗)蒂梅",
+    "meaning": "n. 时间；时代；次数；节拍；倍数vt. 计时；测定…的时间；安排…的速度adj. 定时的；定期的；分期的n. (Time)人名；(俄)季梅；(英)泰姆；(罗)蒂梅",
     "phrase": "time practice",
     "example": "Review the word \"time\" in context.",
     "level": "CET-4",
@@ -51743,7 +51743,7 @@ const words = [
   {
     "word": "tin",
     "phonetic": "/t?n/",
-    "meaning": "n. 锡；罐头，罐；马口铁adj. 锡制的vt. 涂锡于；给...包马口铁n. (Tin)人名；(缅、柬)丁；(印尼)婷；(越)信；(泰、土)廷",
+    "meaning": "n. 锡；罐头，罐；马口铁adj. 锡制的vt. 涂锡于；给…包马口铁n. (Tin)人名；(缅、柬)丁；(印尼)婷；(越)信；(泰、土)廷",
     "phrase": "tin practice",
     "example": "Review the word \"tin\" in context.",
     "level": "CET-4",
@@ -51795,7 +51795,7 @@ const words = [
   {
     "word": "tired",
     "phonetic": "/?ta??rd/",
-    "meaning": "adj. 疲倦的；厌倦的，厌烦的v. 疲倦；对...腻烦（tire的过去分词形式）",
+    "meaning": "adj. 疲倦的；厌倦的，厌烦的v. 疲倦；对…腻烦（tire的过去分词形式）",
     "phrase": "tired practice",
     "example": "Review the word \"tired\" in context.",
     "level": "CET-4",
@@ -51821,7 +51821,7 @@ const words = [
   {
     "word": "title",
     "phonetic": "/?ta?tl/",
-    "meaning": "n. 冠军；标题；头衔；权利；字幕vt. 加标题于；赋予头衔；把...称为adj. 冠军的；标题的；头衔的",
+    "meaning": "n. 冠军；标题；头衔；权利；字幕vt. 加标题于；赋予头衔；把…称为adj. 冠军的；标题的；头衔的",
     "phrase": "title practice",
     "example": "Review the word \"title\" in context.",
     "level": "CET-4",
@@ -51847,7 +51847,7 @@ const words = [
   {
     "word": "toast",
     "phonetic": "/to?st/",
-    "meaning": "n. 干杯；烤面包；接受敬酒的人；（在某领域）广受赞誉的人vt. 向...祝酒，为...干杯vi. 烤火，取暖；使暖和；烘烤（面包片等）",
+    "meaning": "n. 干杯；烤面包；接受敬酒的人；（在某领域）广受赞誉的人vt. 向…祝酒，为…干杯vi. 烤火，取暖；使暖和；烘烤（面包片等）",
     "phrase": "toast practice",
     "example": "Review the word \"toast\" in context.",
     "level": "CET-4",
@@ -51898,7 +51898,7 @@ const words = [
   },
   {
     "word": "together",
-    "phonetic": "/t??ɡee?r/",
+    "phonetic": "/t??ɡe??r/",
     "meaning": "adv. 一起；同时；相互；连续地；总共adj. 新潮的；情绪稳定的，做事有效率的",
     "phrase": "together practice",
     "example": "Review the word \"together\" in context.",
@@ -51912,7 +51912,7 @@ const words = [
   {
     "word": "toilet",
     "phonetic": "/?t??l?t/",
-    "meaning": "n. 厕所，盥洗室；梳妆，打扮vi. 梳妆，打扮vt. 给...梳妆打扮",
+    "meaning": "n. 厕所，盥洗室；梳妆，打扮vi. 梳妆，打扮vt. 给…梳妆打扮",
     "phrase": "toilet practice",
     "example": "Review the word \"toilet\" in context.",
     "level": "CET-4",
@@ -52055,7 +52055,7 @@ const words = [
   {
     "word": "tool",
     "phonetic": "/tu?l/",
-    "meaning": "n. 工具，用具；器械，机床；手段vi. 使用工具；用机床装备工厂vt. 用工具给......加工",
+    "meaning": "n. 工具，用具；器械，机床；手段vi. 使用工具；用机床装备工厂vt. 用工具给……加工",
     "phrase": "tool practice",
     "example": "Review the word \"tool\" in context.",
     "level": "CET-4",
@@ -52068,7 +52068,7 @@ const words = [
   {
     "word": "tooth",
     "phonetic": "/tu?θ/",
-    "meaning": "n. 牙齿vt. 给......装齿vi. 啮合n. (Tooth)人名；(英)图思",
+    "meaning": "n. 牙齿vt. 给……装齿vi. 啮合n. (Tooth)人名；(英)图思",
     "phrase": "tooth practice",
     "example": "Review the word \"tooth\" in context.",
     "level": "CET-4",
@@ -52211,7 +52211,7 @@ const words = [
   {
     "word": "tour",
     "phonetic": "/t?r/",
-    "meaning": "n. 旅游，旅行；巡回演出vt. 旅行，在......旅游；在......作巡回演出vi. 旅行，旅游；作巡回演出n. （Tour）（瑞典、英）托尔；图尔（人名）",
+    "meaning": "n. 旅游，旅行；巡回演出vt. 旅行，在……旅游；在……作巡回演出vi. 旅行，旅游；作巡回演出n. （Tour）（瑞典、英）托尔；图尔（人名）",
     "phrase": "tour practice",
     "example": "Review the word \"tour\" in context.",
     "level": "CET-4",
@@ -52250,7 +52250,7 @@ const words = [
   {
     "word": "towards",
     "phonetic": "/t??rdz/",
-    "meaning": "prep. 朝，向；趋向；接近（目的）；将近（某一时间）；对于；向......致敬；用于；有助于",
+    "meaning": "prep. 朝，向；趋向；接近（目的）；将近（某一时间）；对于；向……致敬；用于；有助于",
     "phrase": "towards practice",
     "example": "Review the word \"towards\" in context.",
     "level": "CET-4",
@@ -52354,7 +52354,7 @@ const words = [
   {
     "word": "trade",
     "phonetic": "/tre?d/",
-    "meaning": "n. 贸易，交易；行业；职业vi. 交易，买卖；以物易物vt. 用......进行交换",
+    "meaning": "n. 贸易，交易；行业；职业vi. 交易，买卖；以物易物vt. 用……进行交换",
     "phrase": "trade practice",
     "example": "Review the word \"trade\" in context.",
     "level": "CET-4",
@@ -52393,7 +52393,7 @@ const words = [
   {
     "word": "traffic",
     "phonetic": "/?tr?f?k/",
-    "meaning": "n. 交通；运输；贸易；[通信] 通信量vt. 用...作交换；在...通行vi. 交易，买卖",
+    "meaning": "n. 交通；运输；贸易；[通信] 通信量vt. 用…作交换；在…通行vi. 交易，买卖",
     "phrase": "traffic practice",
     "example": "Review the word \"traffic\" in context.",
     "level": "CET-4",
@@ -52510,7 +52510,7 @@ const words = [
   {
     "word": "transform",
     "phonetic": "/tr?ns?f??rm/",
-    "meaning": "vt. 改变，使...变形；转换vi. 变换，改变；转化",
+    "meaning": "vt. 改变，使…变形；转换vi. 变换，改变；转化",
     "phrase": "transform practice",
     "example": "Review the word \"transform\" in context.",
     "level": "CET-4",
@@ -52796,7 +52796,7 @@ const words = [
   {
     "word": "trend",
     "phonetic": "/trend/",
-    "meaning": "n. 趋势，倾向；走向vi. 趋向，伸向vt. 使...趋向n. (Trend)人名；(英)特伦德",
+    "meaning": "n. 趋势，倾向；走向vi. 趋向，伸向vt. 使…趋向n. (Trend)人名；(英)特伦德",
     "phrase": "trend practice",
     "example": "Review the word \"trend\" in context.",
     "level": "CET-4",
@@ -53030,7 +53030,7 @@ const words = [
   {
     "word": "trunk",
     "phonetic": "/tr??k/",
-    "meaning": "n. 树干；躯干；象鼻；汽车车尾的行李箱vt. 把...放入旅行箱内adj. 干线的；躯干的；箱子的n. (Trunk)人名；(德、匈、西)特伦克",
+    "meaning": "n. 树干；躯干；象鼻；汽车车尾的行李箱vt. 把…放入旅行箱内adj. 干线的；躯干的；箱子的n. (Trunk)人名；(德、匈、西)特伦克",
     "phrase": "trunk practice",
     "example": "Review the word \"trunk\" in context.",
     "level": "CET-4",
@@ -53082,7 +53082,7 @@ const words = [
   {
     "word": "tub",
     "phonetic": "/t?b/",
-    "meaning": "n. 浴盆；桶vt. 把...装入桶；为...洗盆浴vi. 洗盆浴；（衣服等）被放在桶里洗",
+    "meaning": "n. 浴盆；桶vt. 把…装入桶；为…洗盆浴vi. 洗盆浴；（衣服等）被放在桶里洗",
     "phrase": "tub practice",
     "example": "Review the word \"tub\" in context.",
     "level": "CET-4",
@@ -53095,7 +53095,7 @@ const words = [
   {
     "word": "tube",
     "phonetic": "/tu?b/",
-    "meaning": "n. 管；电子管；隧道；电视机vt. 使成管状；把...装管；用管输送vi. 乘地铁；不及格",
+    "meaning": "n. 管；电子管；隧道；电视机vt. 使成管状；把…装管；用管输送vi. 乘地铁；不及格",
     "phrase": "tube practice",
     "example": "Review the word \"tube\" in context.",
     "level": "CET-4",
@@ -53160,7 +53160,7 @@ const words = [
   {
     "word": "tune",
     "phonetic": "/tu?n/",
-    "meaning": "n. 曲调；和谐；心情vt. 调整；使一致；为...调音vi. [电子][通信] 调谐；协调n. (Tune)人名；(英)图恩",
+    "meaning": "n. 曲调；和谐；心情vt. 调整；使一致；为…调音vi. [电子][通信] 调谐；协调n. (Tune)人名；(英)图恩",
     "phrase": "tune practice",
     "example": "Review the word \"tune\" in context.",
     "level": "CET-4",
@@ -53173,7 +53173,7 @@ const words = [
   {
     "word": "tunnel",
     "phonetic": "/?t?nl/",
-    "meaning": "n. 隧道；坑道；洞穴通道vt. 挖；在...打开通道；在...挖掘隧道vi. 挖掘隧道；打开通道",
+    "meaning": "n. 隧道；坑道；洞穴通道vt. 挖；在…打开通道；在…挖掘隧道vi. 挖掘隧道；打开通道",
     "phrase": "tunnel practice",
     "example": "Review the word \"tunnel\" in context.",
     "level": "CET-4",
@@ -53459,7 +53459,7 @@ const words = [
   {
     "word": "tyre",
     "phonetic": "/?ta??r/",
-    "meaning": "n. 轮胎，轮箍v. 装轮胎于......n. (Tyre) （美、英、加）泰尔（人名）",
+    "meaning": "n. 轮胎，轮箍v. 装轮胎于……n. (Tyre)  （美、英、加）泰尔（人名）",
     "phrase": "tyre practice",
     "example": "Review the word \"tyre\" in context.",
     "level": "CET-4",
@@ -53669,7 +53669,7 @@ const words = [
   {
     "word": "underline",
     "phonetic": "/??nd?r?la?n/",
-    "meaning": "vt. 强调；在...下面划线；预告n. 下划线；下期节目预告",
+    "meaning": "vt. 强调；在…下面划线；预告n. 下划线；下期节目预告",
     "phrase": "underline practice",
     "example": "Review the word \"underline\" in context.",
     "level": "CET-4",
@@ -53903,7 +53903,7 @@ const words = [
   {
     "word": "unite",
     "phonetic": "/ju?na?t/",
-    "meaning": "vt. 使...混合；使...联合；使...团结vi. 团结；联合；混合",
+    "meaning": "vt. 使…混合；使…联合；使…团结vi. 团结；联合；混合",
     "phrase": "unite practice",
     "example": "Review the word \"unite\" in context.",
     "level": "CET-4",
@@ -54007,7 +54007,7 @@ const words = [
   {
     "word": "unless",
     "phonetic": "/?n?les/",
-    "meaning": "conj. 除非；若非prep. 除......之外",
+    "meaning": "conj. 除非；若非prep. 除……之外",
     "phrase": "unless practice",
     "example": "Review the word \"unless\" in context.",
     "level": "CET-4",
@@ -54020,7 +54020,7 @@ const words = [
   {
     "word": "unlike",
     "phonetic": "/??n?la?k/",
-    "meaning": "prep. 不像，和......不同；与......不同，与......相反；非......的特征，不是......的特点adj. 不同的，不相似的，不像的conj. 不同于",
+    "meaning": "prep. 不像，和……不同；与……不同，与……相反；非……的特征，不是……的特点adj. 不同的，不相似的，不像的conj. 不同于",
     "phrase": "unlike practice",
     "example": "Review the word \"unlike\" in context.",
     "level": "CET-4",
@@ -54046,7 +54046,7 @@ const words = [
   {
     "word": "unload",
     "phonetic": "/??n?lo?d/",
-    "meaning": "vt. 卸；摆脱...之负担；倾销vi. 卸货；退子弹",
+    "meaning": "vt. 卸；摆脱…之负担；倾销vi. 卸货；退子弹",
     "phrase": "unload practice",
     "example": "Review the word \"unload\" in context.",
     "level": "CET-4",
@@ -54137,7 +54137,7 @@ const words = [
   {
     "word": "until",
     "phonetic": "/?n?t?l/",
-    "meaning": "conj. 到......时，直到......为止prep. 到......时，直到......为止",
+    "meaning": "conj. 到……时，直到……为止prep. 到……时，直到……为止",
     "phrase": "until practice",
     "example": "Review the word \"until\" in context.",
     "level": "CET-4",
@@ -54202,7 +54202,7 @@ const words = [
   {
     "word": "upon",
     "phonetic": "/??pɑ?n/",
-    "meaning": "prep. 在......之上；即将来临adv. 在上面地；此后",
+    "meaning": "prep. 在……之上；即将来临adv. 在上面地；此后",
     "phrase": "upon practice",
     "example": "Review the word \"upon\" in context.",
     "level": "CET-4",
@@ -54815,7 +54815,7 @@ const words = [
   {
     "word": "venture",
     "phonetic": "/?vent??r/",
-    "meaning": "n. 冒险旅行；（有风险的）企业v. 敢于冒险；小心地说（或做）；冒着失去......的风险n. (Venture) （法）旺蒂尔（人名）",
+    "meaning": "n. 冒险旅行；（有风险的）企业v. 敢于冒险；小心地说（或做）；冒着失去……的风险n. (Venture) （法）旺蒂尔（人名）",
     "phrase": "venture practice",
     "example": "Review the word \"venture\" in context.",
     "level": "CET-4",
@@ -55376,7 +55376,7 @@ const words = [
   {
     "word": "volume",
     "phonetic": "/?vɑ?lju?m,?vɑ?lj?m/",
-    "meaning": "n. 量；体积；卷；音量；大量；册adj. 大量的vi. 成团卷起vt. 把...收集成卷",
+    "meaning": "n. 量；体积；卷；音量；大量；册adj. 大量的vi. 成团卷起vt. 把…收集成卷",
     "phrase": "volume practice",
     "example": "Review the word \"volume\" in context.",
     "level": "CET-4",
@@ -55493,7 +55493,7 @@ const words = [
   {
     "word": "wake",
     "phonetic": "/we?k/",
-    "meaning": "vt. 唤醒；唤起；为......守灵vi. 醒来；唤醒；警觉n. 守夜；航迹n. （Wake）（英）韦克（人名）",
+    "meaning": "vt. 唤醒；唤起；为……守灵vi. 醒来；唤醒；警觉n. 守夜；航迹n. （Wake）（英）韦克（人名）",
     "phrase": "wake practice",
     "example": "Review the word \"wake\" in context.",
     "level": "CET-4",
@@ -55597,7 +55597,7 @@ const words = [
   {
     "word": "warm",
     "phonetic": "/w??rm/",
-    "meaning": "adj. 温暖的；热情的vi. 同情；激动；变温暖vt. 使...兴奋；使...温暖；使...感兴趣n. 取暖；加热n. (Warm)人名；(英)沃姆；(德)瓦姆",
+    "meaning": "adj. 温暖的；热情的vi. 同情；激动；变温暖vt. 使…兴奋；使…温暖；使…感兴趣n. 取暖；加热n. (Warm)人名；(英)沃姆；(德)瓦姆",
     "phrase": "warm practice",
     "example": "Review the word \"warm\" in context.",
     "level": "CET-4",
@@ -55675,7 +55675,7 @@ const words = [
   {
     "word": "water",
     "phonetic": "/?w??t?r/",
-    "meaning": "n. 水；海水；雨水；海域，大片的水vt. 使湿；供以水；给...浇水vi. 加水；流泪；流口水n. (Water)人名；(英)沃特",
+    "meaning": "n. 水；海水；雨水；海域，大片的水vt. 使湿；供以水；给…浇水vi. 加水；流泪；流口水n. (Water)人名；(英)沃特",
     "phrase": "water practice",
     "example": "Review the word \"water\" in context.",
     "level": "CET-4",
@@ -55740,7 +55740,7 @@ const words = [
   {
     "word": "wax",
     "phonetic": "/w?ks/",
-    "meaning": "n. 蜡；蜡状物vt. 给...上蜡vi. 月亮渐满；增大adj. 蜡制的；似蜡的n. (Wax)人名；(德、罗、匈、英)瓦克斯",
+    "meaning": "n. 蜡；蜡状物vt. 给…上蜡vi. 月亮渐满；增大adj. 蜡制的；似蜡的n. (Wax)人名；(德、罗、匈、英)瓦克斯",
     "phrase": "wax practice",
     "example": "Review the word \"wax\" in context.",
     "level": "CET-4",
@@ -55882,7 +55882,7 @@ const words = [
   },
   {
     "word": "weather",
-    "phonetic": "/?wee?r/",
+    "phonetic": "/?we??r/",
     "meaning": "n. 天气；气象；气候；处境vt. 经受住；使风化；侵蚀；使受风吹雨打vi. 风化；受侵蚀；经受风雨adj. 露天的；迎风的n. (Weather)人名；(英)韦瑟",
     "phrase": "weather practice",
     "example": "Review the word \"weather\" in context.",
@@ -55909,7 +55909,7 @@ const words = [
   {
     "word": "wedding",
     "phonetic": "/?wed??/",
-    "meaning": "n. 婚礼，婚宴；结婚；结合v. 与...结婚（wed的ing形式）n. (Wedding)人名；(德)韦丁",
+    "meaning": "n. 婚礼，婚宴；结婚；结合v. 与…结婚（wed的ing形式）n. (Wedding)人名；(德)韦丁",
     "phrase": "wedding practice",
     "example": "Review the word \"wedding\" in context.",
     "level": "CET-4",
@@ -56013,7 +56013,7 @@ const words = [
   {
     "word": "weigh",
     "phonetic": "/we?/",
-    "meaning": "vt. 权衡；考虑；称...重量vi. 重量为...；具有重要性；成为...的重荷；起锚n. 权衡；称重量",
+    "meaning": "vt. 权衡；考虑；称…重量vi. 重量为…；具有重要性；成为…的重荷；起锚n. 权衡；称重量",
     "phrase": "weigh practice",
     "example": "Review the word \"weigh\" in context.",
     "level": "CET-4",
@@ -56183,7 +56183,7 @@ const words = [
   {
     "word": "wheel",
     "phonetic": "/wi?l/",
-    "meaning": "n. 车轮；方向盘；转动vt. 转动；使变换方向；给...装轮子vi. 旋转；突然转变方向；盘旋飞行",
+    "meaning": "n. 车轮；方向盘；转动vt. 转动；使变换方向；给…装轮子vi. 旋转；突然转变方向；盘旋飞行",
     "phrase": "wheel practice",
     "example": "Review the word \"wheel\" in context.",
     "level": "CET-4",
@@ -56222,7 +56222,7 @@ const words = [
   {
     "word": "where",
     "phonetic": "/wer/",
-    "meaning": "adv. 在哪里pron. 哪里conj. 在...的地方n. 地点",
+    "meaning": "adv. 在哪里pron. 哪里conj. 在…的地方n. 地点",
     "phrase": "where practice",
     "example": "Review the word \"where\" in context.",
     "level": "CET-4",
@@ -56247,7 +56247,7 @@ const words = [
   },
   {
     "word": "whether",
-    "phonetic": "/?wee?r/",
+    "phonetic": "/?we??r/",
     "meaning": "conj. 是否；不论pron. 两个中的哪一个",
     "phrase": "whether practice",
     "example": "Review the word \"whether\" in context.",
@@ -56300,7 +56300,7 @@ const words = [
   {
     "word": "whilst",
     "phonetic": "/wa?lst/",
-    "meaning": "conj. 当......的时候；与......同时；然而；虽然，尽管；直到......为止（等于 while）adv. 在......时候（等于 while）",
+    "meaning": "conj. 当……的时候；与……同时；然而；虽然，尽管；直到……为止（等于 while）adv. 在……时候（等于 while）",
     "phrase": "whilst practice",
     "example": "Review the word \"whilst\" in context.",
     "level": "CET-4",
@@ -56326,7 +56326,7 @@ const words = [
   {
     "word": "whirl",
     "phonetic": "/w??rl/",
-    "meaning": "v.(使)旋转,急动,急走n.旋转,-连串快速的活动",
+    "meaning": "v.(使)旋转,急动,急走n.旋转,—连串快速的活动",
     "phrase": "whirl practice",
     "example": "Review the word \"whirl\" in context.",
     "level": "CET-4",
@@ -56378,7 +56378,7 @@ const words = [
   {
     "word": "white",
     "phonetic": "/wa?t/",
-    "meaning": "adj. 白色的；白种的；纯洁的n. 白色；洁白；白种人vt. 古使变白，把......涂白n. （White）怀特（人名）",
+    "meaning": "adj. 白色的；白种的；纯洁的n. 白色；洁白；白种人vt. 古使变白，把……涂白n. （White）怀特（人名）",
     "phrase": "white practice",
     "example": "Review the word \"white\" in context.",
     "level": "CET-4",
@@ -56391,7 +56391,7 @@ const words = [
   {
     "word": "whitewash",
     "phonetic": "/?wa?twɑ??/",
-    "meaning": "n. 粉饰；白色涂料；石灰水vt. 掩饰；把...刷白",
+    "meaning": "n. 粉饰；白色涂料；石灰水vt. 掩饰；把…刷白",
     "phrase": "whitewash practice",
     "example": "Review the word \"whitewash\" in context.",
     "level": "CET-4",
@@ -56482,7 +56482,7 @@ const words = [
   {
     "word": "why",
     "phonetic": "/wa?/",
-    "meaning": "adv. 为什么；（反问，表示不必）何必； ......的原因int. 哎呀，呦；呃n. 原因，理由",
+    "meaning": "adv. 为什么；（反问，表示不必）何必； ……的原因int. 哎呀，呦；呃n. 原因，理由",
     "phrase": "why practice",
     "example": "Review the word \"why\" in context.",
     "level": "CET-4",
@@ -56638,7 +56638,7 @@ const words = [
   {
     "word": "win",
     "phonetic": "/w?n/",
-    "meaning": "vt. 赢得；在...中获胜vi. 赢；获胜；成功n. 赢；胜利n. (Win)人名；(德、荷、缅)温；(英)温(女子教名Winifred的昵称)",
+    "meaning": "vt. 赢得；在…中获胜vi. 赢；获胜；成功n. 赢；胜利n. (Win)人名；(德、荷、缅)温；(英)温(女子教名Winifred的昵称)",
     "phrase": "win practice",
     "example": "Review the word \"win\" in context.",
     "level": "CET-4",
@@ -56677,7 +56677,7 @@ const words = [
   {
     "word": "wine",
     "phonetic": "/wa?n/",
-    "meaning": "n. 酒，葡萄酒；紫红色vi. 喝酒vt. 请...喝酒n. (Wine)人名；(英)瓦恩",
+    "meaning": "n. 酒，葡萄酒；紫红色vi. 喝酒vt. 请…喝酒n. (Wine)人名；(英)瓦恩",
     "phrase": "wine practice",
     "example": "Review the word \"wine\" in context.",
     "level": "CET-4",
@@ -56690,7 +56690,7 @@ const words = [
   {
     "word": "wing",
     "phonetic": "/w??/",
-    "meaning": "n. 翼；翅膀；飞翔；派别；侧厅，耳房，厢房vt. 使飞；飞过；空运；增加...速度；装以翼vi. 飞行n. (Wing)人名；(英、印尼)温",
+    "meaning": "n. 翼；翅膀；飞翔；派别；侧厅，耳房，厢房vt. 使飞；飞过；空运；增加…速度；装以翼vi. 飞行n. (Wing)人名；(英、印尼)温",
     "phrase": "wing practice",
     "example": "Review the word \"wing\" in context.",
     "level": "CET-4",
@@ -56742,7 +56742,7 @@ const words = [
   {
     "word": "wire",
     "phonetic": "/?wa??r/",
-    "meaning": "n. 电线；金属丝；电报vt. 拍电报；给...装电线vi. 打电报n. (Wire)人名；(英)怀尔",
+    "meaning": "n. 电线；金属丝；电报vt. 拍电报；给…装电线vi. 打电报n. (Wire)人名；(英)怀尔",
     "phrase": "wire practice",
     "example": "Review the word \"wire\" in context.",
     "level": "CET-4",
@@ -56755,7 +56755,7 @@ const words = [
   {
     "word": "wireless",
     "phonetic": "/?wa??rl?s/",
-    "meaning": "adj. 无线的；无线电的n. 无线电vt. 用无线电报与...联系；用无线电报发送vi. 打无线电报；打无线电话",
+    "meaning": "adj. 无线的；无线电的n. 无线电vt. 用无线电报与…联系；用无线电报发送vi. 打无线电报；打无线电话",
     "phrase": "wireless practice",
     "example": "Review the word \"wireless\" in context.",
     "level": "CET-4",
@@ -56819,7 +56819,7 @@ const words = [
   },
   {
     "word": "with",
-    "phonetic": "/w?e,w?θ/",
+    "phonetic": "/w??,w?θ/",
     "meaning": "prep.有,以,用,同...,由于,和...一致,赞成,关于,就",
     "phrase": "with practice",
     "example": "Review the word \"with\" in context.",
@@ -56832,7 +56832,7 @@ const words = [
   },
   {
     "word": "withdraw",
-    "phonetic": "/w?e?dr??/",
+    "phonetic": "/w???dr??/",
     "meaning": "vt. 撤退；收回；撤消；（从银行）取钱，提款；退股vi. 撤退；离开",
     "phrase": "withdraw practice",
     "example": "Review the word \"withdraw\" in context.",
@@ -56845,8 +56845,8 @@ const words = [
   },
   {
     "word": "within",
-    "phonetic": "/w??e?n/",
-    "meaning": "prep. 在......之内；在......里面adv. 在内部；在里面n. 里面；内部",
+    "phonetic": "/w????n/",
+    "meaning": "prep. 在……之内；在……里面adv. 在内部；在里面n. 里面；内部",
     "phrase": "within practice",
     "example": "Review the word \"within\" in context.",
     "level": "CET-4",
@@ -56858,8 +56858,8 @@ const words = [
   },
   {
     "word": "without",
-    "phonetic": "/w??ea?t/",
-    "meaning": "prep. 没有；不和......在一起；不带；在......外部adv. 没有，缺乏；在外面conj. 不那样的话；除非n. 外部，外面",
+    "phonetic": "/w???a?t/",
+    "meaning": "prep. 没有；不和……在一起；不带；在……外部adv. 没有，缺乏；在外面conj. 不那样的话；除非n. 外部，外面",
     "phrase": "without practice",
     "example": "Review the word \"without\" in context.",
     "level": "CET-4",
@@ -56885,7 +56885,7 @@ const words = [
   {
     "word": "witness",
     "phonetic": "/?w?tn?s/",
-    "meaning": "n. 证人；目击者；证据vt. 目击；证明；为...作证vi. 作证人n. (Witness)人名；(津)威特尼斯",
+    "meaning": "n. 证人；目击者；证据vt. 目击；证明；为…作证vi. 作证人n. (Witness)人名；(津)威特尼斯",
     "phrase": "witness practice",
     "example": "Review the word \"witness\" in context.",
     "level": "CET-4",
@@ -56950,7 +56950,7 @@ const words = [
   {
     "word": "wood",
     "phonetic": "/w?d/",
-    "meaning": "n. 木材；木制品；树林vi. 收集木材vt. 植林于；给...添加木柴n. (Wood)人名；(英、法、西、葡、阿拉伯)伍德",
+    "meaning": "n. 木材；木制品；树林vi. 收集木材vt. 植林于；给…添加木柴n. (Wood)人名；(英、法、西、葡、阿拉伯)伍德",
     "phrase": "wood practice",
     "example": "Review the word \"wood\" in context.",
     "level": "CET-4",
@@ -57145,7 +57145,7 @@ const words = [
   {
     "word": "worth",
     "phonetic": "/w??rθ/",
-    "meaning": "adj. 值...的n. 价值；财产n. (Worth)人名；(英)沃思；(德)沃特",
+    "meaning": "adj. 值…的n. 价值；财产n. (Worth)人名；(英)沃思；(德)沃特",
     "phrase": "worth practice",
     "example": "Review the word \"worth\" in context.",
     "level": "CET-4",
@@ -57183,8 +57183,8 @@ const words = [
   },
   {
     "word": "worthy",
-    "phonetic": "/?w??rei/",
-    "meaning": "adj. 值得的；有价值的；配得上的，相称的；可尊敬的；应...的n. 杰出人物；知名人士n. (Worthy)人名；(英)沃西",
+    "phonetic": "/?w??r?i/",
+    "meaning": "adj. 值得的；有价值的；配得上的，相称的；可尊敬的；应…的n. 杰出人物；知名人士n. (Worthy)人名；(英)沃西",
     "phrase": "worthy practice",
     "example": "Review the word \"worthy\" in context.",
     "level": "CET-4",
@@ -57327,7 +57327,7 @@ const words = [
   {
     "word": "yard",
     "phonetic": "/jɑ?rd/",
-    "meaning": "n. 院子；码（英制中丈量长度单位，1码=3英尺）；庭院；帆桁vt. 把...关进或围在畜栏里n. (Yard)人名；(英)亚德",
+    "meaning": "n. 院子；码（英制中丈量长度单位，1码=3英尺）；庭院；帆桁vt. 把…关进或围在畜栏里n. (Yard)人名；(英)亚德",
     "phrase": "yard practice",
     "example": "Review the word \"yard\" in context.",
     "level": "CET-4",
@@ -57620,7 +57620,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100003,
+    "order": 104424,
     "id": 4425
   },
   {
@@ -57633,7 +57633,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100006,
+    "order": 104425,
     "id": 4426
   },
   {
@@ -57646,7 +57646,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100011,
+    "order": 104426,
     "id": 4427
   },
   {
@@ -57659,7 +57659,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100012,
+    "order": 104427,
     "id": 4428
   },
   {
@@ -57672,7 +57672,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100013,
+    "order": 104428,
     "id": 4429
   },
   {
@@ -57685,7 +57685,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100017,
+    "order": 104429,
     "id": 4430
   },
   {
@@ -57698,7 +57698,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100018,
+    "order": 104430,
     "id": 4431
   },
   {
@@ -57711,7 +57711,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100024,
+    "order": 104431,
     "id": 4432
   },
   {
@@ -57724,7 +57724,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100025,
+    "order": 104432,
     "id": 4433
   },
   {
@@ -57737,7 +57737,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100032,
+    "order": 104433,
     "id": 4434
   },
   {
@@ -57750,7 +57750,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100046,
+    "order": 104434,
     "id": 4435
   },
   {
@@ -57763,7 +57763,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100047,
+    "order": 104435,
     "id": 4436
   },
   {
@@ -57776,7 +57776,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100054,
+    "order": 104436,
     "id": 4437
   },
   {
@@ -57789,7 +57789,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100055,
+    "order": 104437,
     "id": 4438
   },
   {
@@ -57802,7 +57802,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100059,
+    "order": 104438,
     "id": 4439
   },
   {
@@ -57815,7 +57815,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100065,
+    "order": 104439,
     "id": 4440
   },
   {
@@ -57828,7 +57828,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100066,
+    "order": 104440,
     "id": 4441
   },
   {
@@ -57841,7 +57841,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100070,
+    "order": 104441,
     "id": 4442
   },
   {
@@ -57854,7 +57854,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100071,
+    "order": 104442,
     "id": 4443
   },
   {
@@ -57867,7 +57867,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100079,
+    "order": 104443,
     "id": 4444
   },
   {
@@ -57880,7 +57880,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100080,
+    "order": 104444,
     "id": 4445
   },
   {
@@ -57893,7 +57893,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100081,
+    "order": 104445,
     "id": 4446
   },
   {
@@ -57906,7 +57906,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100087,
+    "order": 104446,
     "id": 4447
   },
   {
@@ -57919,7 +57919,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100115,
+    "order": 104447,
     "id": 4448
   },
   {
@@ -57932,7 +57932,7 @@ const words = [
     "tags": [
       "English II"
     ],
-    "order": 100121,
+    "order": 104448,
     "id": 4449
   }
 ]
