@@ -1,4 +1,7 @@
 .page {
+  box-sizing: border-box;
+  width: 100vw;
+  overflow-x: hidden;
   min-height: 100vh;
   padding: 28rpx 26rpx 44rpx;
   background: #f3f7f1;
@@ -6,6 +9,9 @@
 }
 
 .study-window {
+  box-sizing: border-box;
+  width: 100%;
+  overflow: hidden;
   padding: 32rpx;
   border-radius: 28rpx;
   background: linear-gradient(135deg, #12332b 0%, #255f4a 62%, #b98b35 140%);
@@ -118,6 +124,9 @@
 .word-card,
 .empty-card,
 .actions-panel {
+  box-sizing: border-box;
+  width: 100%;
+  overflow: hidden;
   border: 1rpx solid #dde8df;
   border-radius: 24rpx;
   background: #ffffff;
@@ -150,15 +159,17 @@
 .utility-actions {
   display: grid;
   gap: 14rpx;
+  width: 100%;
+  min-width: 0;
 }
 
 .book-tabs,
 .utility-actions {
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .mode-tabs {
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .book-tabs {
@@ -171,7 +182,7 @@
 
 .order-tabs,
 .actions {
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .book-tab,
@@ -186,11 +197,23 @@
   justify-content: center;
   line-height: 1;
   text-align: center;
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+button::after {
+  border: 0;
 }
 
 .book-tab,
 .tab,
 .order-tab {
+  width: 100%;
+  min-width: 0;
+  padding: 0 10rpx;
   height: 72rpx;
   border: 1rpx solid #dfe9e2;
   border-radius: 16rpx;
@@ -198,6 +221,7 @@
   color: #52655f;
   font-size: 25rpx;
   font-weight: 800;
+  white-space: nowrap;
 }
 
 .book-tab.active,
@@ -267,7 +291,9 @@
 }
 
 .meaning-toggle {
+  box-sizing: border-box;
   width: 240rpx;
+  max-width: 100%;
   height: 76rpx;
   margin: 20rpx auto 0;
   border-radius: 999rpx;
@@ -333,6 +359,9 @@
 }
 
 .actions button {
+  width: 100%;
+  min-width: 0;
+  padding: 0 16rpx;
   height: 94rpx;
   border-radius: 18rpx;
   font-size: 30rpx;
@@ -356,6 +385,9 @@
 }
 
 .utility-actions button {
+  width: 100%;
+  min-width: 0;
+  padding: 0 10rpx;
   height: 72rpx;
   border-radius: 16rpx;
   background: #f1f5f2;
