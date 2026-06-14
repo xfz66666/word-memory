@@ -1,11 +1,12 @@
 # 单词背诵微信小程序
 
-这是一个本地可运行的单词背诵小程序 MVP，适合四级和英语二基础阶段使用。
+这是一个本地可运行的单词背诵小程序，当前词库聚焦四级和英语二。
 
 ## 已实现功能
 
+- 四级 / 英语二 / 全部词库切换
 - 单词卡片：英文、音标、释义、短语、例句
-- 显示/隐藏释义
+- 显示 / 隐藏释义
 - `认识` / `不认识` 标记
 - 错词复习列表
 - 收藏列表
@@ -18,7 +19,7 @@
 
 1. 打开微信开发者工具。
 2. 选择“导入项目”。
-3. 项目目录选择本文件夹：`word-memory-miniprogram`。
+3. 项目目录选择：`C:\Users\Xfz\Desktop\工作\word-memory-miniprogram`。
 4. AppID 可以选择测试号或使用 `touristappid`。
 5. 编译运行。
 
@@ -30,27 +31,17 @@
 pages/index/words.js
 ```
 
-每个单词结构如下：
+词库分为：
 
-```js
-{
-  id: 1,
-  word: "abandon",
-  phonetic: "/e'baendon/",
-  meaning: "v. 放弃；抛弃",
-  phrase: "abandon a plan",
-  example: "Do not abandon your study plan too early.",
-  level: "CET-4"
-}
-```
+- `CET-4`：四级基础词
+- `English II`：英语二高频词
 
-后续可以把四级核心词、英语二核心词、农学相关词汇继续追加到这个数组中。
+后续继续扩词时，只需要在 `cet4Words` 或 `englishTwoWords` 数组中追加单词即可。
 
 ## 建议扩展
 
-- 按四级、英语二、农学词汇分组
 - 增加每日打卡日历
 - 增加拼写测试
 - 增加选择题模式
 - 增加艾宾浩斯复习间隔
-- 从云数据库同步词库
+- 增加批量导入词库功能

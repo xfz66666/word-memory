@@ -34,6 +34,12 @@
     </view>
   </view>
 
+  <view class="book-tabs">
+    <button class="book-tab {{book === 'all' ? 'active' : ''}}" data-book="all" bindtap="switchBook">全部词库</button>
+    <button class="book-tab {{book === 'CET-4' ? 'active' : ''}}" data-book="CET-4" bindtap="switchBook">四级</button>
+    <button class="book-tab {{book === 'English II' ? 'active' : ''}}" data-book="English II" bindtap="switchBook">英二</button>
+  </view>
+
   <view class="mode-tabs">
     <button class="tab {{mode === 'all' ? 'active' : ''}}" data-mode="all" bindtap="switchMode">全部</button>
     <button class="tab {{mode === 'review' ? 'active' : ''}}" data-mode="review" bindtap="switchMode">错词</button>
@@ -64,7 +70,7 @@
 
   <view wx:else class="empty-card">
     <view class="empty-title">当前列表已完成</view>
-    <view class="empty-copy">切换到全部单词，或重置学习进度后继续。</view>
+    <view class="empty-copy">切换词库或列表后继续学习。</view>
   </view>
 
   <view class="actions">

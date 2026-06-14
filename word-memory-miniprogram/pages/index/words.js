@@ -1,220 +1,97 @@
-const words = [
-  {
-    id: 1,
-    word: "abandon",
-    phonetic: "/e'baendon/",
-    meaning: "v. 放弃；抛弃",
-    phrase: "abandon a plan",
-    example: "Do not abandon your study plan too early.",
-    level: "CET-4"
-  },
-  {
-    id: 2,
-    word: "absorb",
-    phonetic: "/eb'sorb/",
-    meaning: "v. 吸收；理解；使专注",
-    phrase: "absorb knowledge",
-    example: "Plants absorb water and nutrients from soil.",
-    level: "CET-4"
-  },
-  {
-    id: 3,
-    word: "accurate",
-    phonetic: "/'aekjeret/",
-    meaning: "adj. 准确的；精确的",
-    phrase: "accurate data",
-    example: "Accurate notes make review much easier.",
-    level: "CET-4"
-  },
-  {
-    id: 4,
-    word: "adapt",
-    phonetic: "/e'daept/",
-    meaning: "v. 适应；改编",
-    phrase: "adapt to a new major",
-    example: "You need time to adapt to agronomy.",
-    level: "CET-4"
-  },
-  {
-    id: 5,
-    word: "agriculture",
-    phonetic: "/'aegrikeltSer/",
-    meaning: "n. 农业；农学",
-    phrase: "modern agriculture",
-    example: "Agriculture is closely related to food security.",
-    level: "Postgraduate"
-  },
-  {
-    id: 6,
-    word: "analysis",
-    phonetic: "/e'naelisis/",
-    meaning: "n. 分析",
-    phrase: "data analysis",
-    example: "Careful analysis improves exam answers.",
-    level: "CET-4"
-  },
-  {
-    id: 7,
-    word: "benefit",
-    phonetic: "/'benefit/",
-    meaning: "n. 好处；v. 受益",
-    phrase: "benefit from practice",
-    example: "Students benefit from regular review.",
-    level: "CET-4"
-  },
-  {
-    id: 8,
-    word: "biology",
-    phonetic: "/bai'aledZi/",
-    meaning: "n. 生物学",
-    phrase: "plant biology",
-    example: "Plant biology is useful for 339 review.",
-    level: "CET-4"
-  },
-  {
-    id: 9,
-    word: "capacity",
-    phonetic: "/ke'paeseti/",
-    meaning: "n. 能力；容量",
-    phrase: "learning capacity",
-    example: "Daily review increases memory capacity.",
-    level: "CET-4"
-  },
-  {
-    id: 10,
-    word: "cultivation",
-    phonetic: "/,kelti'veiSen/",
-    meaning: "n. 栽培；培养",
-    phrase: "crop cultivation",
-    example: "Crop cultivation is a key topic in 801.",
-    level: "Postgraduate"
-  },
-  {
-    id: 11,
-    word: "efficient",
-    phonetic: "/i'fiSent/",
-    meaning: "adj. 高效的",
-    phrase: "efficient learning",
-    example: "An efficient routine saves time.",
-    level: "CET-4"
-  },
-  {
-    id: 12,
-    word: "environment",
-    phonetic: "/in'vaiarenment/",
-    meaning: "n. 环境",
-    phrase: "soil environment",
-    example: "The soil environment affects crop growth.",
-    level: "CET-4"
-  },
-  {
-    id: 13,
-    word: "fertilizer",
-    phonetic: "/'fertelaizer/",
-    meaning: "n. 肥料",
-    phrase: "apply fertilizer",
-    example: "Farmers apply fertilizer to improve yield.",
-    level: "Postgraduate"
-  },
-  {
-    id: 14,
-    word: "foundation",
-    phonetic: "/faun'deiSen/",
-    meaning: "n. 基础；地基",
-    phrase: "build a foundation",
-    example: "Vocabulary is the foundation of English II.",
-    level: "CET-4"
-  },
-  {
-    id: 15,
-    word: "growth",
-    phonetic: "/groWth/",
-    meaning: "n. 生长；增长",
-    phrase: "crop growth",
-    example: "Temperature influences crop growth.",
-    level: "CET-4"
-  },
-  {
-    id: 16,
-    word: "harvest",
-    phonetic: "/'harvist/",
-    meaning: "n. 收获；v. 收割",
-    phrase: "harvest season",
-    example: "Good management can improve the harvest.",
-    level: "CET-4"
-  },
-  {
-    id: 17,
-    word: "irrigation",
-    phonetic: "/,iri'geiSen/",
-    meaning: "n. 灌溉",
-    phrase: "water-saving irrigation",
-    example: "Irrigation is important in crop production.",
-    level: "Postgraduate"
-  },
-  {
-    id: 18,
-    word: "method",
-    phonetic: "/'meThed/",
-    meaning: "n. 方法",
-    phrase: "study method",
-    example: "Choose a method you can repeat every day.",
-    level: "CET-4"
-  },
-  {
-    id: 19,
-    word: "nutrition",
-    phonetic: "/nu'triSen/",
-    meaning: "n. 营养",
-    phrase: "plant nutrition",
-    example: "Plant nutrition is related to soil fertility.",
-    level: "CET-4"
-  },
-  {
-    id: 20,
-    word: "review",
-    phonetic: "/ri'vju/",
-    meaning: "v. 复习；n. 回顾",
-    phrase: "daily review",
-    example: "Daily review helps you remember words.",
-    level: "CET-4"
-  },
-  {
-    id: 21,
-    word: "soil",
-    phonetic: "/soil/",
-    meaning: "n. 土壤",
-    phrase: "soil fertility",
-    example: "Soil fertility is central to agronomy.",
-    level: "Postgraduate"
-  },
-  {
-    id: 22,
-    word: "strategy",
-    phonetic: "/'straetedZi/",
-    meaning: "n. 策略",
-    phrase: "exam strategy",
-    example: "A clear strategy reduces anxiety.",
-    level: "CET-4"
-  },
-  {
-    id: 23,
-    word: "sustainable",
-    phonetic: "/se'steinebl/",
-    meaning: "adj. 可持续的",
-    phrase: "sustainable agriculture",
-    example: "Sustainable agriculture protects resources.",
-    level: "Postgraduate"
-  },
-  {
-    id: 24,
-    word: "yield",
-    phonetic: "/ji:ld/",
-    meaning: "n. 产量；v. 产生",
-    phrase: "crop yield",
-    example: "Better cultivation can increase crop yield.",
-    level: "Postgraduate"
-  }
+const cet4Words = [
+  ["abandon", "/e'baendon/", "v. 放弃；抛弃", "abandon a plan", "Do not abandon your study plan too early."],
+  ["ability", "/e'bileti/", "n. 能力；才能", "learning ability", "Practice improves your learning ability."],
+  ["absorb", "/eb'sorb/", "v. 吸收；理解；使专注", "absorb knowledge", "Good readers absorb information quickly."],
+  ["academic", "/,aeke'demik/", "adj. 学术的；学习的", "academic progress", "Vocabulary is important for academic progress."],
+  ["accurate", "/'aekjeret/", "adj. 准确的；精确的", "accurate answer", "Try to give an accurate answer."],
+  ["achieve", "/e'tSi:v/", "v. 实现；达到", "achieve a goal", "You can achieve your goal step by step."],
+  ["adapt", "/e'daept/", "v. 适应；改编", "adapt to change", "It takes time to adapt to a new plan."],
+  ["advantage", "/ed'vaentidZ/", "n. 优势；有利条件", "major advantage", "Good habits are a major advantage."],
+  ["affect", "/e'fekt/", "v. 影响", "affect performance", "Sleep can affect your performance."],
+  ["analysis", "/e'naelisis/", "n. 分析", "careful analysis", "Careful analysis helps you avoid mistakes."],
+  ["anxiety", "/aeng'zaieti/", "n. 焦虑；担心", "reduce anxiety", "A clear plan can reduce anxiety."],
+  ["approach", "/e'proUtS/", "n. 方法；v. 接近", "learning approach", "Choose an approach you can keep using."],
+  ["benefit", "/'benefit/", "n. 好处；v. 受益", "benefit from review", "You will benefit from daily review."],
+  ["challenge", "/'tSaelindZ/", "n. 挑战；v. 挑战", "face a challenge", "English may be a challenge at first."],
+  ["complex", "/'kampleks/", "adj. 复杂的", "complex sentence", "Learn to understand complex sentences."],
+  ["confidence", "/'kanfidens/", "n. 信心", "build confidence", "Small wins build confidence."],
+  ["constant", "/'kanstent/", "adj. 经常的；持续的", "constant practice", "Constant practice matters more than speed."],
+  ["culture", "/'keltSer/", "n. 文化", "campus culture", "Reading helps you understand culture."],
+  ["efficient", "/i'fiSent/", "adj. 高效的", "efficient method", "An efficient method saves time."],
+  ["environment", "/in'vaiarenment/", "n. 环境", "study environment", "A quiet environment helps concentration."],
+  ["essential", "/i'senSel/", "adj. 必要的；本质的", "essential skill", "Reading is an essential skill."],
+  ["evidence", "/'evidens/", "n. 证据", "strong evidence", "Use evidence to support your answer."],
+  ["expand", "/ik'spaend/", "v. 扩大；扩展", "expand vocabulary", "Reading can expand your vocabulary."],
+  ["experience", "/ik'spieriens/", "n. 经历；经验", "learning experience", "Every test is a learning experience."],
+  ["failure", "/'feiljer/", "n. 失败", "learn from failure", "Learn from failure and keep going."],
+  ["foundation", "/faun'deiSen/", "n. 基础", "solid foundation", "Words are the foundation of English."],
+  ["frequent", "/'fri:kwent/", "adj. 频繁的", "frequent review", "Frequent review improves memory."],
+  ["function", "/'feNkSen/", "n. 功能；作用", "main function", "Find the main function of each sentence."],
+  ["improve", "/im'pru:v/", "v. 提高；改善", "improve reading", "You can improve reading by practice."],
+  ["independent", "/,indi'pendent/", "adj. 独立的", "independent study", "Independent study requires discipline."],
+  ["influence", "/'influens/", "n. 影响；v. 影响", "positive influence", "Habits have a strong influence."],
+  ["method", "/'meThed/", "n. 方法", "study method", "Use a simple study method first."],
+  ["necessary", "/'neseseri/", "adj. 必要的", "necessary step", "Review is a necessary step."],
+  ["opportunity", "/,aper'tu:neti/", "n. 机会", "good opportunity", "The exam is also an opportunity."],
+  ["practice", "/'praektis/", "n. 练习；实践", "daily practice", "Daily practice makes words familiar."],
+  ["progress", "/'pragres/", "n. 进步；进展", "make progress", "You will make progress every week."],
+  ["purpose", "/'perpes/", "n. 目的", "clear purpose", "Read each article with a clear purpose."],
+  ["review", "/ri'vju:/", "v. 复习；n. 回顾", "weekly review", "Weekly review prevents forgetting."],
+  ["significant", "/sig'nifikent/", "adj. 重要的；显著的", "significant change", "Small changes can be significant."],
+  ["strategy", "/'straetedZi/", "n. 策略", "exam strategy", "A clear strategy reduces pressure."]
 ]
+
+const englishTwoWords = [
+  ["acquire", "/e'kwair/", "v. 获得；习得", "acquire knowledge", "Readers acquire knowledge through context."],
+  ["adequate", "/'aedikwet/", "adj. 足够的；适当的", "adequate preparation", "Adequate preparation improves confidence."],
+  ["alternative", "/ol'ternetiv/", "n. 替代选择；adj. 可替代的", "alternative solution", "Find an alternative solution when one method fails."],
+  ["assumption", "/e'sempSen/", "n. 假设；前提", "basic assumption", "Question the assumption before answering."],
+  ["attribute", "/e'tribju:t/", "v. 把……归因于", "attribute success to effort", "Many people attribute success to talent."],
+  ["available", "/e'veilebl/", "adj. 可获得的；有空的", "available resources", "Use all available resources wisely."],
+  ["circumstance", "/'serkemstaens/", "n. 情况；环境", "under the circumstance", "Your choice depends on the circumstance."],
+  ["consequence", "/'kansikwens/", "n. 结果；后果", "serious consequence", "Every decision has a consequence."],
+  ["consistent", "/ken'sistent/", "adj. 一致的；持续的", "consistent effort", "Consistent effort is more reliable than emotion."],
+  ["contribute", "/ken'tribju:t/", "v. 贡献；促成", "contribute to success", "Reading contributes to language growth."],
+  ["decline", "/di'klain/", "v. 下降；拒绝；n. 下降", "economic decline", "The report shows a decline in sales."],
+  ["demonstrate", "/'demenstreit/", "v. 证明；展示", "demonstrate ability", "The example demonstrates the main idea."],
+  ["derive", "/di'raiv/", "v. 获得；起源于", "derive from", "The word derives from Latin."],
+  ["dimension", "/dai'menSen/", "n. 维度；方面", "social dimension", "The issue has an economic dimension."],
+  ["domestic", "/de'mestik/", "adj. 国内的；家庭的", "domestic market", "The domestic market is changing."],
+  ["emerge", "/i'merdZ/", "v. 出现；显现", "emerge from", "New problems may emerge later."],
+  ["emphasis", "/'emfesis/", "n. 强调；重点", "place emphasis on", "The article places emphasis on education."],
+  ["ensure", "/in'SUr/", "v. 确保；保证", "ensure quality", "Review helps ensure accuracy."],
+  ["establish", "/i'staebliS/", "v. 建立；确立", "establish a habit", "Establish a habit before increasing workload."],
+  ["evaluate", "/i'vaeljueit/", "v. 评价；评估", "evaluate evidence", "Evaluate evidence before drawing a conclusion."],
+  ["evident", "/'evident/", "adj. 明显的", "be evident from", "The answer is evident from the passage."],
+  ["facilitate", "/fe'siliteit/", "v. 促进；使便利", "facilitate learning", "Examples facilitate understanding."],
+  ["factor", "/'faekter/", "n. 因素", "key factor", "Time is a key factor in preparation."],
+  ["fundamental", "/,fende'mentl/", "adj. 基本的；根本的", "fundamental rule", "Vocabulary is a fundamental part of reading."],
+  ["generate", "/'dZenereit/", "v. 产生；生成", "generate ideas", "Reading can generate new ideas."],
+  ["identify", "/ai'dentifai/", "v. 识别；确认", "identify the main idea", "Identify the main idea first."],
+  ["impact", "/'impaekt/", "n. 影响；冲击", "long-term impact", "The policy has a long-term impact."],
+  ["indicate", "/'indikeit/", "v. 表明；指出", "indicate a trend", "The data indicate a new trend."],
+  ["interpret", "/in'terprit/", "v. 解释；理解", "interpret a sentence", "Interpret the sentence in context."],
+  ["maintain", "/mein'tein/", "v. 维持；保持", "maintain balance", "Maintain a regular study rhythm."],
+  ["obtain", "/eb'tein/", "v. 获得", "obtain information", "You can obtain information from the passage."],
+  ["perspective", "/per'spektiv/", "n. 视角；观点", "from a perspective", "Consider the issue from another perspective."],
+  ["potential", "/pe'tenSel/", "n. 潜力；adj. 潜在的", "potential problem", "Find potential problems early."],
+  ["previous", "/'pri:vies/", "adj. 以前的", "previous experience", "Previous experience may affect judgment."],
+  ["primary", "/'praimeri/", "adj. 主要的；初级的", "primary reason", "The primary reason is lack of practice."],
+  ["principle", "/'prinsipl/", "n. 原则；原理", "basic principle", "Understand the basic principle first."],
+  ["priority", "/prai'oriti/", "n. 优先事项", "top priority", "English foundation is your top priority."],
+  ["relevant", "/'relevant/", "adj. 相关的", "relevant information", "Underline relevant information in the text."],
+  ["require", "/ri'kwair/", "v. 需要；要求", "require effort", "Improvement requires steady effort."],
+  ["substantial", "/seb'staenSel/", "adj. 大量的；实质的", "substantial progress", "You can make substantial progress in a year."]
+]
+
+const words = [...cet4Words, ...englishTwoWords].map((item, index) => ({
+  id: index + 1,
+  word: item[0],
+  phonetic: item[1],
+  meaning: item[2],
+  phrase: item[3],
+  example: item[4],
+  level: index < cet4Words.length ? "CET-4" : "English II"
+}))
 
 module.exports = words

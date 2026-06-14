@@ -28,6 +28,7 @@ Page({
     currentIndex: 0,
     currentWord: words[0],
     showMeaning: false,
+    book: "all",
     mode: "all",
     progress: defaultProgress(),
     dailyGoal: DAILY_GOAL,
@@ -77,14 +78,18 @@ Page({
   },
 
   getVisibleWords() {
-    const { mode, progress } = this.data
+    const { book, mode, progress } = this.data
+    const bookWords = book === "all"
+      ? words
+      : words.filter((item) => item.level === book)
+
     if (mode === "review") {
-      return words.filter((item) => progress.reviewIds.includes(item.id))
+      return bookWords.filter((item) => progress.reviewIds.includes(item.id))
     }
     if (mode === "favorite") {
-      return words.filter((item) => progress.favoriteIds.includes(item.id))
+      return bookWords.filter((item) => progress.favoriteIds.includes(item.id))
     }
-    return words
+    return bookWords
   },
 
   refreshCurrentWord() {
@@ -117,6 +122,13 @@ Page({
         favorites: progress.favoriteIds.length,
         today: progress.todayCount
       }
+    })
+  },
+
+  switchBook(event) {
+    const book = event.currentTarget.dataset.book
+    this.setData({ book, currentIndex: 0 }, () => {
+      this.refreshCurrentWord()
     })
   },
 
@@ -224,6 +236,7 @@ Page({
         this.setData({
           progress,
           currentIndex: 0,
+          book: "all",
           mode: "all"
         }, () => {
           this.refreshCurrentWord()
