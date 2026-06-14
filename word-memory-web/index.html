@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#12332b">
+    <title>单词背诵计划</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="study-window">
+        <div class="window-head">
+          <div>
+            <div class="eyebrow">CET-4 · English II</div>
+            <h1>单词背诵计划</h1>
+          </div>
+          <div class="today-chip">
+            <strong id="todayCount">0</strong>
+            <span>今日</span>
+          </div>
+        </div>
+        <div class="progress-block">
+          <div class="progress-head">
+            <span>今日新词</span>
+            <span><b id="todayInline">0</b> / <b id="dailyGoal">60</b></span>
+          </div>
+          <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+        </div>
+        <div class="stats-grid">
+          <div><strong id="learnedCount">0</strong><span>已学</span></div>
+          <div><strong id="yesterdayCount">0</strong><span>昨日复习</span></div>
+          <div><strong id="reviewCount">0</strong><span>待复习</span></div>
+          <div><strong id="favoriteCount">0</strong><span>收藏</span></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>学习范围</h2>
+        <div class="segmented three" data-group="book">
+          <button class="active" data-book="all">全部词库</button>
+          <button data-book="CET-4">四级</button>
+          <button data-book="English II">英二</button>
+        </div>
+
+        <h2>今日流程</h2>
+        <div class="segmented two" data-group="mode">
+          <button data-mode="yesterday">昨日复习</button>
+          <button class="active" data-mode="all">学习新词</button>
+          <button data-mode="review">待复习</button>
+          <button data-mode="favorite">收藏复习</button>
+        </div>
+
+        <div class="segmented two order" data-group="order">
+          <button class="active" data-order="sequence">顺序背</button>
+          <button data-order="random">随机背</button>
+        </div>
+      </section>
+
+      <section id="wordCard" class="word-card">
+        <div class="card-top">
+          <span id="level" class="level">CET-4</span>
+          <button id="favoriteBtn" class="favorite" type="button">☆</button>
+        </div>
+        <div class="word-stage">
+          <div id="wordText" class="word">loading</div>
+          <div id="phonetic" class="phonetic"></div>
+        </div>
+        <button id="toggleMeaning" class="meaning-toggle" type="button">显示释义</button>
+        <div id="meaningBox" class="meaning-box hidden">
+          <div class="meaning-title">释义</div>
+          <div id="meaning" class="meaning"></div>
+          <div id="phrase" class="phrase"></div>
+          <div id="example" class="example"></div>
+        </div>
+      </section>
+
+      <section id="emptyCard" class="empty-card hidden">
+        <h2>当前列表已完成</h2>
+        <p>如果昨日复习已完成，可以切到“学习新词”继续今天的60个。</p>
+      </section>
+
+      <section class="actions-panel">
+        <div class="actions">
+          <button id="unknownBtn" class="secondary" type="button">不认识</button>
+          <button id="knownBtn" class="primary" type="button">认识</button>
+        </div>
+        <div class="utility-actions">
+          <button id="prevBtn" type="button">上一个</button>
+          <button id="nextBtn" type="button">下一个</button>
+          <button id="resetBtn" type="button">重置</button>
+        </div>
+      </section>
+    </main>
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>
