@@ -1,0 +1,14 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/word-memory-web/(.*)",
+      "destination": "/word-memory-web/$1"
+    }
+  ]
+}
