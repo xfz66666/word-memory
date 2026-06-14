@@ -3,12 +3,25 @@ const words = require("./words")
 const STORAGE_KEY = "word-memory-progress-v1"
 const DAILY_GOAL = 60
 
-function todayKey() {
-  const now = new Date()
-  const year = now.getFullYear()
-  const month = String(now.getMonth() + 1).padStart(2, "0")
-  const day = String(now.getDate()).padStart(2, "0")
+function formatDate(date) {
+  const year = date.getFullYear()
+  const month = String(date.getMonth() + 1).padStart(2, "0")
+  const day = String(date.getDate()).padStart(2, "0")
   return `${year}-${month}-${day}`
+}
+
+function todayKey() {
+  return formatDate(new Date())
+}
+
+function yesterdayKey() {
+  const date = new Date()
+  date.setDate(date.getDate() - 1)
+  return formatDate(date)
+}
+
+function uniqueIds(ids) {
+  return Array.from(new Set(ids))
 }
 
 function defaultProgress() {
@@ -17,6 +30,8 @@ function defaultProgress() {
     reviewIds: [],
     favoriteIds: [],
     history: [],
+    studiedByDate: {},
+    yesterdayReviewByDate: {},
     todayKey: todayKey(),
     todayCount: 0
   }
@@ -40,13 +55,15 @@ Page({
       known: 0,
       review: 0,
       favorites: 0,
-      today: 0
+      today: 0,
+      yesterday: 0
     }
   },
 
   onLoad() {
     const progress = this.loadProgress()
-    this.setData({ progress }, () => {
+    const initialMode = this.getYesterdayReviewIds(progress).length ? "yesterday" : "all"
+    this.setData({ progress, mode: initialMode }, () => {
       this.refreshCurrentWord()
       this.refreshStats()
     })
@@ -60,7 +77,9 @@ Page({
 
     const progress = {
       ...defaultProgress(),
-      ...stored
+      ...stored,
+      studiedByDate: stored.studiedByDate || {},
+      yesterdayReviewByDate: stored.yesterdayReviewByDate || {}
     }
 
     if (progress.todayKey !== todayKey()) {
@@ -78,12 +97,23 @@ Page({
     })
   },
 
+  getYesterdayReviewIds(progress = this.data.progress) {
+    const yesterdayIds = progress.studiedByDate[yesterdayKey()] || []
+    const reviewedIds = progress.yesterdayReviewByDate[todayKey()] || []
+    const reviewedSet = new Set(reviewedIds)
+    return yesterdayIds.filter((id) => !reviewedSet.has(id))
+  },
+
   getVisibleWords() {
     const { book, mode, progress } = this.data
     const bookWords = book === "all"
       ? words
       : words.filter((item) => item.tags ? item.tags.includes(book) : item.level === book)
 
+    if (mode === "yesterday") {
+      const reviewIds = new Set(this.getYesterdayReviewIds(progress))
+      return bookWords.filter((item) => reviewIds.has(item.id))
+    }
     if (mode === "review") {
       return bookWords.filter((item) => progress.reviewIds.includes(item.id))
     }
@@ -121,7 +151,8 @@ Page({
         known: progress.knownIds.length,
         review: progress.reviewIds.length,
         favorites: progress.favoriteIds.length,
-        today: progress.todayCount
+        today: progress.todayCount,
+        yesterday: this.getYesterdayReviewIds(progress).length
       }
     })
   },
@@ -180,29 +211,50 @@ Page({
   },
 
   markWord(result) {
-    const { currentWord, progress } = this.data
+    const { currentWord, progress, mode } = this.data
     if (!currentWord) {
       return
     }
 
     const knownIds = progress.knownIds.filter((id) => id !== currentWord.id)
     const reviewIds = progress.reviewIds.filter((id) => id !== currentWord.id)
+    const today = todayKey()
+    const studiedToday = progress.studiedByDate[today] || []
+    const yesterdayReviewedToday = progress.yesterdayReviewByDate[today] || []
+    const isNewStudy = mode === "all" && !progress.knownIds.includes(currentWord.id) && !progress.reviewIds.includes(currentWord.id)
+
     const nextProgress = {
       ...progress,
       knownIds: result === "known" ? [...knownIds, currentWord.id] : knownIds,
       reviewIds: result === "unknown" ? [...reviewIds, currentWord.id] : reviewIds,
-      todayCount: progress.todayCount + 1,
+      todayCount: mode === "all" ? progress.todayCount + 1 : progress.todayCount,
+      studiedByDate: {
+        ...progress.studiedByDate,
+        [today]: isNewStudy ? uniqueIds([...studiedToday, currentWord.id]) : studiedToday
+      },
+      yesterdayReviewByDate: {
+        ...progress.yesterdayReviewByDate,
+        [today]: mode === "yesterday" ? uniqueIds([...yesterdayReviewedToday, currentWord.id]) : yesterdayReviewedToday
+      },
       history: [
-        ...progress.history.slice(-99),
+        ...progress.history.slice(-199),
         {
           id: currentWord.id,
+          mode,
           result,
+          date: today,
           time: Date.now()
         }
       ]
     }
 
     this.saveProgress(nextProgress)
+    if (mode === "yesterday" && this.getYesterdayReviewIds(nextProgress).length === 0) {
+      this.setData({ mode: "all", currentIndex: 0 }, () => {
+        this.refreshCurrentWord()
+      })
+      return
+    }
     this.nextWord()
   },
 

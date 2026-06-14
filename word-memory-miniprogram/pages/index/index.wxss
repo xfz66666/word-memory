@@ -153,9 +153,12 @@
 }
 
 .book-tabs,
-.mode-tabs,
 .utility-actions {
   grid-template-columns: repeat(3, 1fr);
+}
+
+.mode-tabs {
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .book-tabs {

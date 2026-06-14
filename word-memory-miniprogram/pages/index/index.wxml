@@ -13,7 +13,7 @@
 
     <view class="progress-block">
       <view class="progress-head">
-        <text>今日目标</text>
+        <text>今日新词</text>
         <text>{{stats.today}} / {{dailyGoal}}</text>
       </view>
       <view class="progress-track">
@@ -23,7 +23,7 @@
 
     <view class="stats-grid">
       <view class="stat-card"><text class="stats-value">{{stats.learned}}</text><text class="stats-label">已学</text></view>
-      <view class="stat-card"><text class="stats-value">{{stats.known}}</text><text class="stats-label">认识</text></view>
+      <view class="stat-card"><text class="stats-value">{{stats.yesterday}}</text><text class="stats-label">昨日复习</text></view>
       <view class="stat-card"><text class="stats-value">{{stats.review}}</text><text class="stats-label">待复习</text></view>
       <view class="stat-card"><text class="stats-value">{{stats.favorites}}</text><text class="stats-label">收藏</text></view>
     </view>
@@ -37,11 +37,12 @@
       <button class="book-tab {{book === 'English II' ? 'active' : ''}}" data-book="English II" bindtap="switchBook">英二</button>
     </view>
 
-    <view class="section-title">复习方式</view>
+    <view class="section-title">今日流程</view>
     <view class="mode-tabs">
-      <button class="tab {{mode === 'all' ? 'active' : ''}}" data-mode="all" bindtap="switchMode">全部</button>
-      <button class="tab {{mode === 'review' ? 'active' : ''}}" data-mode="review" bindtap="switchMode">错词</button>
-      <button class="tab {{mode === 'favorite' ? 'active' : ''}}" data-mode="favorite" bindtap="switchMode">收藏</button>
+      <button class="tab {{mode === 'yesterday' ? 'active' : ''}}" data-mode="yesterday" bindtap="switchMode">昨日复习</button>
+      <button class="tab {{mode === 'all' ? 'active' : ''}}" data-mode="all" bindtap="switchMode">学习新词</button>
+      <button class="tab {{mode === 'review' ? 'active' : ''}}" data-mode="review" bindtap="switchMode">待复习</button>
+      <button class="tab {{mode === 'favorite' ? 'active' : ''}}" data-mode="favorite" bindtap="switchMode">收藏复习</button>
     </view>
 
     <view class="order-tabs">
@@ -73,7 +74,7 @@
 
   <view wx:else class="empty-card">
     <view class="empty-title">当前列表已完成</view>
-    <view class="empty-copy">切换词库或列表后继续学习。</view>
+    <view class="empty-copy">如果昨日复习已完成，可以切到“学习新词”继续今天的60个。</view>
   </view>
 
   <view class="actions-panel">
