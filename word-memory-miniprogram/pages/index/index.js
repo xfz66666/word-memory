@@ -22,20 +22,11 @@ function defaultProgress() {
   }
 }
 
-function getDisplayPhonetic(word) {
-  const phonetic = word && word.phonetic ? word.phonetic.trim() : ""
-  if (!phonetic || phonetic.includes("?")) {
-    return ""
-  }
-  return phonetic
-}
-
 Page({
   data: {
     words,
     currentIndex: 0,
     currentWord: words[0],
-    displayPhonetic: getDisplayPhonetic(words[0]),
     showMeaning: false,
     book: "all",
     mode: "all",
@@ -113,7 +104,6 @@ Page({
     this.setData({
       currentIndex,
       currentWord,
-      displayPhonetic: getDisplayPhonetic(currentWord),
       isFavorite,
       showMeaning: false
     })
