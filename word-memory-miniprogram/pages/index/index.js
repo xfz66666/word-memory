@@ -1,7 +1,7 @@
 const words = require("./words")
 
 const STORAGE_KEY = "word-memory-progress-v1"
-const DAILY_GOAL = 20
+const DAILY_GOAL = 60
 
 function todayKey() {
   const now = new Date()
@@ -27,7 +27,7 @@ Page({
     words,
     currentIndex: 0,
     currentWord: words[0],
-    showMeaning: false,
+    showMeaning: true,
     book: "all",
     mode: "all",
     orderMode: "sequence",
@@ -105,7 +105,7 @@ Page({
       currentIndex,
       currentWord,
       isFavorite,
-      showMeaning: false
+      showMeaning: this.data.mode === "all"
     })
   },
 
@@ -255,9 +255,9 @@ Page({
 
   resetProgress() {
     wx.showModal({
-      title: "????",
-      content: "????????????????",
-      confirmText: "??",
+      title: "重置进度",
+      content: "确认清空学习记录、错词和收藏吗？",
+      confirmText: "重置",
       confirmColor: "#c2410c",
       success: (res) => {
         if (!res.confirm) {
