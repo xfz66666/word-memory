@@ -255,9 +255,9 @@ Page({
 
   resetProgress() {
     wx.showModal({
-      title: "重置进度",
-      content: "确认清空学习记录、错词和收藏吗？",
-      confirmText: "重置",
+      title: "????",
+      content: "????????????????",
+      confirmText: "??",
       confirmColor: "#c2410c",
       success: (res) => {
         if (!res.confirm) {

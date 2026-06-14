@@ -1,72 +1,70 @@
 <view class="page">
-  <view class="hero">
-    <view>
-      <text class="eyebrow">CET-4 · English II</text>
-      <view class="title">单词背诵计划</view>
+  <view class="study-window">
+    <view class="window-head">
+      <view>
+        <text class="eyebrow">CET-4 · English II</text>
+        <view class="title">单词背诵计划</view>
+      </view>
+      <view class="today-chip">
+        <text class="today-number">{{stats.today}}</text>
+        <text class="today-label">今日</text>
+      </view>
     </view>
-    <view class="streak">
-      <text class="streak-number">{{stats.learned}}</text>
-      <text class="streak-label">已学</text>
-    </view>
-  </view>
 
-  <view class="progress-panel">
-    <view class="progress-head">
-      <text>今日进度</text>
-      <text>{{stats.today}} / {{dailyGoal}}</text>
+    <view class="progress-block">
+      <view class="progress-head">
+        <text>今日目标</text>
+        <text>{{stats.today}} / {{dailyGoal}}</text>
+      </view>
+      <view class="progress-track">
+        <view class="progress-fill" style="width: {{progressPercent}}%;"></view>
+      </view>
     </view>
-    <view class="progress-track">
-      <view class="progress-fill" style="width: {{progressPercent}}%;"></view>
-    </view>
+
     <view class="stats-grid">
-      <view>
-        <text class="stats-value">{{stats.known}}</text>
-        <text class="stats-label">认识</text>
-      </view>
-      <view>
-        <text class="stats-value">{{stats.review}}</text>
-        <text class="stats-label">待复习</text>
-      </view>
-      <view>
-        <text class="stats-value">{{stats.favorites}}</text>
-        <text class="stats-label">收藏</text>
-      </view>
+      <view class="stat-card"><text class="stats-value">{{stats.learned}}</text><text class="stats-label">已学</text></view>
+      <view class="stat-card"><text class="stats-value">{{stats.known}}</text><text class="stats-label">认识</text></view>
+      <view class="stat-card"><text class="stats-value">{{stats.review}}</text><text class="stats-label">待复习</text></view>
+      <view class="stat-card"><text class="stats-value">{{stats.favorites}}</text><text class="stats-label">收藏</text></view>
     </view>
   </view>
 
-  <view class="book-tabs">
-    <button class="book-tab {{book === 'all' ? 'active' : ''}}" data-book="all" bindtap="switchBook">全部词库</button>
-    <button class="book-tab {{book === 'CET-4' ? 'active' : ''}}" data-book="CET-4" bindtap="switchBook">四级</button>
-    <button class="book-tab {{book === 'English II' ? 'active' : ''}}" data-book="English II" bindtap="switchBook">英二</button>
-  </view>
+  <view class="control-panel">
+    <view class="section-title">学习范围</view>
+    <view class="book-tabs">
+      <button class="book-tab {{book === 'all' ? 'active' : ''}}" data-book="all" bindtap="switchBook">全部词库</button>
+      <button class="book-tab {{book === 'CET-4' ? 'active' : ''}}" data-book="CET-4" bindtap="switchBook">四级</button>
+      <button class="book-tab {{book === 'English II' ? 'active' : ''}}" data-book="English II" bindtap="switchBook">英二</button>
+    </view>
 
-  <view class="mode-tabs">
-    <button class="tab {{mode === 'all' ? 'active' : ''}}" data-mode="all" bindtap="switchMode">全部</button>
-    <button class="tab {{mode === 'review' ? 'active' : ''}}" data-mode="review" bindtap="switchMode">错词</button>
-    <button class="tab {{mode === 'favorite' ? 'active' : ''}}" data-mode="favorite" bindtap="switchMode">收藏</button>
-  </view>
+    <view class="section-title">复习方式</view>
+    <view class="mode-tabs">
+      <button class="tab {{mode === 'all' ? 'active' : ''}}" data-mode="all" bindtap="switchMode">全部</button>
+      <button class="tab {{mode === 'review' ? 'active' : ''}}" data-mode="review" bindtap="switchMode">错词</button>
+      <button class="tab {{mode === 'favorite' ? 'active' : ''}}" data-mode="favorite" bindtap="switchMode">收藏</button>
+    </view>
 
-  <view class="order-tabs">
-    <button class="order-tab {{orderMode === 'sequence' ? 'active' : ''}}" data-order-mode="sequence" bindtap="switchOrderMode">顺序背</button>
-    <button class="order-tab {{orderMode === 'random' ? 'active' : ''}}" data-order-mode="random" bindtap="switchOrderMode">随机背</button>
+    <view class="order-tabs">
+      <button class="order-tab {{orderMode === 'sequence' ? 'active' : ''}}" data-order-mode="sequence" bindtap="switchOrderMode">顺序背</button>
+      <button class="order-tab {{orderMode === 'random' ? 'active' : ''}}" data-order-mode="random" bindtap="switchOrderMode">随机背</button>
+    </view>
   </view>
 
   <view wx:if="{{currentWord}}" class="word-card">
     <view class="card-top">
       <text class="level">{{currentWord.level}}</text>
-      <button class="icon-button {{isFavorite ? 'selected' : ''}}" bindtap="toggleFavorite">
-        {{isFavorite ? '★' : '☆'}}
-      </button>
+      <button class="icon-button {{isFavorite ? 'selected' : ''}}" bindtap="toggleFavorite">{{isFavorite ? '★' : '☆'}}</button>
     </view>
 
-    <view class="word">{{currentWord.word}}</view>
-    <view class="phonetic">{{currentWord.phonetic}}</view>
+    <view class="word-stage">
+      <view class="word">{{currentWord.word}}</view>
+      <view class="phonetic">{{currentWord.phonetic}}</view>
+    </view>
 
-    <button class="meaning-toggle" bindtap="toggleMeaning">
-      {{showMeaning ? '隐藏释义' : '显示释义'}}
-    </button>
+    <button class="meaning-toggle" bindtap="toggleMeaning">{{showMeaning ? '隐藏释义' : '显示释义'}}</button>
 
     <view wx:if="{{showMeaning}}" class="meaning-box">
+      <view class="meaning-title">释义</view>
       <view class="meaning">{{currentWord.meaning}}</view>
       <view class="phrase">{{currentWord.phrase}}</view>
       <view class="example">{{currentWord.example}}</view>
@@ -78,14 +76,15 @@
     <view class="empty-copy">切换词库或列表后继续学习。</view>
   </view>
 
-  <view class="actions">
-    <button class="secondary" bindtap="markUnknown">不认识</button>
-    <button class="primary" bindtap="markKnown">认识</button>
-  </view>
-
-  <view class="utility-actions">
-    <button bindtap="previousWord">上一个</button>
-    <button bindtap="nextWord">下一个</button>
-    <button bindtap="resetProgress">重置</button>
+  <view class="actions-panel">
+    <view class="actions">
+      <button class="secondary" bindtap="markUnknown">不认识</button>
+      <button class="primary" bindtap="markKnown">认识</button>
+    </view>
+    <view class="utility-actions">
+      <button bindtap="previousWord">上一个</button>
+      <button bindtap="nextWord">下一个</button>
+      <button bindtap="resetProgress">重置</button>
+    </view>
   </view>
 </view>
