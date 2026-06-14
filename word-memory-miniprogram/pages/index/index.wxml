@@ -46,6 +46,11 @@
     <button class="tab {{mode === 'favorite' ? 'active' : ''}}" data-mode="favorite" bindtap="switchMode">收藏</button>
   </view>
 
+  <view class="order-tabs">
+    <button class="order-tab {{orderMode === 'sequence' ? 'active' : ''}}" data-order-mode="sequence" bindtap="switchOrderMode">顺序背</button>
+    <button class="order-tab {{orderMode === 'random' ? 'active' : ''}}" data-order-mode="random" bindtap="switchOrderMode">随机背</button>
+  </view>
+
   <view wx:if="{{currentWord}}" class="word-card">
     <view class="card-top">
       <text class="level">{{currentWord.level}}</text>

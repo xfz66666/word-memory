@@ -30,6 +30,7 @@ Page({
     showMeaning: false,
     book: "all",
     mode: "all",
+    orderMode: "sequence",
     progress: defaultProgress(),
     dailyGoal: DAILY_GOAL,
     progressPercent: 0,
@@ -81,7 +82,7 @@ Page({
     const { book, mode, progress } = this.data
     const bookWords = book === "all"
       ? words
-      : words.filter((item) => item.level === book)
+      : words.filter((item) => item.tags ? item.tags.includes(book) : item.level === book)
 
     if (mode === "review") {
       return bookWords.filter((item) => progress.reviewIds.includes(item.id))
@@ -136,6 +137,17 @@ Page({
     const mode = event.currentTarget.dataset.mode
     this.setData({ mode, currentIndex: 0 }, () => {
       this.refreshCurrentWord()
+    })
+  },
+
+  switchOrderMode(event) {
+    const orderMode = event.currentTarget.dataset.orderMode
+    this.setData({ orderMode }, () => {
+      if (orderMode === "random") {
+        this.randomWord()
+      } else {
+        this.refreshCurrentWord()
+      }
     })
   },
 
@@ -201,7 +213,28 @@ Page({
       return
     }
 
+    if (this.data.orderMode === "random") {
+      this.randomWord()
+      return
+    }
+
     const currentIndex = (this.data.currentIndex + 1) % visibleWords.length
+    this.setData({ currentIndex }, () => {
+      this.refreshCurrentWord()
+    })
+  },
+
+  randomWord() {
+    const visibleWords = this.getVisibleWords()
+    if (visibleWords.length === 0) {
+      this.refreshCurrentWord()
+      return
+    }
+
+    let currentIndex = Math.floor(Math.random() * visibleWords.length)
+    if (visibleWords.length > 1 && currentIndex === this.data.currentIndex) {
+      currentIndex = (currentIndex + 1) % visibleWords.length
+    }
     this.setData({ currentIndex }, () => {
       this.refreshCurrentWord()
     })
@@ -237,7 +270,8 @@ Page({
           progress,
           currentIndex: 0,
           book: "all",
-          mode: "all"
+          mode: "all",
+          orderMode: "sequence"
         }, () => {
           this.refreshCurrentWord()
           this.refreshStats()
