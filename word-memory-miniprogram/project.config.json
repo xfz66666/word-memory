@@ -1,0 +1,18 @@
+{
+  "description": "A lightweight vocabulary memorization WeChat Mini Program.",
+  "packOptions": {
+    "ignore": []
+  },
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true
+  },
+  "compileType": "miniprogram",
+  "libVersion": "3.5.8",
+  "appid": "touristappid",
+  "projectname": "word-memory-miniprogram",
+  "condition": {}
+}

@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "单词背诵",
+    "navigationBarBackgroundColor": "#12332b",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f5f7f3"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
