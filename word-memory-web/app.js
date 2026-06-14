@@ -269,7 +269,7 @@ function bindEvents() {
 }
 
 async function init() {
-  words = await fetch("/word-memory-web/words.json").then((res) => res.json())
+  words = await fetch("./words.json").then((res) => res.json())
   state.progress = loadProgress()
   state.mode = getYesterdayReviewIds(state.progress).length ? "yesterday" : "all"
   state.showMeaning = state.mode === "all"
