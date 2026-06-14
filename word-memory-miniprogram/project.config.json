@@ -35,5 +35,6 @@
   "projectname": "word-memory-miniprogram",
   "condition": {},
   "simulatorPluginLibVersion": {},
-  "editorSetting": {}
+  "editorSetting": {},
+  "testRoot": "minitest/"
 }
