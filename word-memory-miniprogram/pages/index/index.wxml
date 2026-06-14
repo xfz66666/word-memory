@@ -60,7 +60,7 @@
     </view>
 
     <view class="word">{{currentWord.word}}</view>
-    <view class="phonetic">{{currentWord.phonetic}}</view>
+    <view wx:if="{{displayPhonetic}}" class="phonetic">{{displayPhonetic}}</view>
 
     <button class="meaning-toggle" bindtap="toggleMeaning">
       {{showMeaning ? '隐藏释义' : '显示释义'}}
